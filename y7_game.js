@@ -1,8 +1,8 @@
 /*
  * Y7 Kids Arcade for Lampa / Y7 Media
- * Version: 4.8.1
+ * Version: 4.8.2
  *
- * 37 mini-games, multi-level progression, themed rooms and randomized tasks:
+ * 38 mini-games, multi-level progression, themed rooms and randomized tasks:
  *  - Зоряний забіг, Склади слово, Приклади, Порахуй друзів
  *  - Пам'ять, Кольори та форми, Робо-лабіринт, Абетка
  *  - Збери слово, Більше чи менше, Послідовність, Знайди зайве
@@ -15,10 +15,10 @@
 (function(){
     'use strict';
 
-    var VERSION='4.8.1';
-    var COMPONENT='y7_kids_arcade_481';
-    var SETTINGS_COMPONENT='y7_kids_arcade_settings_481';
-    var READY='__Y7_KIDS_ARCADE_481__';
+    var VERSION='4.8.2';
+    var COMPONENT='y7_kids_arcade_482';
+    var SETTINGS_COMPONENT='y7_kids_arcade_settings_482';
+    var READY='__Y7_KIDS_ARCADE_482__';
     var STORAGE='y7_kids_arcade_v4';
     if(window[READY]) return;
     window[READY]=true;
@@ -31,7 +31,97 @@
     var WINTER_HEROES=[
         {id:'bugs_winter',name:'Bugs Bunny',ua:'Багз Банні',kind:'winter_rabbit',c:'#a8b2cb',a:'#30ad95'},
         {id:'daffy_winter',name:'Daffy Duck',ua:'Даффі Дак',kind:'winter_duck',c:'#26283b',a:'#ef785a'},
-        {id:'duo_winter',name:'Duo',ua:'Сова Дуо',kind:'winter_owl',c:'#72bb24',a:'#bd5354'}
+        {id:'duo_winter',name:'Duo',ua:'Сова Дуо',kind:'winter_owl',c:'#72bb24',a:'#bd5354'},
+        {id:'marvin_martian',name:'Marvin the Martian',ua:'Марвін-марсіанин',kind:'martian',c:'#67a348',a:'#da493c'},
+        {id:'tweety',name:'Tweety',ua:'Твіті',kind:'tweety',c:'#f9d541',a:'#e98837'},
+        {id:'wile_coyote',name:'Wile E. Coyote',ua:'Койот Вайлі',kind:'coyote',c:'#99704e',a:'#ebc99b'}
+    ];
+
+    // Each illustration is layered from inked contours in a 320×320 drawing area.
+    var ILLUSTRATED_HEROES={
+        winter_rabbit:[
+            ['Вуха','#9097ab','M133 115 C108 91 89 28 103 9 C120 10 150 85 152 109 C150 72 170 5 185 5 C201 20 187 92 171 116 Z'],
+            ['Внутрішня частина вух','#efacbb','M135 103 C117 77 104 37 107 24 C120 35 137 73 143 103 Z M160 103 C165 66 177 24 184 20 C187 35 179 78 170 104 Z'],
+            ['Хутро','#959cab','M131 155 C105 175 96 196 76 195 C55 186 50 207 68 218 C100 237 121 210 131 208 C133 229 131 253 122 276 C101 272 83 286 78 303 C93 315 122 310 151 299 L158 252 L171 294 C195 311 230 317 242 302 C236 282 218 279 194 280 C188 259 186 239 190 219 C217 221 235 209 241 187 L225 178 C217 195 199 196 183 185 L170 150 Z'],
+            ['Животик','#fff7ec','M149 169 C133 195 140 235 153 247 C173 245 187 205 169 169 Z'],
+            ['Мордочка','#999faf','M128 113 Q140 99 150 109 L158 99 L164 112 C195 106 205 140 192 161 C177 182 143 180 125 173 C102 158 104 131 128 113 Z'],
+            ['Щічки','#fff7ec','M154 153 C136 133 110 142 98 153 L115 154 L102 164 L123 164 C142 184 178 185 194 165 L211 162 L197 155 L207 146 C186 139 172 144 154 153 Z'],
+            ['', '#fff','M132 144 C125 117 146 114 150 143 M156 143 C154 115 177 112 177 144 M148 170 L148 181 Q156 185 165 179 L165 167 Z'],
+            ['', '#262232','M140 128 Q146 135 144 146 L138 145 Z M166 126 Q173 135 169 145 L163 145 Z M148 148 Q156 143 164 148 Q159 161 152 154 Z M124 160 Q153 179 181 158'],
+            ['Морква','#ed8036','M229 185 Q217 176 226 158 C234 153 245 162 248 172 Q254 192 235 217 Q230 207 229 185 Z'],
+            ['Бадилля','#548d48','M235 161 Q224 146 228 140 Q240 143 241 156 Q246 139 255 140 Q255 154 244 164 Z'],
+            ['', '#fff8eb','M68 196 Q52 184 58 178 Q65 173 76 194 Q88 176 93 182 Q97 190 84 205 Q76 219 65 207 Z M224 179 Q216 170 226 169 Q239 179 248 177 Q255 181 247 190 Q240 200 226 193 Z']
+        ],
+        winter_duck:[
+            ['Пір’я','#252630','M142 51 Q122 22 133 13 Q151 34 158 44 Q154 18 163 16 Q174 39 178 50 Q180 33 190 31 L187 55 C207 67 213 92 204 119 C194 132 189 147 191 161 C216 180 209 225 184 238 L184 271 L164 275 L158 242 L142 241 L132 277 L116 272 L120 233 C98 223 86 206 91 179 L70 190 Q42 201 32 179 Q42 182 51 173 Q34 169 46 158 Q67 169 100 153 Q109 133 127 127 Q134 111 119 102 Q115 69 142 51 Z'],
+            ['Крило','#343541','M181 174 C209 163 220 137 226 123 Q227 108 234 109 Q241 113 237 127 Q246 113 250 119 Q252 127 242 139 Q255 130 258 136 Q254 149 237 156 C223 182 208 197 184 197 Z'],
+            ['Біле кільце','#fff9e8','M127 144 Q154 156 192 141 L190 157 Q158 174 123 158 Z'],
+            ['Дзьоб','#ffb038','M127 100 C104 85 78 92 60 105 Q93 104 115 122 C143 147 174 141 214 120 Q228 114 245 124 C247 107 230 97 209 103 C191 108 184 98 176 94 Q143 86 127 100 Z'],
+            ['', '#fff','M138 98 C129 59 153 57 157 93 Q150 99 138 98 Z M163 93 C161 60 183 59 186 97 Z'],
+            ['', '#2e2433','M147 74 Q153 72 153 92 L147 96 Z M176 74 Q183 77 182 94 L176 94 Z M116 118 Q151 139 211 119'],
+            ['Лапки','#ffae35','M117 268 Q101 274 75 278 Q59 280 63 290 Q69 297 91 297 L130 293 Q137 284 130 272 Z M165 273 Q183 271 201 282 Q230 283 229 292 Q220 305 197 298 L170 296 Q158 292 165 273 Z']
+        ],
+        martian:[
+            ['Костюм','#da493c','M141 133 Q161 124 180 136 L186 173 L227 195 L218 210 L179 193 L179 254 L162 256 L160 219 L151 255 L133 255 L135 191 L105 208 L93 196 L133 171 Z'],
+            ['Спідниця','#6ca654','M136 177 Q155 192 180 177 L208 227 L187 240 L172 222 L161 245 L145 224 L128 239 L110 227 Z'],
+            ['Черевики','#fff8f0','M133 250 Q143 256 154 252 Q160 283 132 297 Q103 312 76 300 C72 290 89 274 108 274 L127 266 Z M164 252 L181 250 L192 270 C217 274 239 287 235 299 Q203 312 176 294 Q161 281 164 252 Z'],
+            ['Рукавички','#fff8ec','M99 195 Q81 170 77 179 Q74 186 87 199 Q66 189 64 200 Q70 219 96 216 Q111 207 99 195 Z M222 195 Q240 171 246 181 Q250 189 237 199 Q254 188 258 198 Q257 216 238 220 Q217 216 222 195 Z'],
+            ['Обличчя','#242435','M112 88 Q158 61 207 92 L205 125 C195 158 126 158 113 125 Z'],
+            ['Шолом','#67a348','M102 123 Q91 113 102 92 C102 51 135 38 158 39 C195 37 223 57 221 92 Q233 110 216 123 L215 151 L196 160 L190 137 L202 101 Q162 83 118 101 L130 136 L124 158 L102 148 Z'],
+            ['Гребінь','#f2c85c','M146 43 L139 16 Q146 6 156 15 Q165 2 174 14 Q185 9 188 21 L176 42 Z'],
+            ['', '#fff','M137 98 Q148 92 154 98 L152 126 Q148 142 142 128 Z M165 98 Q175 93 183 98 L180 126 Q175 141 169 128 Z'],
+            ['', '#252238','M148 114 L150 122 L146 126 L146 116 Z M175 114 L177 122 L173 126 L173 116 Z M98 288 Q124 276 142 273 M184 273 Q207 278 222 291']
+        ],
+        tweety:[
+            ['Лапки','#e98837','M147 243 L145 273 Q101 276 94 291 Q100 308 135 303 Q150 301 160 287 L162 251 L169 287 Q184 306 212 303 Q235 300 231 288 Q218 277 181 273 L176 244 Z'],
+            ['Крильця','#edc136','M133 206 Q101 199 88 179 Q86 212 116 232 L135 230 L187 226 Q210 215 222 187 Q201 198 181 204 Z'],
+            ['Пір’я','#f9d541','M135 189 C102 184 77 159 83 125 C88 84 118 57 154 58 C201 52 230 79 237 114 C246 158 215 184 185 191 C193 210 187 246 168 256 C143 259 125 243 124 225 Q124 204 135 189 Z'],
+            ['Щічки','#ffeb86','M130 154 C115 143 102 149 100 161 Q112 181 137 185 Q156 204 178 185 Q206 180 221 159 C211 149 192 149 184 161 Q157 151 130 154 Z'],
+            ['', '#fff','M112 146 C97 120 119 100 129 114 Q138 127 133 152 Z M172 150 C162 113 188 101 197 118 Q204 139 193 152 Z'],
+            ['', '#5899d2','M124 123 C131 119 137 134 132 149 Q125 155 122 145 Z M184 122 C192 117 195 133 191 147 Q183 154 180 145 Z'],
+            ['', '#262338','M127 129 Q132 124 132 143 L127 147 Z M186 126 Q191 125 190 142 L184 147 Z M108 118 L105 111 M193 114 L201 109 M150 62 Q149 48 139 43 M159 61 Q157 46 161 40 M166 61 Q169 46 178 43'],
+            ['Дзьоб','#ed9634','M139 162 Q157 147 178 162 Q173 173 159 176 Q148 173 139 162 Z']
+        ],
+        coyote:[
+            ['Хвіст','#825b44','M187 217 C237 207 226 151 264 119 L263 139 L283 133 L271 157 L289 152 C280 204 235 243 185 242 Z'],
+            ['Хутро','#99704e','M146 117 C134 99 121 58 119 17 Q144 24 156 89 Q162 46 185 16 Q196 35 178 99 C196 114 198 132 184 159 Q171 178 179 191 C191 210 189 232 180 250 L189 279 Q215 278 233 295 Q237 308 206 308 L168 302 L152 255 L142 300 Q117 314 82 304 Q77 290 112 279 L119 244 Q106 218 125 188 Q144 158 146 117 Z'],
+            ['Вуха','#dfb284','M145 85 Q125 49 128 32 Q141 49 145 85 Z M170 84 Q177 47 185 34 Q184 62 170 84 Z'],
+            ['Груди','#ebc99b','M150 163 Q166 157 169 174 Q152 201 175 225 Q175 245 151 253 Q124 245 128 222 Q134 181 150 163 Z'],
+            ['Мордочка','#eccb9b','M139 123 Q144 109 160 113 Q178 107 189 119 L214 121 Q245 111 254 126 Q254 141 224 143 Q203 153 185 149 L171 157 L163 148 L151 157 L141 148 L127 151 L132 140 L118 139 Z'],
+            ['Очі','#f9dc72','M145 124 Q141 101 152 100 Q161 100 162 122 Z M165 121 Q165 99 178 101 Q187 107 183 122 Z'],
+            ['', '#2c2530','M151 112 L156 110 L156 121 L151 122 Z M175 109 L180 110 L179 121 L174 120 Z M246 120 Q266 112 269 125 Q268 135 252 134 Z M181 140 Q206 144 227 134 M143 103 L159 99 M167 98 L184 102'],
+            ['Лапи','#b68862','M127 178 Q104 183 87 210 Q76 219 91 229 Q108 217 138 200 Z M171 185 Q199 190 219 173 Q229 167 237 178 Q237 185 222 194 Q192 213 172 209 Z']
+        ]
+    };
+
+    var STUDIO_ART={
+        pines:[['Ялинки','#548c6e','M38 191 Q69 169 82 130 L67 134 Q91 104 103 62 Q114 105 139 133 L122 130 Q128 153 158 174 Q123 186 91 179 Q72 190 38 191 Z M599 183 Q629 150 646 105 Q665 154 696 174 Q678 184 652 178 Q633 187 599 183 Z'],['Сніг','#dcecf5','M10 299 Q139 256 229 284 Q331 326 460 288 Q612 249 738 282 L738 467 L10 467 Z']],
+        workshop:[['Вікно','#b7dcef','M40 69 Q40 37 79 37 H152 Q193 37 193 69 V226 H40 Z'],['Стіл','#ba8d66','M24 324 Q210 308 330 328 Q477 351 726 320 L726 467 H24 Z']],
+        space:[['Планета','#e1ad6a','M548 97 C522 40 591 10 628 42 C682 88 614 154 568 117 Z'],['Кільця','#b3c6e7','M495 123 C503 91 643 40 689 51 Q713 65 675 83 C630 106 535 143 495 123 Z'],['Ґрунт','#d2a0a1','M0 339 Q159 238 320 334 Q449 377 567 314 Q674 295 750 335 V470 H0 Z']],
+        coast:[['Хвилі','#85bde2','M0 258 C103 211 153 294 254 252 C354 206 417 295 503 254 Q679 208 750 263 L750 470 H0 Z'],['Острівець','#edcb91','M98 405 C88 354 245 327 360 359 Q490 383 593 420 Q530 465 387 463 H139 Z']],
+        town:[['Будинок','#eab48d','M26 129 L118 55 L222 125 L212 274 H36 Z'],['Дах','#bb6d72','M14 136 L117 47 L229 129 L218 147 L116 76 L28 153 Z'],['Доріжка','#ceb7a0','M72 459 Q180 276 394 333 Q542 365 685 297 L741 357 Q649 446 459 425 Q297 388 266 470 Z']],
+        canyon:[['Скелі','#d78e6a','M0 91 L84 81 Q111 129 81 161 L100 178 L77 238 L100 287 L0 308 Z M750 75 L658 87 L665 124 L637 162 L658 199 L630 244 L750 272 Z'],['Пісок','#e7c598','M0 306 Q123 283 229 322 Q366 357 514 318 Q647 280 750 318 V470 H0 Z']]
+    };
+    var STUDIO_PROPS={
+        letter:['Лист','#f2cb82','M19 18 Q57 12 113 17 L117 78 Q76 87 18 81 Z','M20 21 L64 55 L111 19 M21 75 L49 50 M115 74 L83 49'],
+        gift:['Подарунок','#c66583','M13 31 L49 19 L113 31 L111 88 L49 100 L13 83 Z','M18 33 L49 47 L110 33 M49 47 V98 M74 38 V94 M47 20 Q18 -2 35 0 Q51 4 54 21 Q77 -7 85 6 Q90 17 57 23'],
+        lantern:['Ліхтар','#efbe58','M35 27 Q31 9 58 7 Q87 8 80 28 L89 35 L80 82 Q84 92 58 94 Q31 94 37 82 L26 35 Z','M28 37 Q57 27 87 36 M37 77 Q60 84 80 77 M53 33 L48 80 M67 32 L71 80'],
+        telescope:['Телескоп','#87a9b9','M18 38 L93 10 L110 35 L49 73 L39 55 L24 59 Z','M90 13 L101 39 M61 54 L44 95 M61 54 L79 95 M61 56 L62 97'],
+        book:['Книга','#81a0d2','M14 24 Q38 10 63 26 Q89 10 113 22 L115 80 Q89 74 63 93 Q40 76 14 81 Z','M63 27 V92 M26 38 Q39 32 54 44 M27 55 Q40 49 53 59 M73 43 Q89 31 102 36 M72 60 Q89 49 101 55'],
+        sled:['Санчата','#9b6956','M15 46 Q47 23 104 33 L111 50 Q63 44 22 64 Z','M30 57 L28 79 M88 51 L88 71 M12 70 Q13 90 32 88 L105 73 M42 42 L50 56 M66 36 L73 50'],
+        kite:['Паперовий змій','#ce6f81','M18 51 Q44 17 68 4 Q88 24 106 50 Q89 64 60 91 Q31 66 18 51 Z','M18 51 Q63 37 106 50 M68 5 L60 91 Q73 98 61 108 Q51 114 74 116'],
+        fish:['Рибка','#e59370','M13 55 C37 26 79 30 95 48 L119 29 L114 78 L96 65 C68 87 33 77 13 55 Z','M47 40 Q40 60 48 71 M57 57 Q76 48 85 57 M28 51 L29 52'],
+        carriage:['Візок','#9bc27e','M12 34 Q56 23 110 33 L104 67 L24 80 Z','M19 52 L107 43 M44 49 L46 73 M79 45 L82 69 M48 77 C60 98 30 106 31 84 Q30 75 48 77 M100 69 C112 90 82 98 83 76 Q82 67 100 69']
+    };
+    var STUDIO_SCENES=[
+        ['Пошта в засніженому лісі','pines','winter_rabbit','martian','letter','sled','lantern'],
+        ['Майстерня різдвяних подарунків','workshop','winter_duck','tweety','gift','lantern','book'],
+        ['Марвін і кільця далекої планети','space','martian','winter_duck','telescope','book','gift'],
+        ['Твіті на морському березі','coast','tweety','winter_rabbit','fish','kite','letter'],
+        ['Койот і візок у каньйоні','canyon','coyote','tweety','carriage','kite','lantern'],
+        ['День листівок у містечку','town','winter_rabbit','coyote','letter','gift','book'],
+        ['Під зорями на Марсі','space','martian','tweety','telescope','lantern','kite'],
+        ['Санчата біля лісової стежки','pines','coyote','winter_duck','sled','carriage','gift']
     ];
 
     var WINTER_SCENES=[
@@ -197,7 +287,8 @@
         {id:'shapes',title:'Кольори та форми',sub:'Колір, форма, уважність',accent:'#ff86bd'},
         {id:'maze',title:'Робо-лабіринт',sub:'Логіка й напрямки',accent:'#6fd8db'},
         {id:'trace',title:'Проведи по лінії',sub:'Веди героя доріжкою до друга',accent:'#70d8ff'},
-        {id:'coloring',title:'Розмальовка',sub:'Векторні картинки та великі зони',accent:'#ff9fe3'},
+        {id:'coloring',title:'Майстерня кольору',sub:'Альбом із 8 ілюстраціями',accent:'#ff9fe3'},
+        {id:'artmemory',title:'Колір зник',sub:'Запам’ятай кольори картини',accent:'#f5c17c'},
         {id:'alphabet',title:'Абетка',sub:'Продовж ряд літер',accent:'#6fe3a6'},
         {id:'wordbuild',title:'Збери слово',sub:'Склади ціле слово з літер',accent:'#6fc7ff'},
         {id:'compare',title:'Більше чи менше',sub:'>, < та =',accent:'#ffbd69'},
@@ -1676,31 +1767,8 @@
                 circle(0,-.18,.20,'#f2c8aa');ctx.fillStyle='#e6c45a';ctx.beginPath();ctx.arc(0,-s*.22,s*.22,Math.PI,Math.PI*2);ctx.fill();ctx.beginPath();ctx.ellipse(-s*.18,-s*.12,s*.065,s*.18,-.18,0,Math.PI*2);ctx.ellipse(s*.18,-s*.12,s*.065,s*.18,.18,0,Math.PI*2);ctx.fill();
                 eye(-.065,-.17,.030,.040,'#72a4d6','#2b3744');eye(.065,-.17,.030,.040,'#72a4d6','#2b3744');mouthSmile(-.08,.05);poly([[0,.00],[-.28,.39],[.28,.39]],'#6fb4e8');poly([[-.10,.03],[-.18,.31],[0,.34],[.18,.31],[.10,.03]],'#fff');rr(-s*.07,-s*.02,s*.14,s*.07,s*.025,'#fff');
                 poly([[-.11,-.35],[-.02,-.42],[0,-.33]],'#4c77c9');poly([[.11,-.35],[.02,-.42],[0,-.33]],'#4c77c9');limb(-.20,.19,-.36,.31,'#f2c8aa',.040);limb(.20,.19,.36,.31,'#f2c8aa',.040);
-            }else if(k==='winter_rabbit'){
-                ctx.fillStyle=c;
-                ctx.beginPath();ctx.ellipse(-s*.13,-s*.33,s*.067,s*.22,-.23,0,Math.PI*2);
-                ctx.ellipse(s*.12,-s*.35,s*.063,s*.23,.19,0,Math.PI*2);ctx.fill();
-                ctx.fillStyle='#edaaac';ctx.beginPath();ctx.ellipse(-s*.13,-s*.35,s*.028,s*.15,-.23,0,Math.PI*2);
-                ctx.ellipse(s*.12,-s*.37,s*.026,s*.15,.19,0,Math.PI*2);ctx.fill();
-                circle(0,.18,.22,c);circle(0,-.075,.25,c);circle(-.095,.015,.128,'#f9f1e7');circle(.094,.015,.128,'#f9f1e7');
-                eye(-.085,-.14,.057,.077,'#5d7c9a');eye(.085,-.14,.057,.077,'#5d7c9a');
-                circle(0,-.023,.034,'#ab6680');mouthSmile(.004,.10);
-                rr(-s*.043,s*.084,s*.086,s*.067,s*.011,'#fff');limb(0,.09,0,.15,'#9ca6b6',.009);
-                limb(-.15,.18,-.29,.29,c,.095);limb(.15,.18,.29,.29,c,.095);
-                ctx.save();ctx.translate(s*.28,s*.25);ctx.rotate(.52);
-                rr(-s*.028,-s*.10,s*.056,s*.071,s*.015,'#69a94e');poly([[-.06,-.034],[.06,-.03],[.01,.16]],'#f39148');ctx.restore();
-                circle(-.12,.36,.083,c);circle(.12,.36,.083,c);
-                rr(-s*.19,s*.125,s*.38,s*.074,s*.033,a);rr(s*.11,s*.14,s*.094,s*.15,s*.018,a);
-            }else if(k==='winter_duck'){
-                circle(0,.16,.225,c);circle(0,-.11,.247,c);
-                poly([[-.14,-.282],[-.09,-.43],[-.031,-.342],[.04,-.445],[.09,-.313],[.14,-.36],[.15,-.272]],c);
-                eye(-.082,-.15,.063,.096,'#8aa7ba');eye(.081,-.15,.063,.096,'#8aa7ba');
-                ctx.fillStyle='#f6ba60';ctx.beginPath();ctx.ellipse(s*.018,-s*.008,s*.22,s*.078,-.05,0,Math.PI*2);
-                ctx.ellipse(s*.04,s*.037,s*.163,s*.054,.08,0,Math.PI*2);ctx.fill();limb(-.16,.022,.21,.025,'#925924',.015);
-                limb(-.15,.14,-.33,.26,c,.111);limb(.17,.14,.34,.25,c,.111);
-                rr(-s*.19,s*.33,s*.15,s*.065,s*.027,'#f6ba60');rr(s*.04,s*.33,s*.15,s*.065,s*.027,'#f6ba60');
-                rr(-s*.20,s*.10,s*.40,s*.073,s*.03,'#f4ecea');
-                rr(-s*.19,s*.16,s*.38,s*.073,s*.03,a);rr(-s*.18,s*.17,s*.083,s*.138,s*.02,a);
+            }else if(ILLUSTRATED_HEROES[k]){
+                drawIllustratedHero(ILLUSTRATED_HEROES[k],s);
             }else if(k==='winter_owl'){
                 ctx.save();ctx.rotate(-.31);rr(-s*.31,-s*.04,s*.22,s*.30,s*.095,'#518f2c');ctx.restore();
                 ctx.save();ctx.rotate(.31);rr(s*.085,-s*.04,s*.22,s*.30,s*.095,'#518f2c');ctx.restore();
@@ -1808,7 +1876,7 @@
             else if(id==='shapes'){ctx.beginPath();ctx.arc(-s*.45,0,s*.28,0,7);ctx.stroke();ctx.strokeRect(s*.08,-s*.28,s*.56,s*.56);}
             else if(id==='maze'){for(var m=0;m<4;m++){ctx.beginPath();ctx.moveTo(-s+m*s*.55,-s*.7);ctx.lineTo(-s+m*s*.55,s*.7);ctx.stroke();}}
             else if(id==='trace'){ctx.beginPath();ctx.moveTo(-s*.85,s*.4);ctx.quadraticCurveTo(-s*.1,-s*.75,s*.75,-s*.15);ctx.stroke();ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(-s*.85,s*.4,s*.12,0,7);ctx.fill();ctx.beginPath();ctx.arc(s*.75,-s*.15,s*.12,0,7);ctx.fill();}
-            else if(id==='coloring'){rr(-s*.9,-s*.7,s*1.8,s*1.4,s*.16,null,c,4);ctx.fillStyle=c;ctx.fillRect(-s*.55,-s*.2,s*.32,s*.58);ctx.fillRect(-s*.08,-s*.42,s*.32,s*.8);ctx.fillRect(s*.39,-s*.05,s*.32,s*.43);}
+            else if(id==='coloring'||id==='artmemory'){rr(-s*.9,-s*.7,s*1.8,s*1.4,s*.16,null,c,4);ctx.fillStyle=c;ctx.fillRect(-s*.55,-s*.2,s*.32,s*.58);ctx.fillRect(-s*.08,-s*.42,s*.32,s*.8);ctx.fillRect(s*.39,-s*.05,s*.32,s*.43);}
             else if(id==='alphabet'){text('А',0,0,s*1.15,c,'center',900);}
             else if(id==='wordbuild'){text('К_Т',0,0,s*.70,c,'center',900);}
             else if(id==='compare'){text('> <',0,0,s*.68,c,'center',900);}
@@ -2395,36 +2463,232 @@ function drawHeroes(){
             if(game.over)addHit(470,603,340,68,'replay',0);
         }
 
-        // ---------- Coloring: actual vector pictures, not rectangles ----------
-        var COLOR_PALETTE=['#ff6b6b','#ffd86d','#6de089','#6fc7ff','#9e8bff','#ff9ed6','#f4f7fb','#29354a'];
-        var COLOR_SCENES=[
-            {name:'Весела рибка',bg:'#103c61',regions:[{id:'body',shape:'ellipse',x:620,y:330,rx:150,ry:90,label:'Тіло'},{id:'tail',shape:'poly',p:[[470,330],[390,250],[390,410]],label:'Хвіст'},{id:'fin',shape:'poly',p:[[620,280],[690,205],[720,300]],label:'Плавник'},{id:'eye',shape:'circle',x:715,y:305,r:23,label:'Око'},{id:'bubble1',shape:'circle',x:835,y:245,r:30,label:'Бульбашка'},{id:'bubble2',shape:'circle',x:895,y:185,r:20,label:'Бульбашка'}]},
-            {name:'Космічна ракета',bg:'#182341',regions:[{id:'body',shape:'ellipse',x:625,y:330,rx:85,ry:175,label:'Корпус'},{id:'nose',shape:'poly',p:[[540,255],[625,105],[710,255]],label:'Ніс'},{id:'window',shape:'circle',x:625,y:300,r:42,label:'Вікно'},{id:'left',shape:'poly',p:[[545,360],[475,445],[555,430]],label:'Крило'},{id:'right',shape:'poly',p:[[705,360],[775,445],[695,430]],label:'Крило'},{id:'flame',shape:'poly',p:[[585,485],[625,590],[665,485]],label:'Полум’я'}]},
-            {name:'Котик',bg:'#2c283b',regions:[{id:'head',shape:'circle',x:630,y:280,r:118,label:'Голова'},{id:'ear1',shape:'poly',p:[[535,220],[530,105],[605,175]],label:'Вушко'},{id:'ear2',shape:'poly',p:[[655,175],[730,105],[725,220]],label:'Вушко'},{id:'body',shape:'ellipse',x:630,y:465,rx:135,ry:105,label:'Тіло'},{id:'paw1',shape:'ellipse',x:545,y:535,rx:48,ry:36,label:'Лапка'},{id:'paw2',shape:'ellipse',x:715,y:535,rx:48,ry:36,label:'Лапка'}]},
-            {name:'Будиночок',bg:'#26384d',regions:[{id:'wall',shape:'rect',x:480,y:300,w:300,h:230,label:'Стіни'},{id:'roof',shape:'poly',p:[[440,305],[630,135],[820,305]],label:'Дах'},{id:'door',shape:'rect',x:595,y:405,w:70,h:125,label:'Двері'},{id:'win1',shape:'rect',x:510,y:345,w:65,h:65,label:'Вікно'},{id:'win2',shape:'rect',x:690,y:345,w:65,h:65,label:'Вікно'},{id:'sun',shape:'circle',x:895,y:185,r:54,label:'Сонце'}]},
-            {name:'Робот',bg:'#1e3048',regions:[{id:'head',shape:'rect',x:535,y:165,w:190,h:125,label:'Голова'},{id:'body',shape:'rect',x:505,y:310,w:250,h:205,label:'Корпус'},{id:'eye1',shape:'circle',x:585,y:225,r:22,label:'Око'},{id:'eye2',shape:'circle',x:675,y:225,r:22,label:'Око'},{id:'arm1',shape:'rect',x:415,y:340,w:72,h:150,label:'Рука'},{id:'arm2',shape:'rect',x:773,y:340,w:72,h:150,label:'Рука'}]},
-            {name:'Квітка',bg:'#234134',regions:[{id:'center',shape:'circle',x:630,y:300,r:54,label:'Серединка'},{id:'p1',shape:'ellipse',x:630,y:205,rx:48,ry:72,label:'Пелюстка'},{id:'p2',shape:'ellipse',x:720,y:270,rx:72,ry:48,label:'Пелюстка'},{id:'p3',shape:'ellipse',x:540,y:270,rx:72,ry:48,label:'Пелюстка'},{id:'stem',shape:'rect',x:615,y:355,w:30,h:190,label:'Стебло'},{id:'leaf',shape:'ellipse',x:690,y:445,rx:65,ry:30,label:'Листок'}]}
-        ];
-        function coloringStart(){
-            var lv=levelOf('coloring'),scene=winterLevel(COLOR_SCENES,{name:'Різдвяна ялинка',bg:'#162f4d',regions:[
-                {id:'trunk',shape:'rect',x:607,y:472,w:56,h:61,label:'Стовбур'},
-                {id:'lower',shape:'poly',p:[[634,267],[454,481],[815,481]],label:'Нижні гілки'},
-                {id:'mid',shape:'poly',p:[[634,208],[490,407],[778,407]],label:'Середні гілки'},
-                {id:'top',shape:'poly',p:[[634,157],[526,324],[742,324]],label:'Верхівка'},
-                {id:'bulb',shape:'circle',x:634,y:150,r:28,label:'Вогник'},
-                {id:'gift',shape:'rect',x:756,y:475,w:86,h:68,label:'Подарунок'}]},lv),fills={};
-            game={kind:'coloring',level:lv,scene:scene,selected:0,colorIndex:0,fills:fills,over:false,msg:'↑/↓ колір · ←/→ зона · OK зафарбувати'};say('Розмалюй: '+scene.name+'.');
+        var COLOR_PALETTE=['#e96563','#f4ad53','#f3d969','#75b880','#73b7d9','#927dd3','#d77fb0','#fcf4e8','#7e584a','#36445e'];
+        var INK='#38344b';
+        var STUDIO_SCENERY={
+            pines:'M0 324 Q70 298 129 309 M503 329 Q593 294 750 322 M39 227 Q87 207 138 213 M51 212 Q87 191 122 195 M610 209 Q653 194 697 201 M121 97 L110 124 M667 146 L660 164',
+            workshop:'M40 109 H193 M115 39 V225 M44 185 Q80 164 117 180 Q159 197 191 176 M0 307 H750 M32 352 Q245 333 382 371 Q546 388 716 356 M65 424 Q185 415 255 434 M529 435 Q640 402 704 415',
+            space:'M9 367 Q70 342 121 370 Q79 391 33 378 M34 411 Q103 387 153 404 M457 386 Q511 349 565 377 Q546 394 476 394 M657 250 L663 267 L680 272 L663 279 L657 298 L651 279 L634 272 L651 266 Z M256 52 L260 66 L274 71 L260 75 L256 90 L252 76 L238 71 L252 66 Z',
+            coast:'M18 285 Q59 270 105 282 M128 310 Q166 297 232 306 M530 289 Q589 276 645 287 M558 323 Q628 302 689 318 M37 361 Q79 347 114 355 M521 442 Q554 431 579 439 M302 422 Q327 410 362 420',
+            town:'M42 177 Q66 158 87 177 V220 H42 Z M107 157 Q132 139 155 157 V215 H107 Z M170 243 V193 Q188 173 207 191 V245 M44 198 H84 M109 179 H153 M110 249 H152 M244 323 Q302 308 352 324 M505 424 L541 417 M588 409 L615 395',
+            canyon:'M19 131 L63 126 M11 184 L71 178 M0 235 L64 221 M675 124 L745 114 M660 185 L750 177 M665 234 L746 224 M14 350 Q57 335 133 352 M558 377 Q627 350 734 373 M244 412 L271 405 M295 431 L328 422'
+        };
+        var artPaths={};
+
+        function inkPath(d){
+            if(!artPaths[d])artPaths[d]=new Path2D(d);
+            return artPaths[d];
         }
-        function coloringComplete(){return Object.keys(game.fills).length>=game.scene.regions.length;}
-        function coloringPaint(){if(game.over)return;var reg=game.scene.regions[game.selected];game.fills[reg.id]=COLOR_PALETTE[game.colorIndex];good();celebrate(180);if(coloringComplete()){game.over=true;game.score=game.scene.regions.length*2;game.levelUp=finishLevel('coloring',game.score,game.scene.regions.length*2);say(game.levelUp?'Розмальовку завершено! Новий рівень!':'Розмальовку завершено!');celebrate(1800);}}
-        function colorRegionPath(r){ctx.beginPath();if(r.shape==='ellipse')ctx.ellipse(r.x,r.y,r.rx,r.ry,0,0,7);else if(r.shape==='circle')ctx.arc(r.x,r.y,r.r,0,7);else if(r.shape==='rect')ctx.rect(r.x,r.y,r.w,r.h);else if(r.shape==='poly'){ctx.moveTo(r.p[0][0],r.p[0][1]);for(var i=1;i<r.p.length;i++)ctx.lineTo(r.p[i][0],r.p[i][1]);ctx.closePath();}}
-        function regionBounds(r){if(r.shape==='circle')return [r.x-r.r,r.y-r.r,r.r*2,r.r*2];if(r.shape==='ellipse')return [r.x-r.rx,r.y-r.ry,r.rx*2,r.ry*2];if(r.shape==='rect')return [r.x,r.y,r.w,r.h];var xs=r.p.map(function(p){return p[0]}),ys=r.p.map(function(p){return p[1]}),minx=Math.min.apply(null,xs),maxx=Math.max.apply(null,xs),miny=Math.min.apply(null,ys),maxy=Math.max.apply(null,ys);return [minx,miny,maxx-minx,maxy-miny];}
-        function drawColoringFigure(scene){ctx.save();scene.regions.forEach(function(r,idx){var fill=game.fills[r.id]||'rgba(255,255,255,.035)',sel=idx===game.selected&&!game.over;colorRegionPath(r);ctx.fillStyle=fill;ctx.fill();ctx.strokeStyle=sel?'#fff':'rgba(235,246,255,.68)';ctx.lineWidth=sel?6:4;ctx.stroke();var b=regionBounds(r);if(!game.fills[r.id]&&b[2]>70&&b[3]>45)text(r.label,b[0]+b[2]/2,b[1]+b[3]/2,13,'rgba(255,255,255,.64)','center',750);addHit(b[0],b[1],b[2],b[3],'colorregion',idx);});ctx.restore();}
+
+        function paintInk(d,fill,width){
+            var path=inkPath(d);
+            if(fill){ctx.fillStyle=fill;ctx.fill(path);}
+            ctx.strokeStyle=INK;ctx.lineWidth=width;ctx.stroke(path);
+        }
+
+        function drawIllustratedHero(layers,size){
+            ctx.save();
+            ctx.shadowBlur=0;ctx.scale(size/330,size/330);ctx.translate(-160,-163);
+            ctx.lineJoin='round';ctx.lineCap='round';
+            layers.forEach(function(layer){paintInk(layer[2],layer[1],3.1);});
+            ctx.restore();
+        }
+
+        function studioSheet(index){
+            var scene=STUDIO_SCENES[index],layers=[],regions=[];
+            function add(parts,x,y,scale,prefix){
+                parts.forEach(function(part){
+                    var number=part[0]?regions.length:-1;
+                    var layer={name:part[0]?(prefix?prefix+' · '+part[0]:part[0]):'',color:part[1],
+                        d:part[2],detail:part[3],x:x,y:y,scale:scale,region:number};
+                    layers.push(layer);
+                    if(number>=0)regions.push(layer);
+                });
+            }
+            add(STUDIO_ART[scene[1]],0,0,1,'');
+            var heroes=[scene[2],scene[3]];
+            heroes.forEach(function(kind,i){
+                var h=HEROES.find(function(hero){return hero.kind===kind;});
+                var small=kind==='tweety',scale=small?.63:i===0?.91:.76;
+                add(ILLUSTRATED_HEROES[kind],i===0?194:462,365-320*scale,scale,h.ua);
+            });
+            var props=scene.slice(4),layout=[[37,325,1.2],[317,361,.86],[636,315,.96]];
+            props.forEach(function(key,i){
+                var point=layout[i],prop=STUDIO_PROPS[key];
+                add([prop],point[0],point[1],point[2],'');
+            });
+            return {name:scene[0],scenery:STUDIO_SCENERY[scene[1]],layers:layers,regions:regions,backdrop:STUDIO_ART[scene[1]].length};
+        }
+
+        function coloringStart(photo){
+            var lv=levelOf(photo?'artmemory':'coloring');
+            var index=photo?(lv-1)%STUDIO_SCENES.length:0;
+            game={kind:photo?'artmemory':'coloring',level:lv,index:index,scene:studioSheet(index),
+                selected:0,colorIndex:0,fills:{},over:false,photo:!!photo,stage:photo?'study':'choose',round:0,score:0};
+            if(photo)startArtMemoryRound();
+            else say('Обери ілюстрацію для розфарбовування.');
+        }
+
+        function studioChoose(){
+            game.stage='paint';game.selected=0;game.fills={};game.over=false;
+            say(game.scene.name+'. Стрілки ліворуч і праворуч обирають деталь.');
+        }
+
+        function studioChange(delta){
+            game.index=(game.index+delta+STUDIO_SCENES.length)%STUDIO_SCENES.length;
+            game.scene=studioSheet(game.index);
+        }
+
+        function coloringPaint(){
+            var key=game.selected;
+            game.fills[key]=COLOR_PALETTE[game.colorIndex];good();
+            if(!game.over&&Object.keys(game.fills).length===game.scene.regions.length){
+                game.over=true;game.score=game.scene.regions.length*2;
+                game.levelUp=finishLevel('coloring',game.score,game.score);
+                say('Ілюстрація готова. Можеш і далі змінювати кольори або повернутися до альбому.');
+                celebrate(1600);
+            }
+        }
+
+        function paintStudioSheet(x,y,width,filled,focused){
+            var scale=width/750;
+            ctx.save();ctx.translate(x,y);ctx.scale(scale,scale);ctx.lineJoin='round';ctx.lineCap='round';
+            ctx.beginPath();ctx.rect(0,0,750,470);ctx.clip();
+            ctx.fillStyle='#fff8eb';ctx.fillRect(0,0,750,470);
+            for(var i=0;i<24;i++){
+                var px=17+(i*73)%721,py=15+(i*47)%288;
+                ctx.fillStyle=i%3?'#d6a686':'#9a97ae';ctx.fillRect(px,py,2+(i%3),2+(i%3));
+            }
+            game.scene.layers.forEach(function(layer,i){
+                if(i===game.scene.backdrop){
+                    ctx.strokeStyle='#9d8790';ctx.lineWidth=2.1;ctx.setLineDash([6,4]);
+                    ctx.stroke(inkPath(game.scene.scenery));ctx.setLineDash([]);
+                }
+                var index=layer.region,fill=index<0?layer.color:filled==='all'?layer.color:filled[index]||'#faf1e1';
+                ctx.save();ctx.translate(layer.x,layer.y);ctx.scale(layer.scale,layer.scale);
+                paintInk(layer.d,index>=0&&index===focused&&!filled[index]?'#f7dfab':fill,3.4);
+                if(index>=0&&index===focused){
+                    ctx.strokeStyle='#ad632a';ctx.lineWidth=6;ctx.stroke(inkPath(layer.d));
+                }
+                if(layer.detail)paintInk(layer.detail,null,2.5);
+                ctx.restore();
+            });
+            ctx.restore();
+        }
+
+        function studioHit(x,y){
+            var px=x-64,py=y-124;
+            for(var i=game.scene.regions.length-1;i>=0;i--){
+                var layer=game.scene.regions[i];
+                if(ctx.isPointInPath(inkPath(layer.d),(px-layer.x)/layer.scale,(py-layer.y)/layer.scale))return i;
+            }
+            return -1;
+        }
+
         function drawColoring(){
-            bg();drawTop('РОЗМАЛЬОВКА','Рівень '+game.level+' · '+game.scene.name+' · '+Object.keys(game.fills).length+'/'+game.scene.regions.length);rr(315,112,650,470,28,game.scene.bg,'rgba(255,255,255,.18)',2);drawColoringFigure(game.scene);
-            for(var i=0;i<COLOR_PALETTE.length;i++){var x=360+i*75,y=621,sel=i===game.colorIndex;ctx.fillStyle=COLOR_PALETTE[i];ctx.beginPath();ctx.arc(x,y,25,0,7);ctx.fill();ctx.strokeStyle=sel?'#fff':'rgba(255,255,255,.2)';ctx.lineWidth=sel?5:2;ctx.stroke();addHit(x-30,y-30,60,60,'colorpick',i);}
-            var reg=game.scene.regions[game.selected];rr(988,175,225,190,20,'rgba(10,20,42,.78)','rgba(190,220,255,.12)',2);text('Зона',1100,207,14,'#9bb2d6','center',700);if(reg)wrappedText(reg.label,1100,260,185,30,21,'#fff','center',850,3);wrappedText(game.over?(game.levelUp?'Відкрито нову картинку. OK — далі.':'Готово! OK — ще раз.'):game.msg,1100,420,195,28,16,'#d7e5fa','center',720,5);if(game.over)addHit(990,380,220,110,'replay',0);
+            bg();
+            drawTop('МАЙСТЕРНЯ КОЛЬОРУ',game.stage==='choose'?(game.index+1)+' / '+STUDIO_SCENES.length+' ілюстрацій':
+                Object.keys(game.fills).length+' / '+game.scene.regions.length+' деталей');
+            rr(58,118,762,482,20,'#1c304e','#cab298',3);
+            paintStudioSheet(64,124,750,game.stage==='choose'?'all':game.fills,game.stage==='paint'?game.selected:-1);
+            rr(847,118,369,482,22,'#111f35','#637e95',2);
+            wrappedText(game.scene.name,1032,176,316,34,25,'#fff1d5','center',870,3);
+            if(game.stage==='choose'){
+                studioButton(891,270,132,'‹ Назад','studio_prev',-1);
+                studioButton(1040,270,132,'Далі ›','studio_prev',1);
+                studioButton(891,367,281,'Розфарбувати','studio_open',0);
+                text('← / → — гортати · OK — відкрити',1032,480,15,'#c6d8f1','center',700);
+            }else{
+                wrappedText(game.scene.regions[game.selected].name,1032,268,306,26,19,'#cfe2f1','center',760,3);
+                for(var i=0;i<COLOR_PALETTE.length;i++){
+                    var x=886+i%5*60,y=331+Math.floor(i/5)*64;
+                    rr(x,y,51,48,12,COLOR_PALETTE[i],i===game.colorIndex?'#fff':'#607386',i===game.colorIndex?4:1);
+                    addHit(x,y,51,48,'colorpick',i);
+                }
+                text(game.over?'Ілюстрація готова!':'← / → — деталь · ↑ / ↓ — колір',1032,497,17,'#d6e5f4','center',750);
+                text('OK — зафарбувати · Назад — до альбому',1032,537,14,'#c5daed','center',740);
+                addHit(64,124,750,470,'studio_paint',0);
+            }
         }
+
+        function studioButton(x,y,w,label,hit,value,focused){
+            rr(x,y,w,54,12,focused?'#4c668f':'#274768',focused?'#ffe7a8':'#7195bb',focused?3:1);
+            text(label,x+w/2,y+27,17,'#fff1d6','center',830);
+            addHit(x,y,w,54,hit,value);
+        }
+
+        function startArtMemoryRound(){
+            game.stage='study';game.selected=0;game.feedback='';
+            var last=game.scene.regions.length-1;
+            game.target=last-game.round;
+            var colors=[game.scene.regions[game.target].color],extras=[];
+            shuffle(game.scene.regions.map(function(region,i){return i;})).forEach(function(i){
+                var color=game.scene.regions[i].color;
+                if(colors.indexOf(color)<0&&extras.length<2){colors.push(color);extras.push(i);}
+            });
+            game.answers=shuffle([game.target].concat(extras));
+            say('Роздивись кольори. Коли будеш готовий, натисни ОК.');
+        }
+
+        function artMemoryAccept(){
+            if(game.stage==='study'){game.stage='guess';return;}
+            if(game.stage==='guess'){
+                if(game.answers[game.selected]!==game.target){bad();game.feedback='Ця деталь має свій колір. Придивись ще раз.';return;}
+                markCorrect(2);game.stage='solved';game.feedback='Правильно! Ти запам’ятав колір.';return;
+            }
+            if(game.stage==='solved'){
+                game.round++;
+                if(game.round>=3){
+                    game.over=true;game.stage='over';game.levelUp=finishLevel('artmemory',game.score,6);
+                    celebrate(1200);return;
+                }
+                startArtMemoryRound();return;
+            }
+            coloringStart(true);
+        }
+
+        function drawArtMemory(){
+            bg();
+            drawTop('КОЛІР ЗНИК','Раунд '+Math.min(game.round+1,3)+' / 3 · '+game.score+' ★');
+            if(game.over){drawFinishArt('artmemory',game.levelUp,game.score);return;}
+            var fills={};
+            game.scene.regions.forEach(function(layer,i){if(i!==game.target||game.stage!=='guess')fills[i]=layer.color;});
+            paintStudioSheet(64,124,750,fills,game.stage==='guess'?game.target:-1);
+            rr(847,118,369,482,22,'#111f35','#637e95',2);
+            wrappedText(game.stage==='study'?'Запам’ятай кольори':game.stage==='solved'?'Колір повернувся!':
+                'Який колір був у цієї деталі?',1032,176,310,35,26,'#fff1d5','center',850,3);
+            if(game.stage==='guess'){
+                wrappedText(game.scene.regions[game.target].name,1032,260,300,25,18,'#d6e5f7','center',780,3);
+                game.answers.forEach(function(index,i){
+                    var x=887+i*100;
+                    rr(x,329,83,73,14,game.scene.regions[index].color,game.selected===i?'#fff':'#617993',game.selected===i?5:2);
+                    addHit(x,329,83,73,'art_answer',i);
+                });
+            }else studioButton(886,337,288,game.stage==='study'?'Почати перевірку':'Далі','art_continue',0,true);
+            if(game.feedback)wrappedText(game.feedback,1032,487,315,26,18,'#ffe8b5','center',740,3);
+        }
+
+        function studioInput(name){
+            if(name==='back'){
+                if(game.photo&&game.stage==='guess'){game.stage='study';game.feedback='';return;}
+                if(!game.photo&&game.stage==='paint'){game.stage='choose';return;}
+                screen='hub';game=null;updateCaption();return;
+            }
+            var delta=name==='left'?-1:1,arrows=name==='left'||name==='right';
+            if(game.photo){
+                if(arrows&&game.stage==='guess')game.selected=(game.selected+delta+3)%3;
+                if(name==='ok')artMemoryAccept();
+            }else if(game.stage==='choose'){
+                if(arrows)studioChange(delta);
+                if(name==='ok')studioChoose();
+            }else{
+                var count=game.scene.regions.length;
+                if(arrows)game.selected=(game.selected+delta+count)%count;
+                if(name==='up'||name==='down')game.colorIndex=(game.colorIndex+(name==='up'?-1:1)+COLOR_PALETTE.length)%COLOR_PALETTE.length;
+                if(name==='ok')coloringPaint();
+            }
+        }
+
 
         // ---------- Masks ----------
         function masksStart(){game={kind:'masks',selected:0,level:1,over:false,msg:'Маски з телефона можна одразу вибрати як героя.'};say('Маски й фото. Обери свого героя або додай фото з телефона.');}
@@ -3241,7 +3505,7 @@ function drawHeroes(){
             else if(id==='memory')memoryStart();
             else if(id==='maze')mazeStart();
             else if(id==='trace')traceStart();
-            else if(id==='coloring')coloringStart();
+            else if(id==='coloring'||id==='artmemory')coloringStart(id==='artmemory');
             else if(id==='crossword')crosswordStart();
             else if(id==='masks')masksStart();
             else if(id==='shadow')shadowStart();
@@ -3343,8 +3607,8 @@ function drawHeroes(){
                     if(game.over&&name==='ok')mazeStart();else if(name==='left')mazeMove(-1,0);else if(name==='right')mazeMove(1,0);else if(name==='up')mazeMove(0,-1);else if(name==='down')mazeMove(0,1);if(name==='back')screen='hub';
                 }else if(game.kind==='trace'){
                     if(game.over&&name==='ok')traceStart();else if(name==='left')traceMove(-1,0);else if(name==='right')traceMove(1,0);else if(name==='up')traceMove(0,-1);else if(name==='down')traceMove(0,1);if(name==='back')screen='hub';
-                }else if(game.kind==='coloring'){
-                    var rn=game.scene.regions.length;if(game.over&&name==='ok')coloringStart();else{if(name==='left')game.selected=(game.selected+rn-1)%rn;if(name==='right')game.selected=(game.selected+1)%rn;if(name==='up')game.colorIndex=(game.colorIndex+COLOR_PALETTE.length-1)%COLOR_PALETTE.length;if(name==='down')game.colorIndex=(game.colorIndex+1)%COLOR_PALETTE.length;if(name==='ok')coloringPaint();}if(name==='back')screen='hub';
+                }else if(game.kind==='coloring'||game.kind==='artmemory'){
+                    studioInput(name);return;
                 }else if(game.kind==='masks'){
                     var mn=maskHeroes().length||1;if(name==='left')game.selected=(game.selected+mn-1)%mn;if(name==='right')game.selected=(game.selected+1)%mn;if(name==='up')game.selected=(game.selected+mn*3-4)%mn;if(name==='down')game.selected=(game.selected+4)%mn;if(name==='ok'&&maskHeroes().length){chooseMaskHero(game.selected);}if(name==='back')screen='hub';
                 }else if(game.kind==='crossword'){
@@ -3399,7 +3663,11 @@ function drawHeroes(){
             else if(z.type==='maze'){
                 var x=z.index%game.w,y=Math.floor(z.index/game.w),dx=x-game.px,dy=y-game.py;if(Math.abs(dx)+Math.abs(dy)===1)mazeMove(dx,dy);
             }else if(z.type==='trace'){game.px=p.x;game.py=p.y;traceSnap();}
-            else if(z.type==='colorregion'){game.selected=z.index;coloringPaint();}
+            else if(z.type==='studio_paint'){var region=studioHit(p.x,p.y);if(region>=0){game.selected=region;coloringPaint();}}
+            else if(z.type==='studio_prev'){studioChange(z.index);}
+            else if(z.type==='studio_open'){studioChoose();}
+            else if(z.type==='art_continue'){artMemoryAccept();}
+            else if(z.type==='art_answer'){game.selected=z.index;artMemoryAccept();}
             else if(z.type==='colorpick'){game.colorIndex=z.index;}
             else if(z.type==='maskhero'){game.selected=z.index;chooseMaskHero(z.index);}
             else if(z.type==='shadowopt'&&game.kind==='shadow'){game.selected=z.index;shadowAnswer();}
@@ -3426,6 +3694,7 @@ function drawHeroes(){
                 else if(game.kind==='maze')drawMaze();
                 else if(game.kind==='trace')drawTrace();
                 else if(game.kind==='coloring')drawColoring();
+                else if(game.kind==='artmemory')drawArtMemory();
                 else if(game.kind==='crossword')drawCrossword();
                 else if(game.kind==='masks')drawMasks();
                 else if(game.kind==='shadow')drawShadow();
@@ -3490,14 +3759,14 @@ function drawHeroes(){
     function openArcade(){
         if(!ensureGameComponent())return;
         try{
-            Lampa.Activity.push({url:'y7://games/4.8.1',title:'Y7 Ігри',component:COMPONENT,page:1});
+            Lampa.Activity.push({url:'y7://games/4.8.2',title:'Y7 Ігри',component:COMPONENT,page:1});
             setTimeout(function(){try{if(!document.querySelector('.y7a-root')&&Lampa.Noty&&Lampa.Noty.show)Lampa.Noty.show('Y7 Ігри не відкрились. Перезапусти Lampa один раз.');}catch(e){}},900);
         }catch(e){try{if(Lampa.Noty&&Lampa.Noty.show)Lampa.Noty.show('Y7 Ігри: '+String(e&&e.message||e));}catch(_e){}}
     }
 
     function openAquarium(screensaver){
         if(!ensureGameComponent())return;
-        try{window.__Y7_START_AQUARIUM__=true;window.__Y7_AQUARIUM_SCREENSAVER__=!!screensaver;Lampa.Activity.push({url:'y7://aquarium/4.8.1',title:'Y7 Акваріум',component:COMPONENT,page:1});}catch(e){try{if(Lampa.Noty&&Lampa.Noty.show)Lampa.Noty.show('Y7 Акваріум: '+String(e&&e.message||e));}catch(_e){}}
+        try{window.__Y7_START_AQUARIUM__=true;window.__Y7_AQUARIUM_SCREENSAVER__=!!screensaver;Lampa.Activity.push({url:'y7://aquarium/4.8.2',title:'Y7 Акваріум',component:COMPONENT,page:1});}catch(e){try{if(Lampa.Noty&&Lampa.Noty.show)Lampa.Noty.show('Y7 Акваріум: '+String(e&&e.message||e));}catch(_e){}}
     }
 
     var Y7_IDLE_LAST=Date.now(),Y7_IDLE_TIMER=0,Y7_IDLE_MOVE=0;
@@ -3565,7 +3834,7 @@ function drawHeroes(){
                 Lampa.SettingsApi.addParam({
                     component:SETTINGS_COMPONENT,
                     param:{name:'y7_games_open',type:'trigger'},
-                    field:{name:'Запустити Y7 Ігри',description:'37 різних ігор: слова, речення, математика, логіка, емоції, безпека, лабіринти, гумор, галерея та призи.'},
+                    field:{name:'Запустити Y7 Ігри',description:'38 різних ігор: слова, речення, математика, логіка, емоції, безпека, лабіринти, гумор, галерея та призи.'},
                     onChange:function(){try{Lampa.Storage.set('y7_games_open',false);}catch(e){}openArcade();}
                 });
                 Lampa.SettingsApi.addParam({
