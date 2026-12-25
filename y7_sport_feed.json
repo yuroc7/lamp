@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "version": "1.1.8",
-  "updated_at": "2026-12-25T00:46:06.294472Z",
+  "updated_at": "2026-12-25T07:02:33.258633Z",
   "timezone": "Europe/Kyiv",
   "fixtures": [
     {
@@ -22,7 +22,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "leipzig",
       "away_key": "shakhtar",
       "related_events": []
@@ -45,7 +45,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "shakhtar",
       "away_key": "realmadrid",
       "related_events": []
@@ -68,7 +68,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "bodoglimt",
       "away_key": "atleticomadrid",
       "related_events": []
@@ -91,7 +91,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "galatasaray",
       "away_key": "feyenoord",
       "related_events": []
@@ -114,7 +114,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "realmadrid",
       "away_key": "lask",
       "related_events": []
@@ -137,7 +137,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "inter",
       "away_key": "liverpool",
       "related_events": []
@@ -160,7 +160,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "astonvilla",
       "away_key": "bdortmund",
       "related_events": []
@@ -183,7 +183,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "porto",
       "away_key": "slaviapraha",
       "related_events": []
@@ -206,7 +206,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "lille",
       "away_key": "slovanbratislava",
       "related_events": []
@@ -229,7 +229,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "stuttgart",
       "away_key": "clubbrugge",
       "related_events": []
@@ -252,7 +252,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "aekathens",
       "away_key": "roma",
       "related_events": []
@@ -275,7 +275,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "fenerbahce",
       "away_key": "villarreal",
       "related_events": []
@@ -298,7 +298,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "sabah",
       "away_key": "napoli",
       "related_events": []
@@ -321,7 +321,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "sporting",
       "away_key": "barcelona",
       "related_events": []
@@ -344,7 +344,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "manchesterunited",
       "away_key": "bayern",
       "related_events": []
@@ -367,7 +367,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "realbetis",
       "away_key": "arsenal",
       "related_events": []
@@ -390,7 +390,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "como",
       "away_key": "psg",
       "related_events": []
@@ -413,7 +413,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "lens",
       "away_key": "mancity",
       "related_events": []
@@ -436,7 +436,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "viking",
       "away_key": "psv",
       "related_events": []
@@ -459,7 +459,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "olympiacos",
       "away_key": "hoffenheim",
       "related_events": []
@@ -482,7 +482,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "realsociedad",
       "away_key": "viktoriaplzen",
       "related_events": []
@@ -505,7 +505,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "ferencvaros",
       "away_key": "juventus",
       "related_events": []
@@ -528,7 +528,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "sturmgraz",
       "away_key": "oficrete",
       "related_events": []
@@ -551,7 +551,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "jagiellonia",
       "away_key": "lyon",
       "related_events": []
@@ -574,7 +574,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "besiktas",
       "away_key": "unionsg",
       "related_events": []
@@ -597,7 +597,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "nec",
       "away_key": "benfica",
       "related_events": []
@@ -620,7 +620,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "lillestrom",
       "away_key": "bournemouth",
       "related_events": []
@@ -643,7 +643,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "araratarmenia",
       "away_key": "celje",
       "related_events": []
@@ -666,7 +666,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "leverkusen",
       "away_key": "salzburg",
       "related_events": []
@@ -689,7 +689,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "azalkmaar",
       "away_key": "gnkdinamo",
       "related_events": []
@@ -712,7 +712,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "celtic",
       "away_key": "marseille",
       "related_events": []
@@ -735,7 +735,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "rennes",
       "away_key": "omonia",
       "related_events": []
@@ -758,7 +758,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "anderlecht",
       "away_key": "sunderland",
       "related_events": []
@@ -781,7 +781,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "lechpoznan",
       "away_key": "torreense",
       "related_events": []
@@ -804,7 +804,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "crystalpalace",
       "away_key": "spartapraha",
       "related_events": []
@@ -827,7 +827,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "hbeersheva",
       "away_key": "celta",
       "related_events": []
@@ -850,7 +850,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "levskisofia",
       "away_key": "milan",
       "related_events": []
@@ -873,7 +873,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "psg",
       "away_key": "galatasaray",
       "related_events": []
@@ -896,7 +896,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "bayern",
       "away_key": "realbetis",
       "related_events": []
@@ -919,7 +919,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "liverpool",
       "away_key": "lens",
       "related_events": []
@@ -942,7 +942,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "mancity",
       "away_key": "sporting",
       "related_events": []
@@ -965,7 +965,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "arsenal",
       "away_key": "sabah",
       "related_events": []
@@ -988,7 +988,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "barcelona",
       "away_key": "como",
       "related_events": []
@@ -1011,7 +1011,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "atleticomadrid",
       "away_key": "fenerbahce",
       "related_events": []
@@ -1034,7 +1034,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "bdortmund",
       "away_key": "aekathens",
       "related_events": []
@@ -1057,7 +1057,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "roma",
       "away_key": "lille",
       "related_events": []
@@ -1080,7 +1080,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "clubbrugge",
       "away_key": "bodoglimt",
       "related_events": []
@@ -1103,7 +1103,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "psv",
       "away_key": "stuttgart",
       "related_events": []
@@ -1126,7 +1126,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "feyenoord",
       "away_key": "leipzig",
       "related_events": []
@@ -1149,7 +1149,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "napoli",
       "away_key": "viking",
       "related_events": []
@@ -1172,7 +1172,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "villarreal",
       "away_key": "manchesterunited",
       "related_events": []
@@ -1195,7 +1195,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "slaviapraha",
       "away_key": "astonvilla",
       "related_events": []
@@ -1218,7 +1218,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "slovanbratislava",
       "away_key": "inter",
       "related_events": []
@@ -1241,7 +1241,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "lask",
       "away_key": "porto",
       "related_events": []
@@ -1264,7 +1264,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "benfica",
       "away_key": "azalkmaar",
       "related_events": []
@@ -1287,7 +1287,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "juventus",
       "away_key": "realsociedad",
       "related_events": []
@@ -1310,7 +1310,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "milan",
       "away_key": "araratarmenia",
       "related_events": []
@@ -1333,7 +1333,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "lyon",
       "away_key": "leverkusen",
       "related_events": []
@@ -1356,7 +1356,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "marseille",
       "away_key": "anderlecht",
       "related_events": []
@@ -1379,7 +1379,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "viktoriaplzen",
       "away_key": "jagiellonia",
       "related_events": []
@@ -1402,7 +1402,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "unionsg",
       "away_key": "celtic",
       "related_events": []
@@ -1425,7 +1425,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "gnkdinamo",
       "away_key": "sturmgraz",
       "related_events": []
@@ -1448,7 +1448,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "salzburg",
       "away_key": "crystalpalace",
       "related_events": []
@@ -1471,7 +1471,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "spartapraha",
       "away_key": "rennes",
       "related_events": []
@@ -1494,7 +1494,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "bournemouth",
       "away_key": "hbeersheva",
       "related_events": []
@@ -1517,7 +1517,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "sunderland",
       "away_key": "levskisofia",
       "related_events": []
@@ -1540,7 +1540,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "celje",
       "away_key": "nec",
       "related_events": []
@@ -1563,7 +1563,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "omonia",
       "away_key": "besiktas",
       "related_events": []
@@ -1586,7 +1586,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "celta",
       "away_key": "lillestrom",
       "related_events": []
@@ -1609,7 +1609,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "hoffenheim",
       "away_key": "ferencvaros",
       "related_events": []
@@ -1632,7 +1632,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "torreense",
       "away_key": "olympiacos",
       "related_events": []
@@ -1655,55 +1655,13 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "home_key": "oficrete",
       "away_key": "lechpoznan",
       "related_events": []
     }
   ],
   "livetv": [
-    {
-      "id": "805975629",
-      "title": "ПВД СК – Башундхара Кингз",
-      "url": "https://livetv.sx/ua/eventinfo/805975629_pvd_sk_bashundhara_kingz/",
-      "sport": "football",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-25T08:30:00Z",
-      "ends_at": "2026-12-25T10:20:00Z",
-      "checked_at": "2026-12-25T00:46:12.335867Z"
-    },
-    {
-      "id": "806243706",
-      "title": "Дакка Уондерерс Клаб – Бангладеш Поліс",
-      "url": "https://livetv.sx/ua/eventinfo/806243706_dakka_uonderers_klab_bangladesh_polis/",
-      "sport": "football",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-25T08:30:00Z",
-      "ends_at": "2026-12-25T10:20:00Z",
-      "checked_at": "2026-12-25T00:46:12.368254Z"
-    },
-    {
-      "id": "807824574",
-      "title": "Мохаммедан – Чаттограм Сіті",
-      "url": "https://livetv.sx/ua/eventinfo/807824574_mohammedan_chattogram_siti/",
-      "sport": "football",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-25T08:30:00Z",
-      "ends_at": "2026-12-25T10:20:00Z",
-      "checked_at": "2026-12-25T00:46:12.962053Z"
-    },
     {
       "id": "805390110",
       "title": "Іст Бенгал (Ж) – Нітра ФА (Ж)",
@@ -1716,104 +1674,7 @@
       "p2p": [],
       "kickoff": "2026-12-25T09:30:00Z",
       "ends_at": "2026-12-25T11:20:00Z",
-      "checked_at": "2026-12-25T00:46:12.992945Z"
-    },
-    {
-      "id": "799172232",
-      "title": "Філадельфія Іглс – Г`юстон Тексанс",
-      "url": "https://livetv.sx/ua/eventinfo/799172232_filadelfia_iglz_hyston_teksans/",
-      "sport": "hockey",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "Хокей. Білорусь. Вища Ліга",
-      "browser_options": 0,
-      "acestream_options": 3,
-      "player_info": "Опис варіантів на сторінці; робота не перевірена",
-      "players": [
-        {
-          "kind": "embed",
-          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=269469&lang=ua&eid=799172232&lid=3093248&ci=142&si=27",
-          "title": "LiveTV · tvope · iframe",
-          "verified": false,
-          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
-        },
-        {
-          "kind": "embed",
-          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=269470&lang=ua&eid=799172232&lid=3111038&ci=142&si=27",
-          "title": "LiveTV · tvope · iframe",
-          "verified": false,
-          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
-        },
-        {
-          "kind": "embed",
-          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=272104&lang=ua&eid=799172232&lid=3103317&ci=142&si=27",
-          "title": "LiveTV · tvope · iframe",
-          "verified": false,
-          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
-        },
-        {
-          "kind": "embed",
-          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=272548&lang=ua&eid=799172232&lid=3110409&ci=142&si=27",
-          "title": "LiveTV · tvope · iframe",
-          "verified": false,
-          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
-        },
-        {
-          "kind": "embed",
-          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=268641&lang=ua&eid=799172232&lid=3096265&ci=142&si=27",
-          "title": "LiveTV · tvope · iframe",
-          "verified": false,
-          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
-        },
-        {
-          "kind": "embed",
-          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=268817&lang=ua&eid=799172232&lid=3099459&ci=142&si=27",
-          "title": "LiveTV · tvope · iframe",
-          "verified": false,
-          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
-        }
-      ],
-      "p2p": [
-        {
-          "kind": "acestream",
-          "provider": "livetv",
-          "id": "36cad67fed5a739757a9db844a551aa845a8d51b",
-          "event_id": "799172232",
-          "title": "LiveTV · AceStream",
-          "requires_bridge": true,
-          "verified": false
-        },
-        {
-          "kind": "acestream",
-          "provider": "livetv",
-          "id": "bba1905fcd1c4975aec544047bf8e4cd23ce3fe0",
-          "event_id": "799172232",
-          "title": "LiveTV · AceStream",
-          "requires_bridge": true,
-          "verified": false
-        },
-        {
-          "kind": "acestream",
-          "provider": "livetv",
-          "id": "eab7aeef0218ce8b0752e596e4792b69eda4df5e",
-          "event_id": "799172232",
-          "title": "LiveTV · AceStream",
-          "requires_bridge": true,
-          "verified": false
-        },
-        {
-          "kind": "acestream",
-          "provider": "livetv",
-          "id": "79f10c6c6168e42bfc606f3f7b9e5f3ca79dedab",
-          "event_id": "799172232",
-          "title": "LiveTV · AceStream",
-          "requires_bridge": true,
-          "verified": false
-        }
-      ],
-      "kickoff": "2026-12-25T01:15:00Z",
-      "ends_at": "2026-12-25T03:15:00Z",
-      "checked_at": "2026-12-25T00:46:12.611962Z"
+      "checked_at": "2026-12-25T07:02:39.935851Z"
     },
     {
       "id": "808303667",
@@ -1823,53 +1684,120 @@
       "provider": "LiveTV",
       "playable": false,
       "competition": "Хокей. Білорусь. Вища Ліга",
-      "players": [],
+      "browser_options": 1,
+      "acestream_options": 0,
+      "player_info": "Опис варіантів на сторінці; робота не перевірена",
+      "players": [
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=270937&lang=ua&eid=808303667&lid=3103403&ci=707&si=4",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        },
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=alieztv&c=242328&lang=ua&eid=808303667&lid=2968715&ci=707&si=4",
+          "title": "LiveTV · alieztv · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        },
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=270504&lang=ua&eid=808303667&lid=3112442&ci=707&si=4",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        }
+      ],
       "p2p": [],
       "kickoff": "2026-12-25T05:00:00Z",
       "ends_at": "2026-12-25T07:30:00Z",
-      "checked_at": "2026-12-25T00:46:13.565047Z"
+      "checked_at": "2026-12-25T07:02:39.429537Z"
     },
     {
       "id": "788521122",
       "title": "Магнітка – Динамо СПб",
-      "url": "https://livetv.sx/ua/eventinfo/788521122_magnitka_dinamo_spb/",
+      "url": "https://livetv.sx/ua/eventinfo/788521122_magnitka_magnitogorsk_dinamo_sankt_peterburg/",
       "sport": "hockey",
       "provider": "LiveTV",
       "playable": false,
-      "competition": "Хокей. Росія. ВХЛ",
+      "competition": "Хокей. Білорусь. Вища Ліга",
       "players": [],
       "p2p": [],
       "kickoff": "2026-12-25T08:00:00Z",
       "ends_at": "2026-12-25T10:10:00Z",
-      "checked_at": "2026-12-25T00:46:14.259184Z"
+      "checked_at": "2026-12-25T07:02:39.727750Z"
     },
     {
       "id": "805309526",
       "title": "Тбіліський університет – Ломіса",
-      "url": "https://livetv.sx/ua/eventinfo/805309526_tbiliskiy_universitet_lomisa/",
+      "url": "https://livetv.sx/ua/eventinfo/805309526_tbilisi_university_lomisa/",
       "sport": "hockey",
       "provider": "LiveTV",
       "playable": false,
-      "competition": "Хокей. Росія. ВХЛ",
+      "competition": "Хокей. Білорусь. Вища Ліга",
       "players": [],
       "p2p": [],
       "kickoff": "2026-12-25T08:00:00Z",
       "ends_at": "2026-12-25T09:50:00Z",
-      "checked_at": "2026-12-25T00:46:14.645039Z"
+      "checked_at": "2026-12-25T07:02:39.503716Z"
     },
     {
       "id": "772376737",
       "title": "Сідней Кінгз – Хокс",
-      "url": "https://livetv.sx/ua/eventinfo/772376737_sidney_kingz_hoks/",
-      "sport": "basketball",
+      "url": "https://livetv.sx/ua/eventinfo/772376737_sidney_kingz_illavarra_hoks/",
+      "sport": "hockey",
       "provider": "LiveTV",
       "playable": false,
-      "competition": "Баскетбол. Австралія. НБЛ",
+      "competition": "Хокей. Білорусь. Вища Ліга",
       "players": [],
       "p2p": [],
       "kickoff": "2026-12-25T08:30:00Z",
       "ends_at": "2026-12-25T10:30:00Z",
-      "checked_at": "2026-12-25T00:46:14.887047Z"
+      "checked_at": "2026-12-25T07:02:39.367740Z"
+    },
+    {
+      "id": "805975629",
+      "title": "ПВД СК – Башундхара Кингз",
+      "url": "https://livetv.sx/ua/eventinfo/805975629_pvd_sk_bashundhara_kingz/",
+      "sport": "hockey",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T08:30:00Z",
+      "ends_at": "2026-12-25T10:20:00Z",
+      "checked_at": "2026-12-25T07:02:40.567813Z"
+    },
+    {
+      "id": "806243706",
+      "title": "Дакка Уондерерс Клаб – Бангладеш Поліс",
+      "url": "https://livetv.sx/ua/eventinfo/806243706_dakka_uonderers_klab_bangladesh_polis/",
+      "sport": "hockey",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T08:30:00Z",
+      "ends_at": "2026-12-25T10:20:00Z",
+      "checked_at": "2026-12-25T07:02:40.688717Z"
+    },
+    {
+      "id": "807824574",
+      "title": "Мохаммедан – Чаттограм Сіті",
+      "url": "https://livetv.sx/ua/eventinfo/807824574_mohammedan_dakka_chattogram_siti/",
+      "sport": "hockey",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T08:30:00Z",
+      "ends_at": "2026-12-25T10:20:00Z",
+      "checked_at": "2026-12-25T07:02:40.617568Z"
     },
     {
       "id": "772444088",
@@ -1878,31 +1806,31 @@
       "sport": "hockey",
       "provider": "LiveTV",
       "playable": false,
-      "competition": "Хокей. КХЛ",
+      "competition": "Хокей. Білорусь. Вища Ліга",
       "players": [],
       "p2p": [],
       "kickoff": "2026-12-25T09:00:00Z",
       "ends_at": "2026-12-25T11:10:00Z",
-      "checked_at": "2026-12-25T00:46:14.451512Z"
+      "checked_at": "2026-12-25T07:02:41.034866Z"
     },
     {
       "id": "772443799",
       "title": "Номад – Іртиш Павлодар",
-      "url": "https://livetv.sx/ua/eventinfo/772443799_nomad_irtish_pavlodar/",
+      "url": "https://livetv.sx/ua/eventinfo/772443799_nomad_irtish/",
       "sport": "hockey",
       "provider": "LiveTV",
       "playable": false,
-      "competition": "Хокей. Казахстан. Чемпіонат",
+      "competition": "Хокей. Білорусь. Вища Ліга",
       "players": [],
       "p2p": [],
       "kickoff": "2026-12-25T09:00:00Z",
       "ends_at": "2026-12-25T11:10:00Z",
-      "checked_at": "2026-12-25T00:46:15.548067Z"
+      "checked_at": "2026-12-25T07:02:41.566705Z"
     },
     {
       "id": "810582149",
       "title": "Яструби – Нафтохімік",
-      "url": "https://livetv.sx/ua/eventinfo/810582149_yastrubi_naftohimik/",
+      "url": "https://livetv.sx/ua/eventinfo/810582149_yastreby_neftekhimik/",
       "sport": "hockey",
       "provider": "LiveTV",
       "playable": false,
@@ -1911,12 +1839,12 @@
       "p2p": [],
       "kickoff": "2026-12-25T09:00:00Z",
       "ends_at": "2026-12-25T11:10:00Z",
-      "checked_at": "2026-12-25T00:46:16.044967Z"
+      "checked_at": "2026-12-25T07:02:41.867797Z"
     },
     {
       "id": "810582150",
       "title": "Білорусь до 18 – Ведмеді",
-      "url": "https://livetv.sx/ua/eventinfo/810582150_bilorus_do_18_vedmedi/",
+      "url": "https://livetv.sx/ua/eventinfo/810582150_belarus_u18_medvedi/",
       "sport": "hockey",
       "provider": "LiveTV",
       "playable": false,
@@ -1925,12 +1853,12 @@
       "p2p": [],
       "kickoff": "2026-12-25T09:00:00Z",
       "ends_at": "2026-12-25T11:10:00Z",
-      "checked_at": "2026-12-25T00:46:16.308694Z"
+      "checked_at": "2026-12-25T07:02:41.743230Z"
     },
     {
       "id": "810582151",
       "title": "Юніор – Днепровские Львы",
-      "url": "https://livetv.sx/ua/eventinfo/810582151_ynior_dneprovskie_lvi/",
+      "url": "https://livetv.sx/ua/eventinfo/810582151_junior_dneprovskiye_lvy/",
       "sport": "hockey",
       "provider": "LiveTV",
       "playable": false,
@@ -1939,12 +1867,12 @@
       "p2p": [],
       "kickoff": "2026-12-25T09:00:00Z",
       "ends_at": "2026-12-25T11:10:00Z",
-      "checked_at": "2026-12-25T00:46:16.380851Z"
+      "checked_at": "2026-12-25T07:02:41.919346Z"
     },
     {
       "id": "810582152",
       "title": "Рыси – Білорусь до 17",
-      "url": "https://livetv.sx/ua/eventinfo/810582152_risi_bilorus_do_17/",
+      "url": "https://livetv.sx/ua/eventinfo/810582152_rysi_belarus_u17/",
       "sport": "hockey",
       "provider": "LiveTV",
       "playable": false,
@@ -1953,40 +1881,54 @@
       "p2p": [],
       "kickoff": "2026-12-25T09:00:00Z",
       "ends_at": "2026-12-25T11:10:00Z",
-      "checked_at": "2026-12-25T00:46:16.766650Z"
+      "checked_at": "2026-12-25T07:02:42.262334Z"
+    },
+    {
+      "id": "812287749",
+      "title": "Іраваді Юнайтед – Шан Юнайтед",
+      "url": "https://livetv.sx/ua/eventinfo/812287749_ayeavadi_shan_ynayted/",
+      "sport": "hockey",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T09:00:00Z",
+      "ends_at": "2026-12-25T10:50:00Z",
+      "checked_at": "2026-12-25T07:02:42.802070Z"
     },
     {
       "id": "791821352",
       "title": "Торпедо УК (мол) (мол) – Мунайші (мол)",
-      "url": "https://livetv.sx/ua/eventinfo/791821352_torpedo_uk_mol_mol_munayshi_mol/",
+      "url": "https://livetv.sx/ua/eventinfo/791821352_torpedo_uk_youth_munaishy_youth/",
       "sport": "hockey",
       "provider": "LiveTV",
       "playable": false,
-      "competition": "Хокей. Казахстан. МХЛ",
+      "competition": "Хокей. Білорусь. Вища Ліга",
       "players": [],
       "p2p": [],
       "kickoff": "2026-12-25T09:00:00Z",
       "ends_at": "2026-12-25T11:10:00Z",
-      "checked_at": "2026-12-25T00:46:17.389563Z"
+      "checked_at": "2026-12-25T07:02:42.852276Z"
     },
     {
       "id": "808303669",
       "title": "Іга Свіатек – Ясмін Паоліні",
-      "url": "https://livetv.sx/ua/eventinfo/808303669_iga_sviatek_yasmin_paolini/",
-      "sport": "tennis",
+      "url": "https://livetv.sx/ua/eventinfo/808303669_iga_swiatek_jasmine_paolini/",
+      "sport": "hockey",
       "provider": "LiveTV",
       "playable": false,
-      "competition": "Теніс. Товариський турнір",
+      "competition": "Хокей. Білорусь. Вища Ліга",
       "players": [],
       "p2p": [],
       "kickoff": "2026-12-25T09:30:00Z",
       "ends_at": "2026-12-25T12:00:00Z",
-      "checked_at": "2026-12-25T00:46:17.782713Z"
+      "checked_at": "2026-12-25T07:02:43.179143Z"
     },
     {
       "id": "810582153",
       "title": "Лицарі – Локо",
-      "url": "https://livetv.sx/ua/eventinfo/810582153_licari_loko/",
+      "url": "https://livetv.sx/ua/eventinfo/810582153_knights_loko/",
       "sport": "hockey",
       "provider": "LiveTV",
       "playable": false,
@@ -1995,7 +1937,7 @@
       "p2p": [],
       "kickoff": "2026-12-25T09:30:00Z",
       "ends_at": "2026-12-25T11:40:00Z",
-      "checked_at": "2026-12-25T00:46:18.126821Z"
+      "checked_at": "2026-12-25T07:02:43.133056Z"
     },
     {
       "id": "810582154",
@@ -2009,7 +1951,245 @@
       "p2p": [],
       "kickoff": "2026-12-25T10:00:00Z",
       "ends_at": "2026-12-25T12:10:00Z",
-      "checked_at": "2026-12-25T00:46:17.578744Z"
+      "checked_at": "2026-12-25T07:02:43.662371Z"
+    },
+    {
+      "id": "810582155",
+      "title": "Зубры – Динамо-Олімпік",
+      "url": "https://livetv.sx/ua/eventinfo/810582155_zubry_dynamo_olimpik/",
+      "sport": "hockey",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T10:00:00Z",
+      "ends_at": "2026-12-25T12:10:00Z",
+      "checked_at": "2026-12-25T07:02:43.905699Z"
+    },
+    {
+      "id": "812097991",
+      "title": "Загатала – Шахдаг",
+      "url": "https://livetv.sx/ua/eventinfo/812097991_zagatala_shahdag_kusari/",
+      "sport": "hockey",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T10:00:00Z",
+      "ends_at": "2026-12-25T11:50:00Z",
+      "checked_at": "2026-12-25T07:02:44.329993Z"
+    },
+    {
+      "id": "772768169",
+      "title": "Нассаджі – Санат Нафт",
+      "url": "https://livetv.sx/ua/eventinfo/772768169_nassadzhi_mazandaran_sanat_naft/",
+      "sport": "hockey",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T11:30:00Z",
+      "ends_at": "2026-12-25T13:20:00Z",
+      "checked_at": "2026-12-25T07:02:44.225122Z"
+    },
+    {
+      "id": "772930666",
+      "title": "Персеполіс – Чадормалу",
+      "url": "https://livetv.sx/ua/eventinfo/772930666_persepolis_chadormalu/",
+      "sport": "hockey",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T12:45:00Z",
+      "ends_at": "2026-12-25T14:35:00Z",
+      "checked_at": "2026-12-25T07:02:44.280595Z"
+    },
+    {
+      "id": "772944285",
+      "title": "Аль-Джазіра – Аль-Дафра",
+      "url": "https://livetv.sx/ua/eventinfo/772944285_al_dzhazira_abu_dabi_al_zafra/",
+      "sport": "hockey",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T12:50:00Z",
+      "ends_at": "2026-12-25T14:40:00Z",
+      "checked_at": "2026-12-25T07:02:45.247600Z"
+    },
+    {
+      "id": "780319660",
+      "title": "Хапоель Т-А – Хапоель Галіл Еліон",
+      "url": "https://livetv.sx/ua/eventinfo/780319660_hapoel_tel_aviv_hapoel_galil_elion_cfat/",
+      "sport": "hockey",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T11:00:00Z",
+      "ends_at": "2026-12-25T13:00:00Z",
+      "checked_at": "2026-12-25T07:02:45.033179Z"
+    },
+    {
+      "id": "811183539",
+      "title": "Хапоель Хайфа – Кір`ят-Моцкін",
+      "url": "https://livetv.sx/ua/eventinfo/811183539_hapoel_hayfa_makkabi_kirat_mockin/",
+      "sport": "hockey",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T11:15:00Z",
+      "ends_at": "2026-12-25T13:15:00Z",
+      "checked_at": "2026-12-25T07:02:45.308763Z"
+    },
+    {
+      "id": "772776173",
+      "title": "Сичуань Блю Уейлс – Гуанчжоу",
+      "url": "https://livetv.sx/ua/eventinfo/772776173_sichuan_bly_ueyls_guanchzhou_long_layons/",
+      "sport": "hockey",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T11:35:00Z",
+      "ends_at": "2026-12-25T13:35:00Z",
+      "checked_at": "2026-12-25T07:02:45.504361Z"
+    },
+    {
+      "id": "772776174",
+      "title": "Шеньчжень Леопардс – Чжецзян Лайонс",
+      "url": "https://livetv.sx/ua/eventinfo/772776174_shenchzhen_aviators_chzheczan_layons/",
+      "sport": "hockey",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T11:35:00Z",
+      "ends_at": "2026-12-25T13:35:00Z",
+      "checked_at": "2026-12-25T07:02:45.448524Z"
+    },
+    {
+      "id": "772776175",
+      "title": "Шанхай Шаркс – Шаньдун Кірін",
+      "url": "https://livetv.sx/ua/eventinfo/772776175_shanhay_sharks_shandun_kirin/",
+      "sport": "hockey",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T11:35:00Z",
+      "ends_at": "2026-12-25T13:35:00Z",
+      "checked_at": "2026-12-25T07:02:46.297099Z"
+    },
+    {
+      "id": "772776176",
+      "title": "Нинбо Рокетс – Цзянсу Дрегонс",
+      "url": "https://livetv.sx/ua/eventinfo/772776176_ninbo_rokets_czansu_dregons/",
+      "sport": "hockey",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T11:35:00Z",
+      "ends_at": "2026-12-25T13:35:00Z",
+      "checked_at": "2026-12-25T07:02:46.778491Z"
+    },
+    {
+      "id": "772776177",
+      "title": "Нанкін Манки Кінгс – Чжецзян Голден Буллз",
+      "url": "https://livetv.sx/ua/eventinfo/772776177_nankin_manki_kings_chzheczan_golden_bullz/",
+      "sport": "hockey",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T11:35:00Z",
+      "ends_at": "2026-12-25T13:35:00Z",
+      "checked_at": "2026-12-25T07:02:46.616171Z"
+    },
+    {
+      "id": "772776178",
+      "title": "Ляонін Флаін Леопардс – Тяньцзінь Пайонірс",
+      "url": "https://livetv.sx/ua/eventinfo/772776178_laonin_flain_leopards_tanczin_payonirs/",
+      "sport": "hockey",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T12:00:00Z",
+      "ends_at": "2026-12-25T14:00:00Z",
+      "checked_at": "2026-12-25T07:02:46.562752Z"
+    },
+    {
+      "id": "772829477",
+      "title": "Сіньцзян Флаїнг Тайгерс – Фуцзянь Сюньсін",
+      "url": "https://livetv.sx/ua/eventinfo/772829477_sinczan_flaing_taygers_fuczan_synsin/",
+      "sport": "hockey",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T12:00:00Z",
+      "ends_at": "2026-12-25T14:00:00Z",
+      "checked_at": "2026-12-25T07:02:46.729795Z"
+    },
+    {
+      "id": "805309527",
+      "title": "Університет Грузії – СЕУ",
+      "url": "https://livetv.sx/ua/eventinfo/805309527_university_of_georgia_seu/",
+      "sport": "hockey",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T10:15:00Z",
+      "ends_at": "2026-12-25T12:05:00Z",
+      "checked_at": "2026-12-25T07:02:47.750630Z"
+    },
+    {
+      "id": "805309528",
+      "title": "КМУ – Динамо Тб",
+      "url": "https://livetv.sx/ua/eventinfo/805309528_ciu_dynamo_tb/",
+      "sport": "hockey",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T12:30:00Z",
+      "ends_at": "2026-12-25T14:20:00Z",
+      "checked_at": "2026-12-25T07:02:47.587308Z"
+    },
+    {
+      "id": "803843064",
+      "title": "Автомобіліст – Сургут",
+      "url": "https://livetv.sx/ua/eventinfo/803843064_avtomobilist_surgut/",
+      "sport": "hockey",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T13:00:00Z",
+      "ends_at": "2026-12-25T14:50:00Z",
+      "checked_at": "2026-12-25T07:02:47.803047Z"
     },
     {
       "id": "773564053",
@@ -2023,7 +2203,35 @@
       "p2p": [],
       "kickoff": "2026-12-25T17:00:00Z",
       "ends_at": "2026-12-25T19:00:00Z",
-      "checked_at": "2026-12-25T00:46:18.853725Z"
+      "checked_at": "2026-12-25T07:02:48.912998Z"
+    },
+    {
+      "id": "774755240",
+      "title": "Міннесота – Оклахома",
+      "url": "https://livetv.sx/ua/eventinfo/774755240_/",
+      "sport": "hockey",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-26T01:00:00Z",
+      "ends_at": "2026-12-26T03:00:00Z",
+      "checked_at": "2026-12-25T07:02:48.972630Z"
+    },
+    {
+      "id": "774307624",
+      "title": "Лейкерс – Філадельфія",
+      "url": "https://livetv.sx/ua/eventinfo/774307624_/",
+      "sport": "hockey",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T22:00:00Z",
+      "ends_at": "2026-12-26T00:00:00Z",
+      "checked_at": "2026-12-25T07:02:49.484641Z"
     },
     {
       "id": "773416143",
@@ -2037,105 +2245,7 @@
       "p2p": [],
       "kickoff": "2026-12-25T16:00:00Z",
       "ends_at": "2026-12-25T18:00:00Z",
-      "checked_at": "2026-12-25T00:46:19.163900Z"
-    },
-    {
-      "id": "773193972",
-      "title": "Барис – Трактор",
-      "url": "https://livetv.sx/ua/eventinfo/773193972_/",
-      "sport": "hockey",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "Хокей. Білорусь. Вища Ліга",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-25T14:30:00Z",
-      "ends_at": "2026-12-25T16:40:00Z",
-      "checked_at": "2026-12-25T00:46:19.509354Z"
-    },
-    {
-      "id": "773415258",
-      "title": "Нафтохімік – Ак Барс",
-      "url": "https://livetv.sx/ua/eventinfo/773415258_/",
-      "sport": "hockey",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "Хокей. Білорусь. Вища Ліга",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-25T16:00:00Z",
-      "ends_at": "2026-12-25T18:10:00Z",
-      "checked_at": "2026-12-25T00:46:19.754735Z"
-    },
-    {
-      "id": "773414193",
-      "title": "Al-Shorta – Al-Quwa",
-      "url": "https://livetv.sx/ua/eventinfo/773414193_al_shorta_al_kuva/",
-      "sport": "hockey",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-25T11:00:00Z",
-      "ends_at": "2026-12-25T12:50:00Z",
-      "checked_at": "2026-12-25T00:46:19.445963Z"
-    },
-    {
-      "id": "772768169",
-      "title": "Nassaji – Sanat Naft",
-      "url": "https://livetv.sx/ua/eventinfo/772768169_nassadzhi_mazandaran_sanat_naft/",
-      "sport": "hockey",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-25T11:30:00Z",
-      "ends_at": "2026-12-25T13:20:00Z",
-      "checked_at": "2026-12-25T00:46:20.020462Z"
-    },
-    {
-      "id": "773414185",
-      "title": "Ghaz Al-Shamal – Al-Naft",
-      "url": "https://livetv.sx/ua/eventinfo/773414185_gaz_al_shamal_al_naft/",
-      "sport": "hockey",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-25T12:30:00Z",
-      "ends_at": "2026-12-25T14:20:00Z",
-      "checked_at": "2026-12-25T00:46:20.489329Z"
-    },
-    {
-      "id": "772930666",
-      "title": "Persepolis – Chadormalu",
-      "url": "https://livetv.sx/ua/eventinfo/772930666_persepolis_chadormalu/",
-      "sport": "hockey",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-25T12:45:00Z",
-      "ends_at": "2026-12-25T14:35:00Z",
-      "checked_at": "2026-12-25T00:46:20.934788Z"
-    },
-    {
-      "id": "772944285",
-      "title": "Al Jazira – Al Dhafra",
-      "url": "https://livetv.sx/ua/eventinfo/772944285_al_dzhazira_abu_dabi_al_zafra/",
-      "sport": "hockey",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-25T12:50:00Z",
-      "ends_at": "2026-12-25T14:40:00Z",
-      "checked_at": "2026-12-25T00:46:20.971912Z"
+      "checked_at": "2026-12-25T07:02:49.584003Z"
     },
     {
       "id": "773042783",
@@ -2149,49 +2259,7 @@
       "p2p": [],
       "kickoff": "2026-12-25T13:30:00Z",
       "ends_at": "2026-12-25T15:20:00Z",
-      "checked_at": "2026-12-25T00:46:21.007950Z"
-    },
-    {
-      "id": "773414188",
-      "title": "Al-Zawraa – Al-Karma",
-      "url": "https://livetv.sx/ua/eventinfo/773414188_al_zavraa_al_karma/",
-      "sport": "hockey",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-25T13:30:00Z",
-      "ends_at": "2026-12-25T15:20:00Z",
-      "checked_at": "2026-12-25T00:46:21.222302Z"
-    },
-    {
-      "id": "805390111",
-      "title": "HOPS (W) – Kickstart (W)",
-      "url": "https://livetv.sx/ua/eventinfo/805390111_hops_w_kickstart_w/",
-      "sport": "hockey",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-25T13:30:00Z",
-      "ends_at": "2026-12-25T15:20:00Z",
-      "checked_at": "2026-12-25T00:46:21.609445Z"
-    },
-    {
-      "id": "770076754",
-      "title": "Al-Ramtha – Al-Wehdat",
-      "url": "https://livetv.sx/ua/eventinfo/770076754_al_ramtha_al_vehdat/",
-      "sport": "hockey",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-25T14:00:00Z",
-      "ends_at": "2026-12-25T15:50:00Z",
-      "checked_at": "2026-12-25T00:46:22.342813Z"
+      "checked_at": "2026-12-25T07:02:49.124196Z"
     },
     {
       "id": "773267013",
@@ -2205,7 +2273,7 @@
       "p2p": [],
       "kickoff": "2026-12-25T15:00:00Z",
       "ends_at": "2026-12-25T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:22.412691Z"
+      "checked_at": "2026-12-25T07:02:50.157413Z"
     },
     {
       "id": "773267014",
@@ -2219,49 +2287,7 @@
       "p2p": [],
       "kickoff": "2026-12-25T15:00:00Z",
       "ends_at": "2026-12-25T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:22.246123Z"
-    },
-    {
-      "id": "773268175",
-      "title": "Newroz – Al-Karkh",
-      "url": "https://livetv.sx/ua/eventinfo/773268175_nevroz_al_karh/",
-      "sport": "hockey",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-25T15:00:00Z",
-      "ends_at": "2026-12-25T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:22.377048Z"
-    },
-    {
-      "id": "773414200",
-      "title": "Al-Minaa – Al Jolan",
-      "url": "https://livetv.sx/ua/eventinfo/773414200_al_minaa_al_dzholan/",
-      "sport": "hockey",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-25T15:00:00Z",
-      "ends_at": "2026-12-25T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:22.782961Z"
-    },
-    {
-      "id": "802917131",
-      "title": "Al Tadamun Buri – Al-Shabab Manama",
-      "url": "https://livetv.sx/ua/eventinfo/802917131_al_tadamun_buri_al_shabab/",
-      "sport": "hockey",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-25T15:00:00Z",
-      "ends_at": "2026-12-25T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:23.484788Z"
+      "checked_at": "2026-12-25T07:02:50.351946Z"
     },
     {
       "id": "773350479",
@@ -2275,7 +2301,119 @@
       "p2p": [],
       "kickoff": "2026-12-25T15:35:00Z",
       "ends_at": "2026-12-25T17:25:00Z",
-      "checked_at": "2026-12-25T00:46:23.614911Z"
+      "checked_at": "2026-12-25T07:02:50.410729Z"
+    },
+    {
+      "id": "773414193",
+      "title": "Al-Shorta – Al-Quwa",
+      "url": "https://livetv.sx/ua/eventinfo/773414193_al_shorta_al_kuva/",
+      "sport": "hockey",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T11:00:00Z",
+      "ends_at": "2026-12-25T12:50:00Z",
+      "checked_at": "2026-12-25T07:02:51.154191Z"
+    },
+    {
+      "id": "773414185",
+      "title": "Ghaz Al-Shamal – Al-Naft",
+      "url": "https://livetv.sx/ua/eventinfo/773414185_gaz_al_shamal_al_naft/",
+      "sport": "hockey",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T12:30:00Z",
+      "ends_at": "2026-12-25T14:20:00Z",
+      "checked_at": "2026-12-25T07:02:51.103339Z"
+    },
+    {
+      "id": "773414188",
+      "title": "Al-Zawraa – Al-Karma",
+      "url": "https://livetv.sx/ua/eventinfo/773414188_al_zavraa_al_karma/",
+      "sport": "hockey",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T13:30:00Z",
+      "ends_at": "2026-12-25T15:20:00Z",
+      "checked_at": "2026-12-25T07:02:51.204721Z"
+    },
+    {
+      "id": "805390111",
+      "title": "HOPS (W) – Kickstart (W)",
+      "url": "https://livetv.sx/ua/eventinfo/805390111_hops_w_kickstart_w/",
+      "sport": "hockey",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T13:30:00Z",
+      "ends_at": "2026-12-25T15:20:00Z",
+      "checked_at": "2026-12-25T07:02:51.417004Z"
+    },
+    {
+      "id": "770076754",
+      "title": "Al-Ramtha – Al-Wehdat",
+      "url": "https://livetv.sx/ua/eventinfo/770076754_al_ramtha_al_vehdat/",
+      "sport": "hockey",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T14:00:00Z",
+      "ends_at": "2026-12-25T15:50:00Z",
+      "checked_at": "2026-12-25T07:02:51.779877Z"
+    },
+    {
+      "id": "773268175",
+      "title": "Newroz – Al-Karkh",
+      "url": "https://livetv.sx/ua/eventinfo/773268175_nevroz_al_karh/",
+      "sport": "hockey",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T15:00:00Z",
+      "ends_at": "2026-12-25T16:50:00Z",
+      "checked_at": "2026-12-25T07:02:52.129293Z"
+    },
+    {
+      "id": "773414200",
+      "title": "Al-Minaa – Al Jolan",
+      "url": "https://livetv.sx/ua/eventinfo/773414200_al_minaa_al_dzholan/",
+      "sport": "hockey",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T15:00:00Z",
+      "ends_at": "2026-12-25T16:50:00Z",
+      "checked_at": "2026-12-25T07:02:52.185410Z"
+    },
+    {
+      "id": "802917131",
+      "title": "Al Tadamun Buri – Al-Shabab Manama",
+      "url": "https://livetv.sx/ua/eventinfo/802917131_al_tadamun_buri_al_shabab/",
+      "sport": "hockey",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T15:00:00Z",
+      "ends_at": "2026-12-25T16:50:00Z",
+      "checked_at": "2026-12-25T07:02:52.403795Z"
     },
     {
       "id": "810674964",
@@ -2289,7 +2427,7 @@
       "p2p": [],
       "kickoff": "2026-12-25T16:30:00Z",
       "ends_at": "2026-12-25T18:20:00Z",
-      "checked_at": "2026-12-25T00:46:23.519669Z"
+      "checked_at": "2026-12-25T07:02:52.505661Z"
     },
     {
       "id": "786032657",
@@ -2303,7 +2441,7 @@
       "p2p": [],
       "kickoff": "2026-12-25T20:00:00Z",
       "ends_at": "2026-12-25T21:50:00Z",
-      "checked_at": "2026-12-25T00:46:23.817386Z"
+      "checked_at": "2026-12-25T07:02:53.012606Z"
     },
     {
       "id": "808170050",
@@ -2317,7 +2455,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T04:30:00Z",
       "ends_at": "2026-12-26T06:20:00Z",
-      "checked_at": "2026-12-25T00:46:24.143965Z"
+      "checked_at": "2026-12-25T07:02:53.200761Z"
     },
     {
       "id": "808170051",
@@ -2331,7 +2469,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T07:00:00Z",
       "ends_at": "2026-12-26T08:50:00Z",
-      "checked_at": "2026-12-25T00:46:24.667504Z"
+      "checked_at": "2026-12-25T07:02:53.262692Z"
     },
     {
       "id": "808170052",
@@ -2345,7 +2483,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T07:00:00Z",
       "ends_at": "2026-12-26T08:50:00Z",
-      "checked_at": "2026-12-25T00:46:24.701277Z"
+      "checked_at": "2026-12-25T07:02:53.691100Z"
     },
     {
       "id": "808170053",
@@ -2359,7 +2497,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T07:30:00Z",
       "ends_at": "2026-12-26T09:20:00Z",
-      "checked_at": "2026-12-25T00:46:24.792970Z"
+      "checked_at": "2026-12-25T07:02:53.645202Z"
     },
     {
       "id": "805977445",
@@ -2373,7 +2511,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T08:30:00Z",
       "ends_at": "2026-12-26T10:20:00Z",
-      "checked_at": "2026-12-25T00:46:24.981757Z"
+      "checked_at": "2026-12-25T07:02:54.085506Z"
     },
     {
       "id": "805986533",
@@ -2387,7 +2525,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T08:30:00Z",
       "ends_at": "2026-12-26T10:20:00Z",
-      "checked_at": "2026-12-25T00:46:25.332234Z"
+      "checked_at": "2026-12-25T07:02:54.406335Z"
     },
     {
       "id": "775853149",
@@ -2401,7 +2539,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T08:40:00Z",
       "ends_at": "2026-12-26T10:30:00Z",
-      "checked_at": "2026-12-25T00:46:26.137547Z"
+      "checked_at": "2026-12-25T07:02:54.802664Z"
     },
     {
       "id": "776402347",
@@ -2415,7 +2553,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T12:30:00Z",
       "ends_at": "2026-12-26T14:20:00Z",
-      "checked_at": "2026-12-25T00:46:26.177122Z"
+      "checked_at": "2026-12-25T07:02:55.330607Z"
     },
     {
       "id": "776402381",
@@ -2429,7 +2567,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T12:30:00Z",
       "ends_at": "2026-12-26T14:20:00Z",
-      "checked_at": "2026-12-25T00:46:26.292760Z"
+      "checked_at": "2026-12-25T07:02:55.395600Z"
     },
     {
       "id": "776402382",
@@ -2443,7 +2581,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T12:30:00Z",
       "ends_at": "2026-12-26T14:20:00Z",
-      "checked_at": "2026-12-25T00:46:26.494510Z"
+      "checked_at": "2026-12-25T07:02:55.587708Z"
     },
     {
       "id": "776402448",
@@ -2457,7 +2595,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T12:30:00Z",
       "ends_at": "2026-12-26T14:20:00Z",
-      "checked_at": "2026-12-25T00:46:26.813491Z"
+      "checked_at": "2026-12-25T07:02:55.745795Z"
     },
     {
       "id": "805388317",
@@ -2471,7 +2609,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T12:45:00Z",
       "ends_at": "2026-12-26T14:35:00Z",
-      "checked_at": "2026-12-25T00:46:27.625267Z"
+      "checked_at": "2026-12-25T07:02:56.082669Z"
     },
     {
       "id": "807567808",
@@ -2485,7 +2623,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T13:00:00Z",
       "ends_at": "2026-12-26T14:50:00Z",
-      "checked_at": "2026-12-25T00:46:27.368133Z"
+      "checked_at": "2026-12-25T07:02:56.494772Z"
     },
     {
       "id": "805390112",
@@ -2499,7 +2637,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T13:30:00Z",
       "ends_at": "2026-12-26T15:20:00Z",
-      "checked_at": "2026-12-25T00:46:27.471229Z"
+      "checked_at": "2026-12-25T07:02:56.384782Z"
     },
     {
       "id": "773414164",
@@ -2513,7 +2651,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T14:00:00Z",
       "ends_at": "2026-12-26T15:50:00Z",
-      "checked_at": "2026-12-25T00:46:27.699030Z"
+      "checked_at": "2026-12-25T07:02:56.731464Z"
     },
     {
       "id": "776767476",
@@ -2527,7 +2665,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T15:00:00Z",
       "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:28.325948Z"
+      "checked_at": "2026-12-25T07:02:57.077180Z"
     },
     {
       "id": "776767477",
@@ -2541,7 +2679,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T15:00:00Z",
       "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:29.058218Z"
+      "checked_at": "2026-12-25T07:02:57.413496Z"
     },
     {
       "id": "776767478",
@@ -2555,7 +2693,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T15:00:00Z",
       "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:28.964982Z"
+      "checked_at": "2026-12-25T07:02:57.746292Z"
     },
     {
       "id": "776767479",
@@ -2569,7 +2707,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T15:00:00Z",
       "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:29.101955Z"
+      "checked_at": "2026-12-25T07:02:58.049690Z"
     },
     {
       "id": "776767480",
@@ -2583,7 +2721,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T15:00:00Z",
       "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:29.296905Z"
+      "checked_at": "2026-12-25T07:02:58.150614Z"
     },
     {
       "id": "776767481",
@@ -2597,7 +2735,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T15:00:00Z",
       "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:29.775372Z"
+      "checked_at": "2026-12-25T07:02:58.403593Z"
     },
     {
       "id": "776767482",
@@ -2611,7 +2749,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T15:00:00Z",
       "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:30.439203Z"
+      "checked_at": "2026-12-25T07:02:58.761086Z"
     },
     {
       "id": "776767483",
@@ -2625,7 +2763,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T15:00:00Z",
       "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:30.552151Z"
+      "checked_at": "2026-12-25T07:02:59.166692Z"
     },
     {
       "id": "776767484",
@@ -2639,7 +2777,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T15:00:00Z",
       "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:30.634041Z"
+      "checked_at": "2026-12-25T07:02:59.579012Z"
     },
     {
       "id": "776767485",
@@ -2653,7 +2791,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T15:00:00Z",
       "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:30.761276Z"
+      "checked_at": "2026-12-25T07:02:59.511464Z"
     },
     {
       "id": "776767486",
@@ -2667,7 +2805,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T15:00:00Z",
       "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:31.250768Z"
+      "checked_at": "2026-12-25T07:02:59.910127Z"
     },
     {
       "id": "776767487",
@@ -2681,7 +2819,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T15:00:00Z",
       "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:31.898455Z"
+      "checked_at": "2026-12-25T07:03:00.199658Z"
     },
     {
       "id": "776767513",
@@ -2695,7 +2833,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T15:00:00Z",
       "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:32.054721Z"
+      "checked_at": "2026-12-25T07:03:00.535055Z"
     },
     {
       "id": "776767514",
@@ -2709,7 +2847,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T15:00:00Z",
       "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:32.302632Z"
+      "checked_at": "2026-12-25T07:03:00.878789Z"
     },
     {
       "id": "776767515",
@@ -2723,7 +2861,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T15:00:00Z",
       "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:32.257153Z"
+      "checked_at": "2026-12-25T07:03:00.947554Z"
     },
     {
       "id": "776767516",
@@ -2737,7 +2875,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T15:00:00Z",
       "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:32.709029Z"
+      "checked_at": "2026-12-25T07:03:01.357801Z"
     },
     {
       "id": "776767517",
@@ -2751,7 +2889,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T15:00:00Z",
       "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:33.376150Z"
+      "checked_at": "2026-12-25T07:03:01.608018Z"
     },
     {
       "id": "776767518",
@@ -2765,7 +2903,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T15:00:00Z",
       "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:33.717678Z"
+      "checked_at": "2026-12-25T07:03:01.884445Z"
     },
     {
       "id": "776767519",
@@ -2779,7 +2917,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T15:00:00Z",
       "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:33.762556Z"
+      "checked_at": "2026-12-25T07:03:02.225986Z"
     },
     {
       "id": "776767520",
@@ -2793,7 +2931,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T15:00:00Z",
       "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:33.806190Z"
+      "checked_at": "2026-12-25T07:03:02.293443Z"
     },
     {
       "id": "776767521",
@@ -2807,206 +2945,10 @@
       "p2p": [],
       "kickoff": "2026-12-26T15:00:00Z",
       "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:34.173220Z"
-    },
-    {
-      "id": "776767522",
-      "title": "Cheltenham Town – Port Vale",
-      "url": "https://livetv.sx/ua/eventinfo/776767522_cheltnem_taun_port_veyl/",
-      "sport": "hockey",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-26T15:00:00Z",
-      "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:34.767334Z"
-    },
-    {
-      "id": "776767523",
-      "title": "Bristol Rovers – Walsall",
-      "url": "https://livetv.sx/ua/eventinfo/776767523_bristol_rovers_uolsoll/",
-      "sport": "hockey",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-26T15:00:00Z",
-      "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:35.227485Z"
-    },
-    {
-      "id": "776767524",
-      "title": "Barnet – Colchester Utd",
-      "url": "https://livetv.sx/ua/eventinfo/776767524_barnet_kolchester_ynayted/",
-      "sport": "hockey",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-26T15:00:00Z",
-      "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:35.331178Z"
-    },
-    {
-      "id": "776767573",
-      "title": "Tottenham – Bournemouth",
-      "url": "https://livetv.sx/ua/eventinfo/776767573_tottenhem_bornmut/",
-      "sport": "hockey",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-26T15:00:00Z",
-      "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:35.275134Z"
-    },
-    {
-      "id": "776767574",
-      "title": "Ipswich Town – Brentford",
-      "url": "https://livetv.sx/ua/eventinfo/776767574_ipsvich_taun_brentford/",
-      "sport": "hockey",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-26T15:00:00Z",
-      "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:35.765180Z"
-    },
-    {
-      "id": "776767575",
-      "title": "Fulham – Brighton",
-      "url": "https://livetv.sx/ua/eventinfo/776767575_fulhem_brayton/",
-      "sport": "hockey",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-26T15:00:00Z",
-      "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:36.281619Z"
-    },
-    {
-      "id": "776767576",
-      "title": "Everton – Sunderland",
-      "url": "https://livetv.sx/ua/eventinfo/776767576_everton_sanderlend/",
-      "sport": "hockey",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-26T15:00:00Z",
-      "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:36.710835Z"
-    },
-    {
-      "id": "776767612",
-      "title": "Wolverhampton – Swansea City",
-      "url": "https://livetv.sx/ua/eventinfo/776767612_vulverhempton_suonsi/",
-      "sport": "hockey",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-26T15:00:00Z",
-      "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:36.751845Z"
-    },
-    {
-      "id": "776767613",
-      "title": "West Ham United – Norwich City",
-      "url": "https://livetv.sx/ua/eventinfo/776767613_vest_hem_ynayted_norvich_siti/",
-      "sport": "hockey",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-26T15:00:00Z",
-      "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:36.807889Z"
-    },
-    {
-      "id": "776767614",
-      "title": "Stoke City – Wrexham",
-      "url": "https://livetv.sx/ua/eventinfo/776767614_stok_siti_reksem/",
-      "sport": "hockey",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-26T15:00:00Z",
-      "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:37.295914Z"
-    },
-    {
-      "id": "776767615",
-      "title": "Queens Park Rangers – Bristol City",
-      "url": "https://livetv.sx/ua/eventinfo/776767615_kuinz_park_reyndzhers_bristol_siti/",
-      "sport": "hockey",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-26T15:00:00Z",
-      "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:37.783075Z"
-    },
-    {
-      "id": "776767616",
-      "title": "Preston – Derby County",
-      "url": "https://livetv.sx/ua/eventinfo/776767616_preston_nort_end_derbi_kaunti/",
-      "sport": "hockey",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-26T15:00:00Z",
-      "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:38.170636Z"
-    },
-    {
-      "id": "776767617",
-      "title": "Portsmouth – Watford",
-      "url": "https://livetv.sx/ua/eventinfo/776767617_portsmut_uotford/",
-      "sport": "hockey",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-26T15:00:00Z",
-      "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:38.236139Z"
-    },
-    {
-      "id": "776767618",
-      "title": "Lincoln City – West Bromwich Albion",
-      "url": "https://livetv.sx/ua/eventinfo/776767618_linkoln_siti_vest_bromvich_albion/",
-      "sport": "hockey",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-26T15:00:00Z",
-      "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:38.278227Z"
+      "checked_at": "2026-12-25T07:03:02.704561Z"
     }
   ],
-  "livetv_checked_at": "2026-12-25T00:46:06.294472Z",
+  "livetv_checked_at": "2026-12-25T07:02:33.258633Z",
   "services": [
     {
       "id": "suspilne",
@@ -3138,73 +3080,13 @@
       "url": "https://gw-suspilne-sport.cosmonova-broadcast.tv/player",
       "source_page": "https://suspilne.media/sport/schedule/tv/",
       "provider": "Суспільне",
-      "probe_status": "unavailable",
-      "note": "Офіційний iframe мовника; доступність ефіру зараз не підтверджена. Геоправа та реклама мовника діють. Це не HLS."
+      "probe_status": "published_on_broadcaster_page",
+      "note": "Офіційний iframe телеканалу; геоправа та реклама мовника діють. Це не прямий HLS."
     }
   ],
   "official_live": [],
   "channels": [],
   "events": [
-    {
-      "id": "livetv:805975629",
-      "title": "ПВД СК – Башундхара Кингз",
-      "url": "https://livetv.sx/ua/eventinfo/805975629_pvd_sk_bashundhara_kingz/",
-      "sport": "football",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-25T08:30:00Z",
-      "ends_at": "2026-12-25T10:20:00Z",
-      "checked_at": "2026-12-25T00:46:12.335867Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "ПВД СК",
-      "away": "Башундхара Кингз",
-      "home_key": "пвдск",
-      "away_key": "башундхаракингз"
-    },
-    {
-      "id": "livetv:806243706",
-      "title": "Дакка Уондерерс Клаб – Бангладеш Поліс",
-      "url": "https://livetv.sx/ua/eventinfo/806243706_dakka_uonderers_klab_bangladesh_polis/",
-      "sport": "football",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-25T08:30:00Z",
-      "ends_at": "2026-12-25T10:20:00Z",
-      "checked_at": "2026-12-25T00:46:12.368254Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Дакка Уондерерс Клаб",
-      "away": "Бангладеш Поліс",
-      "home_key": "даккауондерерсклаб",
-      "away_key": "бангладешполіс"
-    },
-    {
-      "id": "livetv:807824574",
-      "title": "Мохаммедан – Чаттограм Сіті",
-      "url": "https://livetv.sx/ua/eventinfo/807824574_mohammedan_chattogram_siti/",
-      "sport": "football",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-25T08:30:00Z",
-      "ends_at": "2026-12-25T10:20:00Z",
-      "checked_at": "2026-12-25T00:46:12.962053Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Мохаммедан",
-      "away": "Чаттограм Сіті",
-      "home_key": "мохаммедан",
-      "away_key": "чаттограмсіті"
-    },
     {
       "id": "livetv:805390110",
       "title": "Іст Бенгал (Ж) – Нітра ФА (Ж)",
@@ -3217,219 +3099,13 @@
       "p2p": [],
       "kickoff": "2026-12-25T09:30:00Z",
       "ends_at": "2026-12-25T11:20:00Z",
-      "checked_at": "2026-12-25T00:46:12.992945Z",
+      "checked_at": "2026-12-25T07:02:39.935851Z",
       "status": "scheduled",
       "sources": [],
       "home": "Іст Бенгал (Ж)",
       "away": "Нітра ФА (Ж)",
       "home_key": "істбенгалж",
       "away_key": "нітрафаж"
-    },
-    {
-      "id": "livetv:799172232",
-      "title": "Філадельфія Іглс – Г`юстон Тексанс",
-      "url": "https://livetv.sx/ua/eventinfo/799172232_filadelfia_iglz_hyston_teksans/",
-      "sport": "hockey",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "Хокей. Білорусь. Вища Ліга",
-      "browser_options": 0,
-      "acestream_options": 3,
-      "player_info": "Опис варіантів на сторінці; робота не перевірена",
-      "players": [
-        {
-          "kind": "embed",
-          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=269469&lang=ua&eid=799172232&lid=3093248&ci=142&si=27",
-          "title": "LiveTV · tvope · iframe",
-          "verified": false,
-          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
-        },
-        {
-          "kind": "embed",
-          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=269470&lang=ua&eid=799172232&lid=3111038&ci=142&si=27",
-          "title": "LiveTV · tvope · iframe",
-          "verified": false,
-          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
-        },
-        {
-          "kind": "embed",
-          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=272104&lang=ua&eid=799172232&lid=3103317&ci=142&si=27",
-          "title": "LiveTV · tvope · iframe",
-          "verified": false,
-          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
-        },
-        {
-          "kind": "embed",
-          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=272548&lang=ua&eid=799172232&lid=3110409&ci=142&si=27",
-          "title": "LiveTV · tvope · iframe",
-          "verified": false,
-          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
-        },
-        {
-          "kind": "embed",
-          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=268641&lang=ua&eid=799172232&lid=3096265&ci=142&si=27",
-          "title": "LiveTV · tvope · iframe",
-          "verified": false,
-          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
-        },
-        {
-          "kind": "embed",
-          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=268817&lang=ua&eid=799172232&lid=3099459&ci=142&si=27",
-          "title": "LiveTV · tvope · iframe",
-          "verified": false,
-          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
-        }
-      ],
-      "p2p": [
-        {
-          "kind": "acestream",
-          "provider": "livetv",
-          "id": "36cad67fed5a739757a9db844a551aa845a8d51b",
-          "event_id": "799172232",
-          "title": "LiveTV · AceStream",
-          "requires_bridge": true,
-          "verified": false
-        },
-        {
-          "kind": "acestream",
-          "provider": "livetv",
-          "id": "bba1905fcd1c4975aec544047bf8e4cd23ce3fe0",
-          "event_id": "799172232",
-          "title": "LiveTV · AceStream",
-          "requires_bridge": true,
-          "verified": false
-        },
-        {
-          "kind": "acestream",
-          "provider": "livetv",
-          "id": "eab7aeef0218ce8b0752e596e4792b69eda4df5e",
-          "event_id": "799172232",
-          "title": "LiveTV · AceStream",
-          "requires_bridge": true,
-          "verified": false
-        },
-        {
-          "kind": "acestream",
-          "provider": "livetv",
-          "id": "79f10c6c6168e42bfc606f3f7b9e5f3ca79dedab",
-          "event_id": "799172232",
-          "title": "LiveTV · AceStream",
-          "requires_bridge": true,
-          "verified": false
-        }
-      ],
-      "kickoff": "2026-12-25T01:15:00Z",
-      "ends_at": "2026-12-25T03:15:00Z",
-      "checked_at": "2026-12-25T00:46:12.611962Z",
-      "status": "scheduled",
-      "sources": [
-        {
-          "kind": "provider",
-          "provider": "livetv",
-          "id": "3093248",
-          "event_id": "799172232",
-          "channel": "269469",
-          "type": "tvope",
-          "title": "LiveTV · tvope · iframe",
-          "requires_bridge": true,
-          "verified": false
-        },
-        {
-          "kind": "provider",
-          "provider": "livetv",
-          "id": "3111038",
-          "event_id": "799172232",
-          "channel": "269470",
-          "type": "tvope",
-          "title": "LiveTV · tvope · iframe",
-          "requires_bridge": true,
-          "verified": false
-        },
-        {
-          "kind": "provider",
-          "provider": "livetv",
-          "id": "3103317",
-          "event_id": "799172232",
-          "channel": "272104",
-          "type": "tvope",
-          "title": "LiveTV · tvope · iframe",
-          "requires_bridge": true,
-          "verified": false
-        },
-        {
-          "kind": "provider",
-          "provider": "livetv",
-          "id": "3110409",
-          "event_id": "799172232",
-          "channel": "272548",
-          "type": "tvope",
-          "title": "LiveTV · tvope · iframe",
-          "requires_bridge": true,
-          "verified": false
-        },
-        {
-          "kind": "provider",
-          "provider": "livetv",
-          "id": "3096265",
-          "event_id": "799172232",
-          "channel": "268641",
-          "type": "tvope",
-          "title": "LiveTV · tvope · iframe",
-          "requires_bridge": true,
-          "verified": false
-        },
-        {
-          "kind": "provider",
-          "provider": "livetv",
-          "id": "3099459",
-          "event_id": "799172232",
-          "channel": "268817",
-          "type": "tvope",
-          "title": "LiveTV · tvope · iframe",
-          "requires_bridge": true,
-          "verified": false
-        },
-        {
-          "kind": "acestream",
-          "provider": "livetv",
-          "id": "36cad67fed5a739757a9db844a551aa845a8d51b",
-          "event_id": "799172232",
-          "title": "LiveTV · AceStream",
-          "requires_bridge": true,
-          "verified": false
-        },
-        {
-          "kind": "acestream",
-          "provider": "livetv",
-          "id": "bba1905fcd1c4975aec544047bf8e4cd23ce3fe0",
-          "event_id": "799172232",
-          "title": "LiveTV · AceStream",
-          "requires_bridge": true,
-          "verified": false
-        },
-        {
-          "kind": "acestream",
-          "provider": "livetv",
-          "id": "eab7aeef0218ce8b0752e596e4792b69eda4df5e",
-          "event_id": "799172232",
-          "title": "LiveTV · AceStream",
-          "requires_bridge": true,
-          "verified": false
-        },
-        {
-          "kind": "acestream",
-          "provider": "livetv",
-          "id": "79f10c6c6168e42bfc606f3f7b9e5f3ca79dedab",
-          "event_id": "799172232",
-          "title": "LiveTV · AceStream",
-          "requires_bridge": true,
-          "verified": false
-        }
-      ],
-      "home": "Філадельфія Іглс",
-      "away": "Г`юстон Тексанс",
-      "home_key": "філадельфіяіглс",
-      "away_key": "гюстонтексанс"
     },
     {
       "id": "livetv:808303667",
@@ -3439,13 +3115,72 @@
       "provider": "livetv",
       "playable": false,
       "competition": "Хокей. Білорусь. Вища Ліга",
-      "players": [],
+      "browser_options": 1,
+      "acestream_options": 0,
+      "player_info": "Опис варіантів на сторінці; робота не перевірена",
+      "players": [
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=270937&lang=ua&eid=808303667&lid=3103403&ci=707&si=4",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        },
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=alieztv&c=242328&lang=ua&eid=808303667&lid=2968715&ci=707&si=4",
+          "title": "LiveTV · alieztv · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        },
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=270504&lang=ua&eid=808303667&lid=3112442&ci=707&si=4",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        }
+      ],
       "p2p": [],
       "kickoff": "2026-12-25T05:00:00Z",
       "ends_at": "2026-12-25T07:30:00Z",
-      "checked_at": "2026-12-25T00:46:13.565047Z",
-      "status": "scheduled",
-      "sources": [],
+      "checked_at": "2026-12-25T07:02:39.429537Z",
+      "status": "live",
+      "sources": [
+        {
+          "kind": "provider",
+          "provider": "livetv",
+          "id": "3103403",
+          "event_id": "808303667",
+          "channel": "270937",
+          "type": "tvope",
+          "title": "LiveTV · tvope · iframe",
+          "requires_bridge": true,
+          "verified": false
+        },
+        {
+          "kind": "provider",
+          "provider": "livetv",
+          "id": "2968715",
+          "event_id": "808303667",
+          "channel": "242328",
+          "type": "alieztv",
+          "title": "LiveTV · alieztv · iframe",
+          "requires_bridge": true,
+          "verified": false
+        },
+        {
+          "kind": "provider",
+          "provider": "livetv",
+          "id": "3112442",
+          "event_id": "808303667",
+          "channel": "270504",
+          "type": "tvope",
+          "title": "LiveTV · tvope · iframe",
+          "requires_bridge": true,
+          "verified": false
+        }
+      ],
       "home": "Аріна Соболенко",
       "away": "Наоми Осака",
       "home_key": "арінасоболенко",
@@ -3454,16 +3189,16 @@
     {
       "id": "livetv:788521122",
       "title": "Магнітка – Динамо СПб",
-      "url": "https://livetv.sx/ua/eventinfo/788521122_magnitka_dinamo_spb/",
+      "url": "https://livetv.sx/ua/eventinfo/788521122_magnitka_magnitogorsk_dinamo_sankt_peterburg/",
       "sport": "hockey",
       "provider": "livetv",
       "playable": false,
-      "competition": "Хокей. Росія. ВХЛ",
+      "competition": "Хокей. Білорусь. Вища Ліга",
       "players": [],
       "p2p": [],
       "kickoff": "2026-12-25T08:00:00Z",
       "ends_at": "2026-12-25T10:10:00Z",
-      "checked_at": "2026-12-25T00:46:14.259184Z",
+      "checked_at": "2026-12-25T07:02:39.727750Z",
       "status": "scheduled",
       "sources": [],
       "home": "Магнітка",
@@ -3474,16 +3209,16 @@
     {
       "id": "livetv:805309526",
       "title": "Тбіліський університет – Ломіса",
-      "url": "https://livetv.sx/ua/eventinfo/805309526_tbiliskiy_universitet_lomisa/",
+      "url": "https://livetv.sx/ua/eventinfo/805309526_tbilisi_university_lomisa/",
       "sport": "hockey",
       "provider": "livetv",
       "playable": false,
-      "competition": "Хокей. Росія. ВХЛ",
+      "competition": "Хокей. Білорусь. Вища Ліга",
       "players": [],
       "p2p": [],
       "kickoff": "2026-12-25T08:00:00Z",
       "ends_at": "2026-12-25T09:50:00Z",
-      "checked_at": "2026-12-25T00:46:14.645039Z",
+      "checked_at": "2026-12-25T07:02:39.503716Z",
       "status": "scheduled",
       "sources": [],
       "home": "Тбіліський університет",
@@ -3494,16 +3229,16 @@
     {
       "id": "livetv:772376737",
       "title": "Сідней Кінгз – Хокс",
-      "url": "https://livetv.sx/ua/eventinfo/772376737_sidney_kingz_hoks/",
-      "sport": "basketball",
+      "url": "https://livetv.sx/ua/eventinfo/772376737_sidney_kingz_illavarra_hoks/",
+      "sport": "hockey",
       "provider": "livetv",
       "playable": false,
-      "competition": "Баскетбол. Австралія. НБЛ",
+      "competition": "Хокей. Білорусь. Вища Ліга",
       "players": [],
       "p2p": [],
       "kickoff": "2026-12-25T08:30:00Z",
       "ends_at": "2026-12-25T10:30:00Z",
-      "checked_at": "2026-12-25T00:46:14.887047Z",
+      "checked_at": "2026-12-25T07:02:39.367740Z",
       "status": "scheduled",
       "sources": [],
       "home": "Сідней Кінгз",
@@ -3512,18 +3247,78 @@
       "away_key": "хокс"
     },
     {
+      "id": "livetv:805975629",
+      "title": "ПВД СК – Башундхара Кингз",
+      "url": "https://livetv.sx/ua/eventinfo/805975629_pvd_sk_bashundhara_kingz/",
+      "sport": "hockey",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T08:30:00Z",
+      "ends_at": "2026-12-25T10:20:00Z",
+      "checked_at": "2026-12-25T07:02:40.567813Z",
+      "status": "scheduled",
+      "sources": [],
+      "home": "ПВД СК",
+      "away": "Башундхара Кингз",
+      "home_key": "пвдск",
+      "away_key": "башундхаракингз"
+    },
+    {
+      "id": "livetv:806243706",
+      "title": "Дакка Уондерерс Клаб – Бангладеш Поліс",
+      "url": "https://livetv.sx/ua/eventinfo/806243706_dakka_uonderers_klab_bangladesh_polis/",
+      "sport": "hockey",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T08:30:00Z",
+      "ends_at": "2026-12-25T10:20:00Z",
+      "checked_at": "2026-12-25T07:02:40.688717Z",
+      "status": "scheduled",
+      "sources": [],
+      "home": "Дакка Уондерерс Клаб",
+      "away": "Бангладеш Поліс",
+      "home_key": "даккауондерерсклаб",
+      "away_key": "бангладешполіс"
+    },
+    {
+      "id": "livetv:807824574",
+      "title": "Мохаммедан – Чаттограм Сіті",
+      "url": "https://livetv.sx/ua/eventinfo/807824574_mohammedan_dakka_chattogram_siti/",
+      "sport": "hockey",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T08:30:00Z",
+      "ends_at": "2026-12-25T10:20:00Z",
+      "checked_at": "2026-12-25T07:02:40.617568Z",
+      "status": "scheduled",
+      "sources": [],
+      "home": "Мохаммедан",
+      "away": "Чаттограм Сіті",
+      "home_key": "мохаммедан",
+      "away_key": "чаттограмсіті"
+    },
+    {
       "id": "livetv:772444088",
       "title": "Амур – Адмірал",
       "url": "https://livetv.sx/ua/eventinfo/772444088_amur_admiral/",
       "sport": "hockey",
       "provider": "livetv",
       "playable": false,
-      "competition": "Хокей. КХЛ",
+      "competition": "Хокей. Білорусь. Вища Ліга",
       "players": [],
       "p2p": [],
       "kickoff": "2026-12-25T09:00:00Z",
       "ends_at": "2026-12-25T11:10:00Z",
-      "checked_at": "2026-12-25T00:46:14.451512Z",
+      "checked_at": "2026-12-25T07:02:41.034866Z",
       "status": "scheduled",
       "sources": [],
       "home": "Амур",
@@ -3534,16 +3329,16 @@
     {
       "id": "livetv:772443799",
       "title": "Номад – Іртиш Павлодар",
-      "url": "https://livetv.sx/ua/eventinfo/772443799_nomad_irtish_pavlodar/",
+      "url": "https://livetv.sx/ua/eventinfo/772443799_nomad_irtish/",
       "sport": "hockey",
       "provider": "livetv",
       "playable": false,
-      "competition": "Хокей. Казахстан. Чемпіонат",
+      "competition": "Хокей. Білорусь. Вища Ліга",
       "players": [],
       "p2p": [],
       "kickoff": "2026-12-25T09:00:00Z",
       "ends_at": "2026-12-25T11:10:00Z",
-      "checked_at": "2026-12-25T00:46:15.548067Z",
+      "checked_at": "2026-12-25T07:02:41.566705Z",
       "status": "scheduled",
       "sources": [],
       "home": "Номад",
@@ -3554,7 +3349,7 @@
     {
       "id": "livetv:810582149",
       "title": "Яструби – Нафтохімік",
-      "url": "https://livetv.sx/ua/eventinfo/810582149_yastrubi_naftohimik/",
+      "url": "https://livetv.sx/ua/eventinfo/810582149_yastreby_neftekhimik/",
       "sport": "hockey",
       "provider": "livetv",
       "playable": false,
@@ -3563,7 +3358,7 @@
       "p2p": [],
       "kickoff": "2026-12-25T09:00:00Z",
       "ends_at": "2026-12-25T11:10:00Z",
-      "checked_at": "2026-12-25T00:46:16.044967Z",
+      "checked_at": "2026-12-25T07:02:41.867797Z",
       "status": "scheduled",
       "sources": [],
       "home": "Яструби",
@@ -3574,7 +3369,7 @@
     {
       "id": "livetv:810582150",
       "title": "Білорусь до 18 – Ведмеді",
-      "url": "https://livetv.sx/ua/eventinfo/810582150_bilorus_do_18_vedmedi/",
+      "url": "https://livetv.sx/ua/eventinfo/810582150_belarus_u18_medvedi/",
       "sport": "hockey",
       "provider": "livetv",
       "playable": false,
@@ -3583,7 +3378,7 @@
       "p2p": [],
       "kickoff": "2026-12-25T09:00:00Z",
       "ends_at": "2026-12-25T11:10:00Z",
-      "checked_at": "2026-12-25T00:46:16.308694Z",
+      "checked_at": "2026-12-25T07:02:41.743230Z",
       "status": "scheduled",
       "sources": [],
       "home": "Білорусь до 18",
@@ -3594,7 +3389,7 @@
     {
       "id": "livetv:810582151",
       "title": "Юніор – Днепровские Львы",
-      "url": "https://livetv.sx/ua/eventinfo/810582151_ynior_dneprovskie_lvi/",
+      "url": "https://livetv.sx/ua/eventinfo/810582151_junior_dneprovskiye_lvy/",
       "sport": "hockey",
       "provider": "livetv",
       "playable": false,
@@ -3603,7 +3398,7 @@
       "p2p": [],
       "kickoff": "2026-12-25T09:00:00Z",
       "ends_at": "2026-12-25T11:10:00Z",
-      "checked_at": "2026-12-25T00:46:16.380851Z",
+      "checked_at": "2026-12-25T07:02:41.919346Z",
       "status": "scheduled",
       "sources": [],
       "home": "Юніор",
@@ -3614,7 +3409,7 @@
     {
       "id": "livetv:810582152",
       "title": "Рыси – Білорусь до 17",
-      "url": "https://livetv.sx/ua/eventinfo/810582152_risi_bilorus_do_17/",
+      "url": "https://livetv.sx/ua/eventinfo/810582152_rysi_belarus_u17/",
       "sport": "hockey",
       "provider": "livetv",
       "playable": false,
@@ -3623,7 +3418,7 @@
       "p2p": [],
       "kickoff": "2026-12-25T09:00:00Z",
       "ends_at": "2026-12-25T11:10:00Z",
-      "checked_at": "2026-12-25T00:46:16.766650Z",
+      "checked_at": "2026-12-25T07:02:42.262334Z",
       "status": "scheduled",
       "sources": [],
       "home": "Рыси",
@@ -3632,18 +3427,38 @@
       "away_key": "білорусьдо17"
     },
     {
-      "id": "livetv:791821352",
-      "title": "Торпедо УК (мол) (мол) – Мунайші (мол)",
-      "url": "https://livetv.sx/ua/eventinfo/791821352_torpedo_uk_mol_mol_munayshi_mol/",
+      "id": "livetv:812287749",
+      "title": "Іраваді Юнайтед – Шан Юнайтед",
+      "url": "https://livetv.sx/ua/eventinfo/812287749_ayeavadi_shan_ynayted/",
       "sport": "hockey",
       "provider": "livetv",
       "playable": false,
-      "competition": "Хокей. Казахстан. МХЛ",
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T09:00:00Z",
+      "ends_at": "2026-12-25T10:50:00Z",
+      "checked_at": "2026-12-25T07:02:42.802070Z",
+      "status": "scheduled",
+      "sources": [],
+      "home": "Іраваді Юнайтед",
+      "away": "Шан Юнайтед",
+      "home_key": "іравадіюнаитед",
+      "away_key": "шанюнаитед"
+    },
+    {
+      "id": "livetv:791821352",
+      "title": "Торпедо УК (мол) (мол) – Мунайші (мол)",
+      "url": "https://livetv.sx/ua/eventinfo/791821352_torpedo_uk_youth_munaishy_youth/",
+      "sport": "hockey",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
       "players": [],
       "p2p": [],
       "kickoff": "2026-12-25T09:00:00Z",
       "ends_at": "2026-12-25T11:10:00Z",
-      "checked_at": "2026-12-25T00:46:17.389563Z",
+      "checked_at": "2026-12-25T07:02:42.852276Z",
       "status": "scheduled",
       "sources": [],
       "home": "Торпедо УК (мол) (мол)",
@@ -3654,16 +3469,16 @@
     {
       "id": "livetv:808303669",
       "title": "Іга Свіатек – Ясмін Паоліні",
-      "url": "https://livetv.sx/ua/eventinfo/808303669_iga_sviatek_yasmin_paolini/",
-      "sport": "tennis",
+      "url": "https://livetv.sx/ua/eventinfo/808303669_iga_swiatek_jasmine_paolini/",
+      "sport": "hockey",
       "provider": "livetv",
       "playable": false,
-      "competition": "Теніс. Товариський турнір",
+      "competition": "Хокей. Білорусь. Вища Ліга",
       "players": [],
       "p2p": [],
       "kickoff": "2026-12-25T09:30:00Z",
       "ends_at": "2026-12-25T12:00:00Z",
-      "checked_at": "2026-12-25T00:46:17.782713Z",
+      "checked_at": "2026-12-25T07:02:43.179143Z",
       "status": "scheduled",
       "sources": [],
       "home": "Іга Свіатек",
@@ -3674,7 +3489,7 @@
     {
       "id": "livetv:810582153",
       "title": "Лицарі – Локо",
-      "url": "https://livetv.sx/ua/eventinfo/810582153_licari_loko/",
+      "url": "https://livetv.sx/ua/eventinfo/810582153_knights_loko/",
       "sport": "hockey",
       "provider": "livetv",
       "playable": false,
@@ -3683,7 +3498,7 @@
       "p2p": [],
       "kickoff": "2026-12-25T09:30:00Z",
       "ends_at": "2026-12-25T11:40:00Z",
-      "checked_at": "2026-12-25T00:46:18.126821Z",
+      "checked_at": "2026-12-25T07:02:43.133056Z",
       "status": "scheduled",
       "sources": [],
       "home": "Лицарі",
@@ -3703,13 +3518,353 @@
       "p2p": [],
       "kickoff": "2026-12-25T10:00:00Z",
       "ends_at": "2026-12-25T12:10:00Z",
-      "checked_at": "2026-12-25T00:46:17.578744Z",
+      "checked_at": "2026-12-25T07:02:43.662371Z",
       "status": "scheduled",
       "sources": [],
       "home": "Белсталь",
       "away": "Прогресс",
       "home_key": "белсталь",
       "away_key": "прогресс"
+    },
+    {
+      "id": "livetv:810582155",
+      "title": "Зубры – Динамо-Олімпік",
+      "url": "https://livetv.sx/ua/eventinfo/810582155_zubry_dynamo_olimpik/",
+      "sport": "hockey",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T10:00:00Z",
+      "ends_at": "2026-12-25T12:10:00Z",
+      "checked_at": "2026-12-25T07:02:43.905699Z",
+      "status": "scheduled",
+      "sources": [],
+      "home": "Зубры",
+      "away": "Динамо-Олімпік",
+      "home_key": "зубры",
+      "away_key": "динамоолімпік"
+    },
+    {
+      "id": "livetv:812097991",
+      "title": "Загатала – Шахдаг",
+      "url": "https://livetv.sx/ua/eventinfo/812097991_zagatala_shahdag_kusari/",
+      "sport": "hockey",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T10:00:00Z",
+      "ends_at": "2026-12-25T11:50:00Z",
+      "checked_at": "2026-12-25T07:02:44.329993Z",
+      "status": "scheduled",
+      "sources": [],
+      "home": "Загатала",
+      "away": "Шахдаг",
+      "home_key": "загатала",
+      "away_key": "шахдаг"
+    },
+    {
+      "id": "livetv:772768169",
+      "title": "Нассаджі – Санат Нафт",
+      "url": "https://livetv.sx/ua/eventinfo/772768169_nassadzhi_mazandaran_sanat_naft/",
+      "sport": "hockey",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T11:30:00Z",
+      "ends_at": "2026-12-25T13:20:00Z",
+      "checked_at": "2026-12-25T07:02:44.225122Z",
+      "status": "scheduled",
+      "sources": [],
+      "home": "Нассаджі",
+      "away": "Санат Нафт",
+      "home_key": "нассаджі",
+      "away_key": "санатнафт"
+    },
+    {
+      "id": "livetv:772930666",
+      "title": "Персеполіс – Чадормалу",
+      "url": "https://livetv.sx/ua/eventinfo/772930666_persepolis_chadormalu/",
+      "sport": "hockey",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T12:45:00Z",
+      "ends_at": "2026-12-25T14:35:00Z",
+      "checked_at": "2026-12-25T07:02:44.280595Z",
+      "status": "scheduled",
+      "sources": [],
+      "home": "Персеполіс",
+      "away": "Чадормалу",
+      "home_key": "персеполіс",
+      "away_key": "чадормалу"
+    },
+    {
+      "id": "livetv:772944285",
+      "title": "Аль-Джазіра – Аль-Дафра",
+      "url": "https://livetv.sx/ua/eventinfo/772944285_al_dzhazira_abu_dabi_al_zafra/",
+      "sport": "hockey",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T12:50:00Z",
+      "ends_at": "2026-12-25T14:40:00Z",
+      "checked_at": "2026-12-25T07:02:45.247600Z",
+      "status": "scheduled",
+      "sources": [],
+      "home": "Аль-Джазіра",
+      "away": "Аль-Дафра",
+      "home_key": "альджазіра",
+      "away_key": "альдафра"
+    },
+    {
+      "id": "livetv:780319660",
+      "title": "Хапоель Т-А – Хапоель Галіл Еліон",
+      "url": "https://livetv.sx/ua/eventinfo/780319660_hapoel_tel_aviv_hapoel_galil_elion_cfat/",
+      "sport": "hockey",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T11:00:00Z",
+      "ends_at": "2026-12-25T13:00:00Z",
+      "checked_at": "2026-12-25T07:02:45.033179Z",
+      "status": "scheduled",
+      "sources": [],
+      "home": "Хапоель Т-А",
+      "away": "Хапоель Галіл Еліон",
+      "home_key": "хапоельта",
+      "away_key": "хапоельгалілеліон"
+    },
+    {
+      "id": "livetv:811183539",
+      "title": "Хапоель Хайфа – Кір`ят-Моцкін",
+      "url": "https://livetv.sx/ua/eventinfo/811183539_hapoel_hayfa_makkabi_kirat_mockin/",
+      "sport": "hockey",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T11:15:00Z",
+      "ends_at": "2026-12-25T13:15:00Z",
+      "checked_at": "2026-12-25T07:02:45.308763Z",
+      "status": "scheduled",
+      "sources": [],
+      "home": "Хапоель Хайфа",
+      "away": "Кір`ят-Моцкін",
+      "home_key": "хапоельхаифа",
+      "away_key": "кірятмоцкін"
+    },
+    {
+      "id": "livetv:772776173",
+      "title": "Сичуань Блю Уейлс – Гуанчжоу",
+      "url": "https://livetv.sx/ua/eventinfo/772776173_sichuan_bly_ueyls_guanchzhou_long_layons/",
+      "sport": "hockey",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T11:35:00Z",
+      "ends_at": "2026-12-25T13:35:00Z",
+      "checked_at": "2026-12-25T07:02:45.504361Z",
+      "status": "scheduled",
+      "sources": [],
+      "home": "Сичуань Блю Уейлс",
+      "away": "Гуанчжоу",
+      "home_key": "сичуаньблюуеилс",
+      "away_key": "гуанчжоу"
+    },
+    {
+      "id": "livetv:772776174",
+      "title": "Шеньчжень Леопардс – Чжецзян Лайонс",
+      "url": "https://livetv.sx/ua/eventinfo/772776174_shenchzhen_aviators_chzheczan_layons/",
+      "sport": "hockey",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T11:35:00Z",
+      "ends_at": "2026-12-25T13:35:00Z",
+      "checked_at": "2026-12-25T07:02:45.448524Z",
+      "status": "scheduled",
+      "sources": [],
+      "home": "Шеньчжень Леопардс",
+      "away": "Чжецзян Лайонс",
+      "home_key": "шеньчженьлеопардс",
+      "away_key": "чжецзянлаионс"
+    },
+    {
+      "id": "livetv:772776175",
+      "title": "Шанхай Шаркс – Шаньдун Кірін",
+      "url": "https://livetv.sx/ua/eventinfo/772776175_shanhay_sharks_shandun_kirin/",
+      "sport": "hockey",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T11:35:00Z",
+      "ends_at": "2026-12-25T13:35:00Z",
+      "checked_at": "2026-12-25T07:02:46.297099Z",
+      "status": "scheduled",
+      "sources": [],
+      "home": "Шанхай Шаркс",
+      "away": "Шаньдун Кірін",
+      "home_key": "шанхаишаркс",
+      "away_key": "шаньдункірін"
+    },
+    {
+      "id": "livetv:772776176",
+      "title": "Нинбо Рокетс – Цзянсу Дрегонс",
+      "url": "https://livetv.sx/ua/eventinfo/772776176_ninbo_rokets_czansu_dregons/",
+      "sport": "hockey",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T11:35:00Z",
+      "ends_at": "2026-12-25T13:35:00Z",
+      "checked_at": "2026-12-25T07:02:46.778491Z",
+      "status": "scheduled",
+      "sources": [],
+      "home": "Нинбо Рокетс",
+      "away": "Цзянсу Дрегонс",
+      "home_key": "нинборокетс",
+      "away_key": "цзянсудрегонс"
+    },
+    {
+      "id": "livetv:772776177",
+      "title": "Нанкін Манки Кінгс – Чжецзян Голден Буллз",
+      "url": "https://livetv.sx/ua/eventinfo/772776177_nankin_manki_kings_chzheczan_golden_bullz/",
+      "sport": "hockey",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T11:35:00Z",
+      "ends_at": "2026-12-25T13:35:00Z",
+      "checked_at": "2026-12-25T07:02:46.616171Z",
+      "status": "scheduled",
+      "sources": [],
+      "home": "Нанкін Манки Кінгс",
+      "away": "Чжецзян Голден Буллз",
+      "home_key": "нанкінманкикінгс",
+      "away_key": "чжецзянголденбуллз"
+    },
+    {
+      "id": "livetv:772776178",
+      "title": "Ляонін Флаін Леопардс – Тяньцзінь Пайонірс",
+      "url": "https://livetv.sx/ua/eventinfo/772776178_laonin_flain_leopards_tanczin_payonirs/",
+      "sport": "hockey",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T12:00:00Z",
+      "ends_at": "2026-12-25T14:00:00Z",
+      "checked_at": "2026-12-25T07:02:46.562752Z",
+      "status": "scheduled",
+      "sources": [],
+      "home": "Ляонін Флаін Леопардс",
+      "away": "Тяньцзінь Пайонірс",
+      "home_key": "ляонінфлаінлеопардс",
+      "away_key": "тяньцзіньпаионірс"
+    },
+    {
+      "id": "livetv:772829477",
+      "title": "Сіньцзян Флаїнг Тайгерс – Фуцзянь Сюньсін",
+      "url": "https://livetv.sx/ua/eventinfo/772829477_sinczan_flaing_taygers_fuczan_synsin/",
+      "sport": "hockey",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T12:00:00Z",
+      "ends_at": "2026-12-25T14:00:00Z",
+      "checked_at": "2026-12-25T07:02:46.729795Z",
+      "status": "scheduled",
+      "sources": [],
+      "home": "Сіньцзян Флаїнг Тайгерс",
+      "away": "Фуцзянь Сюньсін",
+      "home_key": "сіньцзянфлаінгтаигерс",
+      "away_key": "фуцзяньсюньсін"
+    },
+    {
+      "id": "livetv:805309527",
+      "title": "Університет Грузії – СЕУ",
+      "url": "https://livetv.sx/ua/eventinfo/805309527_university_of_georgia_seu/",
+      "sport": "hockey",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T10:15:00Z",
+      "ends_at": "2026-12-25T12:05:00Z",
+      "checked_at": "2026-12-25T07:02:47.750630Z",
+      "status": "scheduled",
+      "sources": [],
+      "home": "Університет Грузії",
+      "away": "СЕУ",
+      "home_key": "університетгрузіі",
+      "away_key": "сеу"
+    },
+    {
+      "id": "livetv:805309528",
+      "title": "КМУ – Динамо Тб",
+      "url": "https://livetv.sx/ua/eventinfo/805309528_ciu_dynamo_tb/",
+      "sport": "hockey",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T12:30:00Z",
+      "ends_at": "2026-12-25T14:20:00Z",
+      "checked_at": "2026-12-25T07:02:47.587308Z",
+      "status": "scheduled",
+      "sources": [],
+      "home": "КМУ",
+      "away": "Динамо Тб",
+      "home_key": "кму",
+      "away_key": "динамотб"
+    },
+    {
+      "id": "livetv:803843064",
+      "title": "Автомобіліст – Сургут",
+      "url": "https://livetv.sx/ua/eventinfo/803843064_avtomobilist_surgut/",
+      "sport": "hockey",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T13:00:00Z",
+      "ends_at": "2026-12-25T14:50:00Z",
+      "checked_at": "2026-12-25T07:02:47.803047Z",
+      "status": "scheduled",
+      "sources": [],
+      "home": "Автомобіліст",
+      "away": "Сургут",
+      "home_key": "автомобіліст",
+      "away_key": "сургут"
     },
     {
       "id": "livetv:773564053",
@@ -3723,13 +3878,53 @@
       "p2p": [],
       "kickoff": "2026-12-25T17:00:00Z",
       "ends_at": "2026-12-25T19:00:00Z",
-      "checked_at": "2026-12-25T00:46:18.853725Z",
+      "checked_at": "2026-12-25T07:02:48.912998Z",
       "status": "scheduled",
       "sources": [],
       "home": "Нью-Йорк",
       "away": "Сан-Антоніо",
       "home_key": "ньюиорк",
       "away_key": "санантоніо"
+    },
+    {
+      "id": "livetv:774755240",
+      "title": "Міннесота – Оклахома",
+      "url": "https://livetv.sx/ua/eventinfo/774755240_/",
+      "sport": "hockey",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-26T01:00:00Z",
+      "ends_at": "2026-12-26T03:00:00Z",
+      "checked_at": "2026-12-25T07:02:48.972630Z",
+      "status": "scheduled",
+      "sources": [],
+      "home": "Міннесота",
+      "away": "Оклахома",
+      "home_key": "міннесота",
+      "away_key": "оклахома"
+    },
+    {
+      "id": "livetv:774307624",
+      "title": "Лейкерс – Філадельфія",
+      "url": "https://livetv.sx/ua/eventinfo/774307624_/",
+      "sport": "hockey",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "Хокей. Білорусь. Вища Ліга",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T22:00:00Z",
+      "ends_at": "2026-12-26T00:00:00Z",
+      "checked_at": "2026-12-25T07:02:49.484641Z",
+      "status": "scheduled",
+      "sources": [],
+      "home": "Лейкерс",
+      "away": "Філадельфія",
+      "home_key": "леикерс",
+      "away_key": "філадельфія"
     },
     {
       "id": "livetv:773416143",
@@ -3743,153 +3938,13 @@
       "p2p": [],
       "kickoff": "2026-12-25T16:00:00Z",
       "ends_at": "2026-12-25T18:00:00Z",
-      "checked_at": "2026-12-25T00:46:19.163900Z",
+      "checked_at": "2026-12-25T07:02:49.584003Z",
       "status": "scheduled",
       "sources": [],
       "home": "Бахчешехір Коледжі",
       "away": "Трабзонспор",
       "home_key": "бахчешехірколеджі",
       "away_key": "трабзонспор"
-    },
-    {
-      "id": "livetv:773193972",
-      "title": "Барис – Трактор",
-      "url": "https://livetv.sx/ua/eventinfo/773193972_/",
-      "sport": "hockey",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "Хокей. Білорусь. Вища Ліга",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-25T14:30:00Z",
-      "ends_at": "2026-12-25T16:40:00Z",
-      "checked_at": "2026-12-25T00:46:19.509354Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Барис",
-      "away": "Трактор",
-      "home_key": "барис",
-      "away_key": "трактор"
-    },
-    {
-      "id": "livetv:773415258",
-      "title": "Нафтохімік – Ак Барс",
-      "url": "https://livetv.sx/ua/eventinfo/773415258_/",
-      "sport": "hockey",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "Хокей. Білорусь. Вища Ліга",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-25T16:00:00Z",
-      "ends_at": "2026-12-25T18:10:00Z",
-      "checked_at": "2026-12-25T00:46:19.754735Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Нафтохімік",
-      "away": "Ак Барс",
-      "home_key": "нафтохімік",
-      "away_key": "акбарс"
-    },
-    {
-      "id": "livetv:773414193",
-      "title": "Al-Shorta – Al-Quwa",
-      "url": "https://livetv.sx/ua/eventinfo/773414193_al_shorta_al_kuva/",
-      "sport": "hockey",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-25T11:00:00Z",
-      "ends_at": "2026-12-25T12:50:00Z",
-      "checked_at": "2026-12-25T00:46:19.445963Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Al-Shorta",
-      "away": "Al-Quwa",
-      "home_key": "alshorta",
-      "away_key": "alquwa"
-    },
-    {
-      "id": "livetv:772768169",
-      "title": "Nassaji – Sanat Naft",
-      "url": "https://livetv.sx/ua/eventinfo/772768169_nassadzhi_mazandaran_sanat_naft/",
-      "sport": "hockey",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-25T11:30:00Z",
-      "ends_at": "2026-12-25T13:20:00Z",
-      "checked_at": "2026-12-25T00:46:20.020462Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Nassaji",
-      "away": "Sanat Naft",
-      "home_key": "nassaji",
-      "away_key": "sanatnaft"
-    },
-    {
-      "id": "livetv:773414185",
-      "title": "Ghaz Al-Shamal – Al-Naft",
-      "url": "https://livetv.sx/ua/eventinfo/773414185_gaz_al_shamal_al_naft/",
-      "sport": "hockey",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-25T12:30:00Z",
-      "ends_at": "2026-12-25T14:20:00Z",
-      "checked_at": "2026-12-25T00:46:20.489329Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Ghaz Al-Shamal",
-      "away": "Al-Naft",
-      "home_key": "ghazalshamal",
-      "away_key": "alnaft"
-    },
-    {
-      "id": "livetv:772930666",
-      "title": "Persepolis – Chadormalu",
-      "url": "https://livetv.sx/ua/eventinfo/772930666_persepolis_chadormalu/",
-      "sport": "hockey",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-25T12:45:00Z",
-      "ends_at": "2026-12-25T14:35:00Z",
-      "checked_at": "2026-12-25T00:46:20.934788Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Persepolis",
-      "away": "Chadormalu",
-      "home_key": "persepolis",
-      "away_key": "chadormalu"
-    },
-    {
-      "id": "livetv:772944285",
-      "title": "Al Jazira – Al Dhafra",
-      "url": "https://livetv.sx/ua/eventinfo/772944285_al_dzhazira_abu_dabi_al_zafra/",
-      "sport": "hockey",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-25T12:50:00Z",
-      "ends_at": "2026-12-25T14:40:00Z",
-      "checked_at": "2026-12-25T00:46:20.971912Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Al Jazira",
-      "away": "Al Dhafra",
-      "home_key": "aljazira",
-      "away_key": "aldhafra"
     },
     {
       "id": "livetv:773042783",
@@ -3903,73 +3958,13 @@
       "p2p": [],
       "kickoff": "2026-12-25T13:30:00Z",
       "ends_at": "2026-12-25T15:20:00Z",
-      "checked_at": "2026-12-25T00:46:21.007950Z",
+      "checked_at": "2026-12-25T07:02:49.124196Z",
       "status": "scheduled",
       "sources": [],
       "home": "Foolad",
       "away": "Gol Gohar",
       "home_key": "foolad",
       "away_key": "golgohar"
-    },
-    {
-      "id": "livetv:773414188",
-      "title": "Al-Zawraa – Al-Karma",
-      "url": "https://livetv.sx/ua/eventinfo/773414188_al_zavraa_al_karma/",
-      "sport": "hockey",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-25T13:30:00Z",
-      "ends_at": "2026-12-25T15:20:00Z",
-      "checked_at": "2026-12-25T00:46:21.222302Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Al-Zawraa",
-      "away": "Al-Karma",
-      "home_key": "alzawraa",
-      "away_key": "alkarma"
-    },
-    {
-      "id": "livetv:805390111",
-      "title": "HOPS (W) – Kickstart (W)",
-      "url": "https://livetv.sx/ua/eventinfo/805390111_hops_w_kickstart_w/",
-      "sport": "hockey",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-25T13:30:00Z",
-      "ends_at": "2026-12-25T15:20:00Z",
-      "checked_at": "2026-12-25T00:46:21.609445Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "HOPS (W)",
-      "away": "Kickstart (W)",
-      "home_key": "hopsw",
-      "away_key": "kickstartw"
-    },
-    {
-      "id": "livetv:770076754",
-      "title": "Al-Ramtha – Al-Wehdat",
-      "url": "https://livetv.sx/ua/eventinfo/770076754_al_ramtha_al_vehdat/",
-      "sport": "hockey",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-25T14:00:00Z",
-      "ends_at": "2026-12-25T15:50:00Z",
-      "checked_at": "2026-12-25T00:46:22.342813Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Al-Ramtha",
-      "away": "Al-Wehdat",
-      "home_key": "alramtha",
-      "away_key": "alwehdat"
     },
     {
       "id": "livetv:773267013",
@@ -3983,7 +3978,7 @@
       "p2p": [],
       "kickoff": "2026-12-25T15:00:00Z",
       "ends_at": "2026-12-25T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:22.412691Z",
+      "checked_at": "2026-12-25T07:02:50.157413Z",
       "status": "scheduled",
       "sources": [],
       "home": "Manama",
@@ -4003,13 +3998,133 @@
       "p2p": [],
       "kickoff": "2026-12-25T15:00:00Z",
       "ends_at": "2026-12-25T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:22.246123Z",
+      "checked_at": "2026-12-25T07:02:50.351946Z",
       "status": "scheduled",
       "sources": [],
       "home": "Al Ittifaq Maqaba",
       "away": "A`Ali",
       "home_key": "alittifaqmaqaba",
       "away_key": "aali"
+    },
+    {
+      "id": "livetv:773350479",
+      "title": "Shabab Al Ahli – Al Wahda",
+      "url": "https://livetv.sx/ua/eventinfo/773350479_shabab_al_ahli_al_vahda/",
+      "sport": "hockey",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T15:35:00Z",
+      "ends_at": "2026-12-25T17:25:00Z",
+      "checked_at": "2026-12-25T07:02:50.410729Z",
+      "status": "scheduled",
+      "sources": [],
+      "home": "Shabab Al Ahli",
+      "away": "Al Wahda",
+      "home_key": "shababalahli",
+      "away_key": "alwahda"
+    },
+    {
+      "id": "livetv:773414193",
+      "title": "Al-Shorta – Al-Quwa",
+      "url": "https://livetv.sx/ua/eventinfo/773414193_al_shorta_al_kuva/",
+      "sport": "hockey",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T11:00:00Z",
+      "ends_at": "2026-12-25T12:50:00Z",
+      "checked_at": "2026-12-25T07:02:51.154191Z",
+      "status": "scheduled",
+      "sources": [],
+      "home": "Al-Shorta",
+      "away": "Al-Quwa",
+      "home_key": "alshorta",
+      "away_key": "alquwa"
+    },
+    {
+      "id": "livetv:773414185",
+      "title": "Ghaz Al-Shamal – Al-Naft",
+      "url": "https://livetv.sx/ua/eventinfo/773414185_gaz_al_shamal_al_naft/",
+      "sport": "hockey",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T12:30:00Z",
+      "ends_at": "2026-12-25T14:20:00Z",
+      "checked_at": "2026-12-25T07:02:51.103339Z",
+      "status": "scheduled",
+      "sources": [],
+      "home": "Ghaz Al-Shamal",
+      "away": "Al-Naft",
+      "home_key": "ghazalshamal",
+      "away_key": "alnaft"
+    },
+    {
+      "id": "livetv:773414188",
+      "title": "Al-Zawraa – Al-Karma",
+      "url": "https://livetv.sx/ua/eventinfo/773414188_al_zavraa_al_karma/",
+      "sport": "hockey",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T13:30:00Z",
+      "ends_at": "2026-12-25T15:20:00Z",
+      "checked_at": "2026-12-25T07:02:51.204721Z",
+      "status": "scheduled",
+      "sources": [],
+      "home": "Al-Zawraa",
+      "away": "Al-Karma",
+      "home_key": "alzawraa",
+      "away_key": "alkarma"
+    },
+    {
+      "id": "livetv:805390111",
+      "title": "HOPS (W) – Kickstart (W)",
+      "url": "https://livetv.sx/ua/eventinfo/805390111_hops_w_kickstart_w/",
+      "sport": "hockey",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T13:30:00Z",
+      "ends_at": "2026-12-25T15:20:00Z",
+      "checked_at": "2026-12-25T07:02:51.417004Z",
+      "status": "scheduled",
+      "sources": [],
+      "home": "HOPS (W)",
+      "away": "Kickstart (W)",
+      "home_key": "hopsw",
+      "away_key": "kickstartw"
+    },
+    {
+      "id": "livetv:770076754",
+      "title": "Al-Ramtha – Al-Wehdat",
+      "url": "https://livetv.sx/ua/eventinfo/770076754_al_ramtha_al_vehdat/",
+      "sport": "hockey",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-25T14:00:00Z",
+      "ends_at": "2026-12-25T15:50:00Z",
+      "checked_at": "2026-12-25T07:02:51.779877Z",
+      "status": "scheduled",
+      "sources": [],
+      "home": "Al-Ramtha",
+      "away": "Al-Wehdat",
+      "home_key": "alramtha",
+      "away_key": "alwehdat"
     },
     {
       "id": "livetv:773268175",
@@ -4023,7 +4138,7 @@
       "p2p": [],
       "kickoff": "2026-12-25T15:00:00Z",
       "ends_at": "2026-12-25T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:22.377048Z",
+      "checked_at": "2026-12-25T07:02:52.129293Z",
       "status": "scheduled",
       "sources": [],
       "home": "Newroz",
@@ -4043,7 +4158,7 @@
       "p2p": [],
       "kickoff": "2026-12-25T15:00:00Z",
       "ends_at": "2026-12-25T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:22.782961Z",
+      "checked_at": "2026-12-25T07:02:52.185410Z",
       "status": "scheduled",
       "sources": [],
       "home": "Al-Minaa",
@@ -4063,33 +4178,13 @@
       "p2p": [],
       "kickoff": "2026-12-25T15:00:00Z",
       "ends_at": "2026-12-25T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:23.484788Z",
+      "checked_at": "2026-12-25T07:02:52.403795Z",
       "status": "scheduled",
       "sources": [],
       "home": "Al Tadamun Buri",
       "away": "Al-Shabab Manama",
       "home_key": "altadamunburi",
       "away_key": "alshababmanama"
-    },
-    {
-      "id": "livetv:773350479",
-      "title": "Shabab Al Ahli – Al Wahda",
-      "url": "https://livetv.sx/ua/eventinfo/773350479_shabab_al_ahli_al_vahda/",
-      "sport": "hockey",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-25T15:35:00Z",
-      "ends_at": "2026-12-25T17:25:00Z",
-      "checked_at": "2026-12-25T00:46:23.614911Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Shabab Al Ahli",
-      "away": "Al Wahda",
-      "home_key": "shababalahli",
-      "away_key": "alwahda"
     },
     {
       "id": "livetv:810674964",
@@ -4103,7 +4198,7 @@
       "p2p": [],
       "kickoff": "2026-12-25T16:30:00Z",
       "ends_at": "2026-12-25T18:20:00Z",
-      "checked_at": "2026-12-25T00:46:23.519669Z",
+      "checked_at": "2026-12-25T07:02:52.505661Z",
       "status": "scheduled",
       "sources": [],
       "home": "Al Tadamun Buri",
@@ -4123,7 +4218,7 @@
       "p2p": [],
       "kickoff": "2026-12-25T20:00:00Z",
       "ends_at": "2026-12-25T21:50:00Z",
-      "checked_at": "2026-12-25T00:46:23.817386Z",
+      "checked_at": "2026-12-25T07:02:53.012606Z",
       "status": "scheduled",
       "sources": [],
       "home": "KACM",
@@ -4143,7 +4238,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T04:30:00Z",
       "ends_at": "2026-12-26T06:20:00Z",
-      "checked_at": "2026-12-25T00:46:24.143965Z",
+      "checked_at": "2026-12-25T07:02:53.200761Z",
       "status": "scheduled",
       "sources": [],
       "home": "Valkyrie (W)",
@@ -4163,7 +4258,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T07:00:00Z",
       "ends_at": "2026-12-26T08:50:00Z",
-      "checked_at": "2026-12-25T00:46:24.667504Z",
+      "checked_at": "2026-12-25T07:02:53.262692Z",
       "status": "scheduled",
       "sources": [],
       "home": "Hualien (W)",
@@ -4183,7 +4278,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T07:00:00Z",
       "ends_at": "2026-12-26T08:50:00Z",
-      "checked_at": "2026-12-25T00:46:24.701277Z",
+      "checked_at": "2026-12-25T07:02:53.691100Z",
       "status": "scheduled",
       "sources": [],
       "home": "Taichung Sakura (W)",
@@ -4203,7 +4298,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T07:30:00Z",
       "ends_at": "2026-12-26T09:20:00Z",
-      "checked_at": "2026-12-25T00:46:24.792970Z",
+      "checked_at": "2026-12-25T07:02:53.645202Z",
       "status": "scheduled",
       "sources": [],
       "home": "Hang Yuan (W)",
@@ -4223,7 +4318,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T08:30:00Z",
       "ends_at": "2026-12-26T10:20:00Z",
-      "checked_at": "2026-12-25T00:46:24.981757Z",
+      "checked_at": "2026-12-25T07:02:54.085506Z",
       "status": "scheduled",
       "sources": [],
       "home": "City Club",
@@ -4243,7 +4338,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T08:30:00Z",
       "ends_at": "2026-12-26T10:20:00Z",
-      "checked_at": "2026-12-25T00:46:25.332234Z",
+      "checked_at": "2026-12-25T07:02:54.406335Z",
       "status": "scheduled",
       "sources": [],
       "home": "Rahmatganj",
@@ -4263,7 +4358,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T08:40:00Z",
       "ends_at": "2026-12-26T10:30:00Z",
-      "checked_at": "2026-12-25T00:46:26.137547Z",
+      "checked_at": "2026-12-25T07:02:54.802664Z",
       "status": "scheduled",
       "sources": [],
       "home": "Western Sydney",
@@ -4283,7 +4378,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T12:30:00Z",
       "ends_at": "2026-12-26T14:20:00Z",
-      "checked_at": "2026-12-25T00:46:26.177122Z",
+      "checked_at": "2026-12-25T07:02:55.330607Z",
       "status": "scheduled",
       "sources": [],
       "home": "Aston Villa",
@@ -4303,7 +4398,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T12:30:00Z",
       "ends_at": "2026-12-26T14:20:00Z",
-      "checked_at": "2026-12-25T00:46:26.292760Z",
+      "checked_at": "2026-12-25T07:02:55.395600Z",
       "status": "scheduled",
       "sources": [],
       "home": "Sheffield Utd",
@@ -4323,7 +4418,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T12:30:00Z",
       "ends_at": "2026-12-26T14:20:00Z",
-      "checked_at": "2026-12-25T00:46:26.494510Z",
+      "checked_at": "2026-12-25T07:02:55.587708Z",
       "status": "scheduled",
       "sources": [],
       "home": "Bolton Wanderers",
@@ -4343,7 +4438,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T12:30:00Z",
       "ends_at": "2026-12-26T14:20:00Z",
-      "checked_at": "2026-12-25T00:46:26.813491Z",
+      "checked_at": "2026-12-25T07:02:55.745795Z",
       "status": "scheduled",
       "sources": [],
       "home": "Brugge",
@@ -4363,7 +4458,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T12:45:00Z",
       "ends_at": "2026-12-26T14:35:00Z",
-      "checked_at": "2026-12-25T00:46:27.625267Z",
+      "checked_at": "2026-12-25T07:02:56.082669Z",
       "status": "scheduled",
       "sources": [],
       "home": "Trefelin",
@@ -4383,7 +4478,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T13:00:00Z",
       "ends_at": "2026-12-26T14:50:00Z",
-      "checked_at": "2026-12-25T00:46:27.368133Z",
+      "checked_at": "2026-12-25T07:02:56.494772Z",
       "status": "scheduled",
       "sources": [],
       "home": "Khankendi",
@@ -4403,7 +4498,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T13:30:00Z",
       "ends_at": "2026-12-26T15:20:00Z",
-      "checked_at": "2026-12-25T00:46:27.471229Z",
+      "checked_at": "2026-12-25T07:02:56.384782Z",
       "status": "scheduled",
       "sources": [],
       "home": "Gokulam (W)",
@@ -4423,7 +4518,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T14:00:00Z",
       "ends_at": "2026-12-26T15:50:00Z",
-      "checked_at": "2026-12-25T00:46:27.699030Z",
+      "checked_at": "2026-12-25T07:02:56.731464Z",
       "status": "scheduled",
       "sources": [],
       "home": "Naft Maysan",
@@ -4443,7 +4538,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T15:00:00Z",
       "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:28.325948Z",
+      "checked_at": "2026-12-25T07:02:57.077180Z",
       "status": "scheduled",
       "sources": [],
       "home": "Stevenage",
@@ -4463,7 +4558,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T15:00:00Z",
       "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:29.058218Z",
+      "checked_at": "2026-12-25T07:02:57.413496Z",
       "status": "scheduled",
       "sources": [],
       "home": "Peterborough United",
@@ -4483,7 +4578,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T15:00:00Z",
       "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:28.964982Z",
+      "checked_at": "2026-12-25T07:02:57.746292Z",
       "status": "scheduled",
       "sources": [],
       "home": "Oxford Utd",
@@ -4503,7 +4598,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T15:00:00Z",
       "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:29.101955Z",
+      "checked_at": "2026-12-25T07:02:58.049690Z",
       "status": "scheduled",
       "sources": [],
       "home": "Notts County",
@@ -4523,7 +4618,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T15:00:00Z",
       "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:29.296905Z",
+      "checked_at": "2026-12-25T07:02:58.150614Z",
       "status": "scheduled",
       "sources": [],
       "home": "Mansfield Town",
@@ -4543,7 +4638,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T15:00:00Z",
       "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:29.775372Z",
+      "checked_at": "2026-12-25T07:02:58.403593Z",
       "status": "scheduled",
       "sources": [],
       "home": "Milton Keynes",
@@ -4563,7 +4658,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T15:00:00Z",
       "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:30.439203Z",
+      "checked_at": "2026-12-25T07:02:58.761086Z",
       "status": "scheduled",
       "sources": [],
       "home": "Luton Town",
@@ -4583,7 +4678,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T15:00:00Z",
       "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:30.552151Z",
+      "checked_at": "2026-12-25T07:02:59.166692Z",
       "status": "scheduled",
       "sources": [],
       "home": "Leicester City",
@@ -4603,7 +4698,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T15:00:00Z",
       "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:30.634041Z",
+      "checked_at": "2026-12-25T07:02:59.579012Z",
       "status": "scheduled",
       "sources": [],
       "home": "Huddersfield",
@@ -4623,7 +4718,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T15:00:00Z",
       "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:30.761276Z",
+      "checked_at": "2026-12-25T07:02:59.511464Z",
       "status": "scheduled",
       "sources": [],
       "home": "Doncaster Rovers",
@@ -4643,7 +4738,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T15:00:00Z",
       "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:31.250768Z",
+      "checked_at": "2026-12-25T07:02:59.910127Z",
       "status": "scheduled",
       "sources": [],
       "home": "Burton Albion",
@@ -4663,7 +4758,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T15:00:00Z",
       "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:31.898455Z",
+      "checked_at": "2026-12-25T07:03:00.199658Z",
       "status": "scheduled",
       "sources": [],
       "home": "Bradford City",
@@ -4683,7 +4778,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T15:00:00Z",
       "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:32.054721Z",
+      "checked_at": "2026-12-25T07:03:00.535055Z",
       "status": "scheduled",
       "sources": [],
       "home": "Tranmere Rovers",
@@ -4703,7 +4798,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T15:00:00Z",
       "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:32.302632Z",
+      "checked_at": "2026-12-25T07:03:00.878789Z",
       "status": "scheduled",
       "sources": [],
       "home": "Shrewsbury Town",
@@ -4723,7 +4818,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T15:00:00Z",
       "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:32.257153Z",
+      "checked_at": "2026-12-25T07:03:00.947554Z",
       "status": "scheduled",
       "sources": [],
       "home": "Salford City",
@@ -4743,7 +4838,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T15:00:00Z",
       "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:32.709029Z",
+      "checked_at": "2026-12-25T07:03:01.357801Z",
       "status": "scheduled",
       "sources": [],
       "home": "Rotherham Utd",
@@ -4763,7 +4858,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T15:00:00Z",
       "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:33.376150Z",
+      "checked_at": "2026-12-25T07:03:01.608018Z",
       "status": "scheduled",
       "sources": [],
       "home": "Oldham Athletic",
@@ -4783,7 +4878,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T15:00:00Z",
       "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:33.717678Z",
+      "checked_at": "2026-12-25T07:03:01.884445Z",
       "status": "scheduled",
       "sources": [],
       "home": "Fleetwood Town",
@@ -4803,7 +4898,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T15:00:00Z",
       "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:33.762556Z",
+      "checked_at": "2026-12-25T07:03:02.225986Z",
       "status": "scheduled",
       "sources": [],
       "home": "Exeter City",
@@ -4823,7 +4918,7 @@
       "p2p": [],
       "kickoff": "2026-12-26T15:00:00Z",
       "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:33.806190Z",
+      "checked_at": "2026-12-25T07:03:02.293443Z",
       "status": "scheduled",
       "sources": [],
       "home": "Crawley Town",
@@ -4843,314 +4938,13 @@
       "p2p": [],
       "kickoff": "2026-12-26T15:00:00Z",
       "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:34.173220Z",
+      "checked_at": "2026-12-25T07:03:02.704561Z",
       "status": "scheduled",
       "sources": [],
       "home": "Chesterfield",
       "away": "Northampton Town",
       "home_key": "chesterfield",
       "away_key": "northamptontown"
-    },
-    {
-      "id": "livetv:776767522",
-      "title": "Cheltenham Town – Port Vale",
-      "url": "https://livetv.sx/ua/eventinfo/776767522_cheltnem_taun_port_veyl/",
-      "sport": "hockey",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-26T15:00:00Z",
-      "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:34.767334Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Cheltenham Town",
-      "away": "Port Vale",
-      "home_key": "cheltenhamtown",
-      "away_key": "portvale"
-    },
-    {
-      "id": "livetv:776767523",
-      "title": "Bristol Rovers – Walsall",
-      "url": "https://livetv.sx/ua/eventinfo/776767523_bristol_rovers_uolsoll/",
-      "sport": "hockey",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-26T15:00:00Z",
-      "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:35.227485Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Bristol Rovers",
-      "away": "Walsall",
-      "home_key": "bristolrovers",
-      "away_key": "walsall"
-    },
-    {
-      "id": "livetv:776767524",
-      "title": "Barnet – Colchester Utd",
-      "url": "https://livetv.sx/ua/eventinfo/776767524_barnet_kolchester_ynayted/",
-      "sport": "hockey",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-26T15:00:00Z",
-      "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:35.331178Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Barnet",
-      "away": "Colchester Utd",
-      "home_key": "barnet",
-      "away_key": "colchesterutd"
-    },
-    {
-      "id": "livetv:776767573",
-      "title": "Tottenham – Bournemouth",
-      "url": "https://livetv.sx/ua/eventinfo/776767573_tottenhem_bornmut/",
-      "sport": "hockey",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-26T15:00:00Z",
-      "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:35.275134Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Tottenham",
-      "away": "Bournemouth",
-      "home_key": "tottenham",
-      "away_key": "bournemouth"
-    },
-    {
-      "id": "livetv:776767574",
-      "title": "Ipswich Town – Brentford",
-      "url": "https://livetv.sx/ua/eventinfo/776767574_ipsvich_taun_brentford/",
-      "sport": "hockey",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-26T15:00:00Z",
-      "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:35.765180Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Ipswich Town",
-      "away": "Brentford",
-      "home_key": "ipswichtown",
-      "away_key": "brentford"
-    },
-    {
-      "id": "livetv:776767575",
-      "title": "Fulham – Brighton",
-      "url": "https://livetv.sx/ua/eventinfo/776767575_fulhem_brayton/",
-      "sport": "hockey",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-26T15:00:00Z",
-      "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:36.281619Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Fulham",
-      "away": "Brighton",
-      "home_key": "fulham",
-      "away_key": "brighton"
-    },
-    {
-      "id": "livetv:776767576",
-      "title": "Everton – Sunderland",
-      "url": "https://livetv.sx/ua/eventinfo/776767576_everton_sanderlend/",
-      "sport": "hockey",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-26T15:00:00Z",
-      "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:36.710835Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Everton",
-      "away": "Sunderland",
-      "home_key": "everton",
-      "away_key": "sunderland"
-    },
-    {
-      "id": "livetv:776767612",
-      "title": "Wolverhampton – Swansea City",
-      "url": "https://livetv.sx/ua/eventinfo/776767612_vulverhempton_suonsi/",
-      "sport": "hockey",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-26T15:00:00Z",
-      "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:36.751845Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Wolverhampton",
-      "away": "Swansea City",
-      "home_key": "wolverhampton",
-      "away_key": "swanseacity"
-    },
-    {
-      "id": "livetv:776767613",
-      "title": "West Ham United – Norwich City",
-      "url": "https://livetv.sx/ua/eventinfo/776767613_vest_hem_ynayted_norvich_siti/",
-      "sport": "hockey",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-26T15:00:00Z",
-      "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:36.807889Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "West Ham United",
-      "away": "Norwich City",
-      "home_key": "westhamunited",
-      "away_key": "norwichcity"
-    },
-    {
-      "id": "livetv:776767614",
-      "title": "Stoke City – Wrexham",
-      "url": "https://livetv.sx/ua/eventinfo/776767614_stok_siti_reksem/",
-      "sport": "hockey",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-26T15:00:00Z",
-      "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:37.295914Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Stoke City",
-      "away": "Wrexham",
-      "home_key": "stokecity",
-      "away_key": "wrexham"
-    },
-    {
-      "id": "livetv:776767615",
-      "title": "Queens Park Rangers – Bristol City",
-      "url": "https://livetv.sx/ua/eventinfo/776767615_kuinz_park_reyndzhers_bristol_siti/",
-      "sport": "hockey",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-26T15:00:00Z",
-      "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:37.783075Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Queens Park Rangers",
-      "away": "Bristol City",
-      "home_key": "queensparkrangers",
-      "away_key": "bristolcity"
-    },
-    {
-      "id": "livetv:776767616",
-      "title": "Preston – Derby County",
-      "url": "https://livetv.sx/ua/eventinfo/776767616_preston_nort_end_derbi_kaunti/",
-      "sport": "hockey",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-26T15:00:00Z",
-      "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:38.170636Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Preston",
-      "away": "Derby County",
-      "home_key": "preston",
-      "away_key": "derbycounty"
-    },
-    {
-      "id": "livetv:776767617",
-      "title": "Portsmouth – Watford",
-      "url": "https://livetv.sx/ua/eventinfo/776767617_portsmut_uotford/",
-      "sport": "hockey",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-26T15:00:00Z",
-      "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:38.236139Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Portsmouth",
-      "away": "Watford",
-      "home_key": "portsmouth",
-      "away_key": "watford"
-    },
-    {
-      "id": "livetv:776767618",
-      "title": "Lincoln City – West Bromwich Albion",
-      "url": "https://livetv.sx/ua/eventinfo/776767618_linkoln_siti_vest_bromvich_albion/",
-      "sport": "hockey",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "Ice Hockey. Belarus. Vysshaya Liga",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-26T15:00:00Z",
-      "ends_at": "2026-12-26T16:50:00Z",
-      "checked_at": "2026-12-25T00:46:38.278227Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Lincoln City",
-      "away": "West Bromwich Albion",
-      "home_key": "lincolncity",
-      "away_key": "westbromwichalbion"
-    },
-    {
-      "id": "ppv:34059",
-      "provider": "ppv",
-      "title": "Houston Texans at Philadelphia Eagles",
-      "sport": "american_football",
-      "competition": "NFL",
-      "kickoff": "2026-12-25T01:15:00Z",
-      "ends_at": "2026-12-25T05:15:00Z",
-      "sources": [
-        {
-          "provider": "ppv",
-          "kind": "provider",
-          "id": "34059",
-          "title": "PPV · HD | Prime Video",
-          "requires_bridge": true,
-          "verified": false
-        }
-      ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
-      "status": "scheduled"
     },
     {
       "id": "ppv:34062",
@@ -5170,7 +4964,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled"
     },
     {
@@ -5191,7 +4985,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled"
     },
     {
@@ -5212,7 +5006,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled"
     },
     {
@@ -5233,7 +5027,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled"
     },
     {
@@ -5254,7 +5048,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled"
     },
     {
@@ -5275,7 +5069,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled"
     },
     {
@@ -5296,7 +5090,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled"
     },
     {
@@ -5317,7 +5111,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled"
     },
     {
@@ -5338,7 +5132,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled"
     },
     {
@@ -5359,7 +5153,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled"
     },
     {
@@ -5380,7 +5174,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled"
     },
     {
@@ -5401,7 +5195,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled"
     },
     {
@@ -5422,7 +5216,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled"
     },
     {
@@ -5443,7 +5237,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled"
     },
     {
@@ -5464,7 +5258,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled"
     },
     {
@@ -5485,7 +5279,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled"
     },
     {
@@ -5506,7 +5300,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled"
     },
     {
@@ -5527,7 +5321,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled"
     },
     {
@@ -5548,7 +5342,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled"
     },
     {
@@ -5569,7 +5363,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled",
       "home": "Sydney Kings",
       "away": "Illawarra Hawks",
@@ -5594,7 +5388,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled",
       "home": "San Antonio Spurs",
       "away": "New York Knicks",
@@ -5619,7 +5413,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled",
       "home": "Miami Heat",
       "away": "Boston Celtics",
@@ -5644,7 +5438,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled",
       "home": "Philadelphia 76ers",
       "away": "Los Angeles Lakers",
@@ -5669,7 +5463,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled",
       "home": "Oklahoma City Thunder",
       "away": "Minnesota Timberwolves",
@@ -5694,7 +5488,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled",
       "home": "Denver Nuggets",
       "away": "Golden State Warriors",
@@ -5702,29 +5496,254 @@
       "away_key": "goldenstatewarriors"
     },
     {
-      "id": "ppv:34180",
+      "id": "ppv:34198",
       "provider": "ppv",
-      "title": "Jake Paul vs. Doumbe",
-      "sport": "other",
-      "competition": "Boxing",
-      "kickoff": "2026-12-24T19:00:00Z",
-      "ends_at": "2026-12-25T01:00:00Z",
+      "title": "Tasmania JackJumpers vs. South East Melbourne Phoenix",
+      "sport": "basketball",
+      "competition": "NBL",
+      "kickoff": "2026-12-26T08:30:00Z",
+      "ends_at": "2026-12-26T11:30:00Z",
       "sources": [
         {
           "provider": "ppv",
           "kind": "provider",
-          "id": "34180",
-          "title": "PPV · HD | DAZN",
+          "id": "34198",
+          "title": "PPV · HD | ESPN",
           "requires_bridge": true,
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
-      "status": "live",
-      "home": "Jake Paul",
-      "away": "Doumbe",
-      "home_key": "jakepaul",
-      "away_key": "doumbe"
+      "checked_at": "2026-12-25T07:02:33.258633Z",
+      "status": "scheduled",
+      "home": "Tasmania JackJumpers",
+      "away": "South East Melbourne Phoenix",
+      "home_key": "tasmaniajackjumpers",
+      "away_key": "southeastmelbournephoenix"
+    },
+    {
+      "id": "ppv:34181",
+      "provider": "ppv",
+      "title": "Portland Trail Blazers vs. Washington Wizards",
+      "sport": "basketball",
+      "competition": "NBA",
+      "kickoff": "2026-12-26T18:00:00Z",
+      "ends_at": "2026-12-26T21:00:00Z",
+      "sources": [
+        {
+          "provider": "ppv",
+          "kind": "provider",
+          "id": "34181",
+          "title": "PPV · HD | Home",
+          "requires_bridge": true,
+          "verified": false
+        }
+      ],
+      "checked_at": "2026-12-25T07:02:33.258633Z",
+      "status": "scheduled",
+      "home": "Portland Trail Blazers",
+      "away": "Washington Wizards",
+      "home_key": "portlandtrailblazers",
+      "away_key": "washingtonwizards"
+    },
+    {
+      "id": "ppv:34183",
+      "provider": "ppv",
+      "title": "Charlotte Hornets vs. Atlanta Hawks",
+      "sport": "basketball",
+      "competition": "NBA",
+      "kickoff": "2026-12-26T20:30:00Z",
+      "ends_at": "2026-12-26T23:30:00Z",
+      "sources": [
+        {
+          "provider": "ppv",
+          "kind": "provider",
+          "id": "34183",
+          "title": "PPV · HD | Home",
+          "requires_bridge": true,
+          "verified": false
+        }
+      ],
+      "checked_at": "2026-12-25T07:02:33.258633Z",
+      "status": "scheduled",
+      "home": "Charlotte Hornets",
+      "away": "Atlanta Hawks",
+      "home_key": "charlottehornets",
+      "away_key": "atlantahawks"
+    },
+    {
+      "id": "ppv:34185",
+      "provider": "ppv",
+      "title": "Indiana Pacers vs. Utah Jazz",
+      "sport": "basketball",
+      "competition": "NBA",
+      "kickoff": "2026-12-26T22:00:00Z",
+      "ends_at": "2026-12-27T01:00:00Z",
+      "sources": [
+        {
+          "provider": "ppv",
+          "kind": "provider",
+          "id": "34185",
+          "title": "PPV · HD | Home",
+          "requires_bridge": true,
+          "verified": false
+        }
+      ],
+      "checked_at": "2026-12-25T07:02:33.258633Z",
+      "status": "scheduled",
+      "home": "Indiana Pacers",
+      "away": "Utah Jazz",
+      "home_key": "indianapacers",
+      "away_key": "utahjazz"
+    },
+    {
+      "id": "ppv:34187",
+      "provider": "ppv",
+      "title": "New Orleans Pelicans vs. Brooklyn Nets",
+      "sport": "basketball",
+      "competition": "NBA",
+      "kickoff": "2026-12-26T23:00:00Z",
+      "ends_at": "2026-12-27T02:00:00Z",
+      "sources": [
+        {
+          "provider": "ppv",
+          "kind": "provider",
+          "id": "34187",
+          "title": "PPV · HD | Home",
+          "requires_bridge": true,
+          "verified": false
+        }
+      ],
+      "checked_at": "2026-12-25T07:02:33.258633Z",
+      "status": "scheduled",
+      "home": "New Orleans Pelicans",
+      "away": "Brooklyn Nets",
+      "home_key": "neworleanspelicans",
+      "away_key": "brooklynnets"
+    },
+    {
+      "id": "ppv:34189",
+      "provider": "ppv",
+      "title": "Toronto Raptors vs. Orlando Magic",
+      "sport": "basketball",
+      "competition": "NBA",
+      "kickoff": "2026-12-27T00:00:00Z",
+      "ends_at": "2026-12-27T03:00:00Z",
+      "sources": [
+        {
+          "provider": "ppv",
+          "kind": "provider",
+          "id": "34189",
+          "title": "PPV · HD | Home",
+          "requires_bridge": true,
+          "verified": false
+        }
+      ],
+      "checked_at": "2026-12-25T07:02:33.258633Z",
+      "status": "scheduled",
+      "home": "Toronto Raptors",
+      "away": "Orlando Magic",
+      "home_key": "torontoraptors",
+      "away_key": "orlandomagic"
+    },
+    {
+      "id": "ppv:34191",
+      "provider": "ppv",
+      "title": "Detroit Pistons vs. Chicago Bulls",
+      "sport": "basketball",
+      "competition": "NBA",
+      "kickoff": "2026-12-27T01:00:00Z",
+      "ends_at": "2026-12-27T04:00:00Z",
+      "sources": [
+        {
+          "provider": "ppv",
+          "kind": "provider",
+          "id": "34191",
+          "title": "PPV · HD | Home",
+          "requires_bridge": true,
+          "verified": false
+        }
+      ],
+      "checked_at": "2026-12-25T07:02:33.258633Z",
+      "status": "scheduled",
+      "home": "Detroit Pistons",
+      "away": "Chicago Bulls",
+      "home_key": "detroitpistons",
+      "away_key": "chicagobulls"
+    },
+    {
+      "id": "ppv:34193",
+      "provider": "ppv",
+      "title": "Phoenix Suns vs. Dallas Mavericks",
+      "sport": "basketball",
+      "competition": "NBA",
+      "kickoff": "2026-12-27T01:00:00Z",
+      "ends_at": "2026-12-27T04:00:00Z",
+      "sources": [
+        {
+          "provider": "ppv",
+          "kind": "provider",
+          "id": "34193",
+          "title": "PPV · HD | NBA TV",
+          "requires_bridge": true,
+          "verified": false
+        }
+      ],
+      "checked_at": "2026-12-25T07:02:33.258633Z",
+      "status": "scheduled",
+      "home": "Phoenix Suns",
+      "away": "Dallas Mavericks",
+      "home_key": "phoenixsuns",
+      "away_key": "dallasmavericks"
+    },
+    {
+      "id": "ppv:34196",
+      "provider": "ppv",
+      "title": "Memphis Grizzlies vs. LA Clippers",
+      "sport": "basketball",
+      "competition": "NBA",
+      "kickoff": "2026-12-27T03:30:00Z",
+      "ends_at": "2026-12-27T06:30:00Z",
+      "sources": [
+        {
+          "provider": "ppv",
+          "kind": "provider",
+          "id": "34196",
+          "title": "PPV · HD | Home",
+          "requires_bridge": true,
+          "verified": false
+        }
+      ],
+      "checked_at": "2026-12-25T07:02:33.258633Z",
+      "status": "scheduled",
+      "home": "Memphis Grizzlies",
+      "away": "LA Clippers",
+      "home_key": "memphisgrizzlies",
+      "away_key": "laclippers"
+    },
+    {
+      "id": "ppv:34199",
+      "provider": "ppv",
+      "title": "Illawarra Hawks vs. New Zealand Breakers",
+      "sport": "basketball",
+      "competition": "NBL",
+      "kickoff": "2026-12-27T04:00:00Z",
+      "ends_at": "2026-12-27T07:00:00Z",
+      "sources": [
+        {
+          "provider": "ppv",
+          "kind": "provider",
+          "id": "34199",
+          "title": "PPV · HD | ESPN",
+          "requires_bridge": true,
+          "verified": false
+        }
+      ],
+      "checked_at": "2026-12-25T07:02:33.258633Z",
+      "status": "scheduled",
+      "home": "Illawarra Hawks",
+      "away": "New Zealand Breakers",
+      "home_key": "illawarrahawks",
+      "away_key": "newzealandbreakers"
     },
     {
       "id": "ppv:34168",
@@ -5744,7 +5763,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled",
       "home": "2026/27 World Championships | Day 14",
       "away": "Morning Session",
@@ -5769,7 +5788,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled",
       "home": "2026/27 World Championships | Day 14",
       "away": "Evening Session",
@@ -5794,7 +5813,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled",
       "home": "2026/27 World Championships | Day 15",
       "away": "Morning Session",
@@ -5819,7 +5838,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled",
       "home": "2026/27 World Championships | Day 15",
       "away": "Evening Session",
@@ -5844,7 +5863,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled",
       "home": "2026/27 World Championships | Day 16",
       "away": "Morning Session",
@@ -5869,7 +5888,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled",
       "home": "2026/27 World Championships | Day 16",
       "away": "Evening Session",
@@ -5894,7 +5913,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled",
       "home": "Aston Villa",
       "away": "Leeds United",
@@ -5919,7 +5938,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled",
       "home": "Everton",
       "away": "Sunderland",
@@ -5944,7 +5963,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled",
       "home": "Fulham",
       "away": "Brighton & Hove Albion",
@@ -5969,7 +5988,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled",
       "home": "Ipswich Town",
       "away": "Brentford",
@@ -5994,7 +6013,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled",
       "home": "Tottenham Hotspur",
       "away": "AFC Bournemouth",
@@ -6019,7 +6038,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled",
       "home": "Wolverhampton Wanderers",
       "away": "Swansea City",
@@ -6044,7 +6063,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled",
       "home": "Lincoln City",
       "away": "West Bromwich Albion",
@@ -6069,7 +6088,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled",
       "home": "Hull City",
       "away": "Liverpool",
@@ -6094,7 +6113,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled",
       "home": "Newcastle United",
       "away": "Manchester City",
@@ -6119,7 +6138,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled",
       "home": "Coventry City",
       "away": "Chelsea",
@@ -6144,7 +6163,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled",
       "home": "Manchester United",
       "away": "Nottingham Forest",
@@ -6169,7 +6188,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled",
       "home": "Crystal Palace",
       "away": "Arsenal",
@@ -6194,28 +6213,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
-      "status": "scheduled"
-    },
-    {
-      "id": "ppv:34106",
-      "provider": "ppv",
-      "title": "TNA Impact",
-      "sport": "combat",
-      "competition": "Wrestling",
-      "kickoff": "2026-12-25T02:00:00Z",
-      "ends_at": "2026-12-25T05:00:00Z",
-      "sources": [
-        {
-          "provider": "ppv",
-          "kind": "provider",
-          "id": "34106",
-          "title": "PPV · HD | AMC",
-          "requires_bridge": true,
-          "verified": false
-        }
-      ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled"
     },
     {
@@ -6236,7 +6234,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled"
     },
     {
@@ -6257,48 +6255,8 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled"
-    },
-    {
-      "id": "pit:104371",
-      "provider": "pit",
-      "title": "Houston Texans at Philadelphia Eagles",
-      "sport": "other",
-      "competition": "NFL",
-      "kickoff": "2026-12-25T01:15:00Z",
-      "status": "scheduled",
-      "checked_at": "2026-12-25T00:46:06.294472Z",
-      "sources": [
-        {
-          "provider": "pit",
-          "kind": "provider",
-          "id": "104371",
-          "title": "PitSport",
-          "requires_bridge": true,
-          "verified": false
-        }
-      ]
-    },
-    {
-      "id": "pit:104402",
-      "provider": "pit",
-      "title": "Houston Texans at Philadelphia Eagles",
-      "sport": "other",
-      "competition": "NFL",
-      "kickoff": "2026-12-25T01:15:00Z",
-      "status": "scheduled",
-      "checked_at": "2026-12-25T00:46:06.294472Z",
-      "sources": [
-        {
-          "provider": "pit",
-          "kind": "provider",
-          "id": "104402",
-          "title": "PitSport",
-          "requires_bridge": true,
-          "verified": false
-        }
-      ]
     },
     {
       "id": "pit:104307",
@@ -6308,7 +6266,7 @@
       "competition": "NBA",
       "kickoff": "2026-12-25T17:00:00Z",
       "status": "scheduled",
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "sources": []
     },
     {
@@ -6319,7 +6277,7 @@
       "competition": "NFL",
       "kickoff": "2026-12-25T18:00:00Z",
       "status": "scheduled",
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "sources": []
     },
     {
@@ -6330,7 +6288,7 @@
       "competition": "NBA",
       "kickoff": "2026-12-25T19:30:00Z",
       "status": "scheduled",
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "sources": []
     },
     {
@@ -6341,7 +6299,7 @@
       "competition": "NFL",
       "kickoff": "2026-12-25T21:30:00Z",
       "status": "scheduled",
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "sources": []
     },
     {
@@ -6352,7 +6310,55 @@
       "competition": "NBA",
       "kickoff": "2026-12-25T22:00:00Z",
       "status": "scheduled",
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
+      "sources": []
+    },
+    {
+      "id": "pit:104310",
+      "provider": "pit",
+      "title": "Oklahoma City Thunder at Minnesota Timberwolves",
+      "sport": "basketball",
+      "competition": "NBA",
+      "kickoff": "2026-12-26T01:00:00Z",
+      "status": "scheduled",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
+      "sources": []
+    },
+    {
+      "id": "pit:104399",
+      "provider": "pit",
+      "title": "WWE SmackDown - Dec 25, 2026",
+      "sport": "combat",
+      "competition": "Wrestling",
+      "kickoff": "2026-12-26T01:00:00Z",
+      "status": "scheduled",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
+      "sources": [],
+      "home": "WWE SmackDown",
+      "away": "Dec 25, 2026",
+      "home_key": "wwesmackdown",
+      "away_key": "dec252026"
+    },
+    {
+      "id": "pit:104374",
+      "provider": "pit",
+      "title": "Los Angeles Rams at Seattle Seahawks",
+      "sport": "other",
+      "competition": "NFL",
+      "kickoff": "2026-12-26T01:15:00Z",
+      "status": "scheduled",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
+      "sources": []
+    },
+    {
+      "id": "pit:104311",
+      "provider": "pit",
+      "title": "Denver Nuggets at Golden State Warriors",
+      "sport": "basketball",
+      "competition": "NBA",
+      "kickoff": "2026-12-26T03:30:00Z",
+      "status": "scheduled",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "sources": []
     }
   ],
@@ -6375,7 +6381,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled",
       "is_channel": true
     },
@@ -6397,7 +6403,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled",
       "is_channel": true
     },
@@ -6419,7 +6425,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled",
       "is_channel": true
     },
@@ -6441,7 +6447,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled",
       "is_channel": true
     },
@@ -6463,7 +6469,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled",
       "is_channel": true
     },
@@ -6485,7 +6491,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled",
       "is_channel": true
     },
@@ -6507,7 +6513,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled",
       "is_channel": true
     },
@@ -6529,7 +6535,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled",
       "is_channel": true
     },
@@ -6551,7 +6557,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled",
       "is_channel": true
     },
@@ -6573,7 +6579,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled",
       "is_channel": true
     },
@@ -6595,7 +6601,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled",
       "is_channel": true
     },
@@ -6617,7 +6623,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled",
       "is_channel": true
     },
@@ -6639,7 +6645,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled",
       "is_channel": true
     },
@@ -6661,7 +6667,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled",
       "is_channel": true
     },
@@ -6683,7 +6689,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-25T00:46:06.294472Z",
+      "checked_at": "2026-12-25T07:02:33.258633Z",
       "status": "scheduled",
       "is_channel": true
     }
@@ -6700,7 +6706,7 @@
       "status": "ok",
       "events": 90,
       "channels": 0,
-      "checked_at": "2026-12-25T00:46:06.294472Z"
+      "checked_at": "2026-12-25T07:02:33.258633Z"
     },
     {
       "id": "daddy",
@@ -6722,9 +6728,9 @@
         "resolver"
       ],
       "status": "ok",
-      "events": 49,
+      "events": 56,
       "channels": 15,
-      "checked_at": "2026-12-25T00:46:06.294472Z"
+      "checked_at": "2026-12-25T07:02:33.258633Z"
     },
     {
       "id": "tim",
@@ -6736,7 +6742,7 @@
       "status": "empty",
       "events": 0,
       "channels": 0,
-      "checked_at": "2026-12-25T00:46:06.294472Z"
+      "checked_at": "2026-12-25T07:02:33.258633Z"
     },
     {
       "id": "pit",
@@ -6746,9 +6752,9 @@
         "resolver"
       ],
       "status": "ok",
-      "events": 7,
+      "events": 9,
       "channels": 0,
-      "checked_at": "2026-12-25T00:46:06.294472Z"
+      "checked_at": "2026-12-25T07:02:33.258633Z"
     }
   ],
   "health": {
@@ -6801,12 +6807,12 @@
       "without_event_id": 89,
       "with_webplayer_text": 90,
       "with_raw_webplayer_markup": 90,
-      "event_scoped_candidates": 6,
+      "event_scoped_candidates": 3,
       "error_types": {}
     },
-    "livetv_players_found": 6,
+    "livetv_players_found": 3,
     "livetv_events_with_players": 1,
-    "p2p_sources": 4,
+    "p2p_sources": 0,
     "provider_health": {
       "daddy": {
         "status": "error",
@@ -6816,27 +6822,27 @@
       },
       "ppv": {
         "status": "ok",
-        "events": 49,
+        "events": 56,
         "channels": 15,
-        "checked_at": "2026-12-25T00:46:06.294472Z"
+        "checked_at": "2026-12-25T07:02:33.258633Z"
       },
       "tim": {
         "status": "empty",
         "events": 0,
         "channels": 0,
-        "checked_at": "2026-12-25T00:46:06.294472Z"
+        "checked_at": "2026-12-25T07:02:33.258633Z"
       },
       "pit": {
         "status": "ok",
-        "events": 7,
+        "events": 9,
         "channels": 0,
-        "checked_at": "2026-12-25T00:46:06.294472Z"
+        "checked_at": "2026-12-25T07:02:33.258633Z"
       },
       "livetv": {
         "status": "ok",
         "events": 90,
         "channels": 0,
-        "checked_at": "2026-12-25T00:46:06.294472Z"
+        "checked_at": "2026-12-25T07:02:33.258633Z"
       }
     },
     "errors": []
