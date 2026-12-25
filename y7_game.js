@@ -1,8 +1,8 @@
 /*
  * Y7 Kids Arcade for Lampa / Y7 Media
- * Version: 4.8.2
+ * Version: 4.8.3
  *
- * 38 mini-games, multi-level progression, themed rooms and randomized tasks:
+ * 39 mini-games, multi-level progression, themed rooms and randomized tasks:
  *  - Зоряний забіг, Склади слово, Приклади, Порахуй друзів
  *  - Пам'ять, Кольори та форми, Робо-лабіринт, Абетка
  *  - Збери слово, Більше чи менше, Послідовність, Знайди зайве
@@ -15,10 +15,10 @@
 (function(){
     'use strict';
 
-    var VERSION='4.8.2';
-    var COMPONENT='y7_kids_arcade_482';
-    var SETTINGS_COMPONENT='y7_kids_arcade_settings_482';
-    var READY='__Y7_KIDS_ARCADE_482__';
+    var VERSION='4.8.3';
+    var COMPONENT='y7_kids_arcade_483';
+    var SETTINGS_COMPONENT='y7_kids_arcade_settings_483';
+    var READY='__Y7_KIDS_ARCADE_483__';
     var STORAGE='y7_kids_arcade_v4';
     if(window[READY]) return;
     window[READY]=true;
@@ -279,13 +279,14 @@
     var GAMES=[
         {id:'winter',title:'Різдвяна мандрівка',sub:'Три сцени · дев’ять завдань',accent:'#ffd48f'},
         {id:'english',title:'Англійська із Совою',sub:'Перші слова та ввічливі фрази',accent:'#addb78'},
+        {id:'delivery',title:'Пошта героїв',sub:'Збери посилку за підказкою',accent:'#f1b17f'},
         {id:'dash',title:'Зоряний забіг',sub:'Рух, реакція, бонуси',accent:'#62a8ff'},
         {id:'syllables',title:'Склади слово',sub:'З’єднай склади в слово',accent:'#79d477'},
         {id:'math',title:'Приклади',sub:'Додавання, віднімання, множення',accent:'#ffd45d'},
         {id:'count',title:'Порахуй друзів',sub:'Рахування та увага',accent:'#ff9c63'},
         {id:'memory',title:'Пам’ять',sub:'Знайди однакові пари',accent:'#c289ff'},
         {id:'shapes',title:'Кольори та форми',sub:'Колір, форма, уважність',accent:'#ff86bd'},
-        {id:'maze',title:'Робо-лабіринт',sub:'Логіка й напрямки',accent:'#6fd8db'},
+        {id:'maze',title:'Робо-лабіринт',sub:'Збери три листи й знайди вихід',accent:'#6fd8db'},
         {id:'trace',title:'Проведи по лінії',sub:'Веди героя доріжкою до друга',accent:'#70d8ff'},
         {id:'coloring',title:'Майстерня кольору',sub:'Альбом із 8 ілюстраціями',accent:'#ff9fe3'},
         {id:'artmemory',title:'Колір зник',sub:'Запам’ятай кольори картини',accent:'#f5c17c'},
@@ -308,7 +309,7 @@
         {id:'emotions',title:'Впізнай емоцію',sub:'Розуміємо почуття та ситуації',accent:'#ffc46d'},
         {id:'storyorder',title:'Що спочатку?',sub:'Вишикуй картки дій',accent:'#c2a0ff'},
         {id:'eco',title:'Друг природи',sub:'Розсортуй речі на переробку',accent:'#67d39b'},
-        {id:'puzzle',title:'Мій пазл',sub:'Зимовий або власний малюнок',accent:'#f3a86d'},
+        {id:'puzzle',title:'Мій пазл',sub:'Сюжетна ілюстрація або свій малюнок',accent:'#f3a86d'},
         {id:'speak',title:'Повтори вголос',sub:'Читання та вимова через мікрофон',accent:'#71d7ff'},
         {id:'masks',title:'Маски й фото',sub:'Свої маски та герої з телефона',accent:'#ffb870'},
         {id:'shadow',title:'Знайди тінь',sub:'Впізнавай персонажів за силуетом',accent:'#a8c8ff'},
@@ -1555,9 +1556,151 @@
             return WINTER_SCENES.filter(function(scene){return scene.guide.id===hero().id;})[0];
         }
 
+        var BOOK_WORLDS=[
+            {name:'Засніжений ліс',sheet:0,sky:'#17374b',floor:'#10263f',accent:'#b8dfde'},
+            {name:'Майстерня винахідників',sheet:1,sky:'#4b334b',floor:'#231c37',accent:'#f2cca6'},
+            {name:'Експедиція на Марс',sheet:2,sky:'#3d2b5f',floor:'#191935',accent:'#d6b7f9'},
+            {name:'Морський берег',sheet:3,sky:'#174c62',floor:'#132b4b',accent:'#a9dbf1'},
+            {name:'Каньйон Койота',sheet:4,sky:'#5e3c43',floor:'#35263d',accent:'#edc197'},
+            {name:'Містечко листівок',sheet:5,sky:'#29445b',floor:'#1b2640',accent:'#f2b8a5'}
+        ];
+        var GAME_LOCATIONS=[
+            ['goodbad','cando','emotions','coloring','masks','trace'],
+            ['workshop','math','compare','sequence','puzzle','artmemory'],
+            ['dash','maze','directions','shadow','logic','catch'],
+            ['homes','count','shapes','oddone','eco','opposites'],
+            ['chase','categories','delivery','memory','dressup'],
+            ['english','syllables','alphabet','wordbuild','crossword','sentence','rhyme','storyorder','winter','mix']
+        ];
+        var pictureCache={};
+
+        function gameWorld(id,level){
+            var base=GAME_LOCATIONS.findIndex(function(list){return list.indexOf(id)>=0;});
+            if(base<0)base=0;
+            var offset=Math.floor((Math.max(1,level||1)-1)/4);
+            return BOOK_WORLDS[(base+offset)%BOOK_WORLDS.length];
+        }
+
+        function scenePicture(index){
+            if(!pictureCache[index]){
+                var canvasArt=document.createElement('canvas');canvasArt.width=750;canvasArt.height=470;
+                paintStudioSheet(0,0,750,'all',-1,studioSheet(index),canvasArt.getContext('2d'));
+                pictureCache[index]=canvasArt;
+            }
+            return pictureCache[index];
+        }
+
+        function pictureCrop(pic,x,y,w,h){
+            var scale=Math.max(w/pic.width,h/pic.height),sw=w/scale,sh=h/scale;
+            ctx.drawImage(pic,(pic.width-sw)/2,(pic.height-sh)/2,sw,sh,x,y,w,h);
+        }
+
+        function drawBookWorld(world){
+            var sky=ctx.createLinearGradient(0,0,0,720);
+            sky.addColorStop(0,world.sky);sky.addColorStop(1,world.floor);
+            ctx.fillStyle=sky;ctx.fillRect(0,0,1280,720);
+            ctx.save();ctx.globalAlpha=.17;
+            pictureCrop(scenePicture(world.sheet),0,0,1280,720);
+            ctx.restore();
+            var fade=ctx.createLinearGradient(0,0,0,720);
+            fade.addColorStop(0,'rgba(10,17,36,.47)');fade.addColorStop(.48,'rgba(10,17,36,.16)');fade.addColorStop(1,'rgba(10,17,36,.68)');
+            ctx.fillStyle=fade;ctx.fillRect(0,0,1280,720);
+        }
+
+        function drawBookCard(id,level,x,y,w,h){
+            var world=gameWorld(id,level);
+            ctx.save();ctx.beginPath();ctx.rect(x,y,w,h);ctx.clip();
+            pictureCrop(scenePicture(world.sheet),x,y,w,h);ctx.fillStyle='rgba(18,27,45,.20)';ctx.fillRect(x,y,w,h);
+            ctx.restore();
+        }
+
+        function drawProp(key,x,y,w){
+            var prop=STUDIO_PROPS[key],scale=w/126;
+            ctx.save();ctx.translate(x,y);ctx.scale(scale,scale);ctx.lineJoin='round';ctx.lineCap='round';
+            paintInk(prop[2],prop[1],3.5);
+            paintInk(prop[3],null,2.1);
+            ctx.restore();
+        }
+
+        function drawMathGroups(q){
+            var n=Math.min(9,q.a),m=Math.min(9,q.b);
+            if(q.a>9||q.b>9||q.op==='×')return;
+            var props=gameWorld('math',game.level).sheet===1?'gift':'lantern';
+            [n,m].forEach(function(count,row){
+                for(var i=0;i<count;i++)drawProp(props,432+i*56,276+row*49,43);
+            });
+        }
+
+        var DELIVERY_ROUNDS=[
+            {to:'Марвін',hero:'marvin_martian',clue:'Потрібен предмет, щоб роздивитися далеку планету.',key:'telescope',options:['book','gift','telescope','lantern']},
+            {to:'Багз',hero:'bugs_winter',clue:'Потрібен предмет, у якому можна надіслати листівку.',key:'letter',options:['letter','fish','sled','book']},
+            {to:'Твіті',hero:'tweety',clue:'Хоче запустити щось на вітрі, тримаючи за нитку.',key:'kite',options:['kite','gift','letter','lantern']},
+            {to:'Койот',hero:'wile_coyote',clue:'Потрібен предмет на колесах, щоб перевезти коробку.',key:'carriage',options:['sled','fish','carriage','book']},
+            {to:'Даффі',hero:'daffy_winter',clue:'Потрібен предмет, щоб освітити темну стежку.',key:'lantern',options:['telescope','gift','sled','lantern']},
+            {to:'Сова Дуо',hero:'duo_winter',clue:'Потрібен предмет зі сторінками, щоб почитати казку.',key:'book',options:['letter','book','carriage','kite']}
+        ];
+
+        function deliveryStart(){
+            var deck=shuffle(DELIVERY_ROUNDS.slice()).slice(0,4);
+            game={kind:'delivery',level:levelOf('delivery'),deck:deck,round:0,rounds:deck.length,score:0,selected:0};
+            deliveryRound();
+        }
+
+        function deliveryRound(){
+            var request=game.deck[game.round];
+            game.request=request;game.options=shuffle(request.options.slice());game.selected=0;
+            game.sent=false;game.feedback='';say(request.clue);
+        }
+
+        function deliveryAccept(){
+            if(game.over){deliveryStart();return;}
+            if(game.sent){
+                game.round++;
+                if(game.round===game.rounds){
+                    game.over=true;game.levelUp=finishLevel('delivery',game.score,game.rounds*2);
+                    celebrate(1300);say('Усі посилки доставлено!');return;
+                }
+                deliveryRound();return;
+            }
+            var key=game.options[game.selected];
+            if(key!==game.request.key){
+                game.feedback='Це '+STUDIO_PROPS[key][0].toLowerCase()+'. Прочитай замовлення ще раз.';
+                bad();return;
+            }
+            markCorrect(2);game.sent=true;game.feedback='Доставлено: '+STUDIO_PROPS[key][0].toLowerCase()+'!';
+            say(game.feedback);
+        }
+
+        function drawDelivery(){
+            bg();drawTop('ПОШТА ГЕРОЇВ',Math.min(game.round+1,game.rounds)+' / '+game.rounds+' посилок · '+game.score+' ★');
+            if(game.over){drawFinishArt('delivery',game.levelUp,game.score);return;}
+            rr(66,117,347,469,24,'#172840','#8192a5',2);
+            var world=gameWorld('delivery',game.level);
+            var counter=ctx.createLinearGradient(78,129,401,321);
+            counter.addColorStop(0,world.sky);counter.addColorStop(1,world.floor);
+            rr(78,129,323,191,17,counter,'#7f859c',1.5);
+            drawProp('letter',89,198,66);
+            drawProp('lantern',324,165,57);
+            drawHero(heroById(game.request.hero),238,271,166,false);
+            text(game.request.to,238,357,25,'#ffe5ab','center',820);
+            wrappedText(game.request.clue,239,445,286,31,22,'#eff4fa','center',820,4);
+            for(var i=0;i<4;i++){
+                var x=455+i%2*365,y=127+Math.floor(i/2)*220,key=game.options[i],sel=i===game.selected;
+                rr(x,y,331,190,18,game.sent&&sel?'#355749':sel?'#465b89':'#1a304b',sel?'#fce3ad':'#6d849f',sel?4:2);
+                drawProp(key,x+115,y+30,102);
+                text(STUDIO_PROPS[key][0],x+165,y+157,21,'#fff4df','center',830);
+                addHit(x,y,331,190,'delivery',i);
+            }
+            if(game.feedback)wrappedText(game.feedback,812,582,710,27,20,game.sent?'#c2f6d2':'#ffde9e','center',790,2);
+            if(game.sent)studioButton(878,622,264,'Наступне замовлення','delivery_next',0,true);
+        }
+
         function bg(){
             var now=performance.now(),scene=sceneForScreen();
-            if(scene)drawWinterRoom(scene,now);
+            if(screen==='game'&&game&&game.kind!=='winter'&&game.kind!=='english'){
+                drawBookWorld(gameWorld(game.kind,game.level));
+            }else if(screen==='hub')drawBookWorld(BOOK_WORLDS[winterMode()?0:5]);
+            else if(scene)drawWinterRoom(scene,now);
             else drawRoom(themeForHero(hero()),now);
         }
         function hero(){var hs=allHeroes();return hs[heroIndex]||hs[0]||HEROES[0];}
@@ -1805,7 +1948,7 @@
             var c=currentRewardConfig();
             if(['math','count','compare','sequence'].indexOf(kind)>=0)return c.math_points||0;
             if(['syllables','alphabet','wordbuild','sentence','missingword','crossword','rhyme','english'].indexOf(kind)>=0)return c.reading_points||0;
-            if(['winter','memory','maze','chase','shadow','homes','shapes','oddone','directions','puzzle','logic','goodbad','cando','categories','emotions','storyorder','eco'].indexOf(kind)>=0)return c.logic_points||0;
+            if(['winter','delivery','memory','maze','chase','shadow','homes','shapes','oddone','directions','puzzle','logic','goodbad','cando','categories','emotions','storyorder','eco'].indexOf(kind)>=0)return c.logic_points||0;
             return c.other_points||0;
         }
         function rewardCurrent(app){
@@ -1866,7 +2009,8 @@
 
         function drawGameIcon(id,x,y,s,c){
             ctx.save();ctx.translate(x,y);ctx.strokeStyle=c;ctx.fillStyle=c;ctx.lineWidth=6;ctx.lineCap='round';ctx.lineJoin='round';
-            if(id==='winter'){vIcon('star',0,-4,s*.86,c);vIcon('snow',0,19,s*.38,'#c7ebf4');}
+            if(id==='delivery'){drawProp('letter',-s,-s,s*2.2);}
+            else if(id==='winter'){vIcon('star',0,-4,s*.86,c);vIcon('snow',0,19,s*.38,'#c7ebf4');}
             else if(id==='english'){vIcon('book',0,0,s*.86,c);}
             else if(id==='dash'){vIcon('star',0,0,s,c);}
             else if(id==='syllables'){rr(-s,-s*.65,s*2,s*1.3,s*.15,null,c,5);text('АБ',0,2,s*.65,c,'center',900);}
@@ -1919,7 +2063,12 @@ function drawHub(){
         rr(x,y,w,h,19,shine,sel?'#d1dcff':'rgba(186,213,255,.18)',2);
         if(sel){ctx.save();ctx.globalAlpha=.16;var hg=ctx.createLinearGradient(x,y,x+w,y+h);hg.addColorStop(0,'#fff');hg.addColorStop(.5,'rgba(255,255,255,0)');hg.addColorStop(1,'#8edcff');ctx.fillStyle=hg;rr(x+2,y+2,w-4,h-4,18,hg);ctx.restore();}
         var title=c.type==='game'?c.game.title:c.title,sub=c.type==='game'?c.game.sub:c.sub,ac=c.type==='game'?c.game.accent:c.accent;
-        if(c.type==='game')drawGameIcon(c.game.id,x+42,y+50,23,ac);
+        if(c.type==='game'){
+            drawBookCard(c.game.id,levelOf(c.game.id),x+9,y+10,62,82);
+            rr(x+9,y+10,62,82,7,null,sel?'#e7d3ac':'#708093',1.7);
+            rr(x+20,y+56,40,26,8,'rgba(13,25,44,.91)');
+            drawGameIcon(c.game.id,x+40,y+69,13,ac);
+        }
         else if(c.type==='hero')drawHero(hero(),x+43,y+49,55);
         else if(c.type==='aquarium'){ctx.fillStyle=ac;ctx.beginPath();ctx.ellipse(x+42,y+49,23,14,0,0,7);ctx.fill();ctx.beginPath();ctx.moveTo(x+19,y+49);ctx.lineTo(x+7,y+38);ctx.lineTo(x+7,y+60);ctx.closePath();ctx.fill();text('•',x+50,y+44,16,'#12344a','center',900);}
         else if(c.type==='gallery'){rr(x+18,y+30,50,38,7,null,ac,3);ctx.fillStyle=ac;ctx.beginPath();ctx.arc(x+32,y+42,5,0,7);ctx.fill();ctx.beginPath();ctx.moveTo(x+22,y+63);ctx.lineTo(x+38,y+50);ctx.lineTo(x+47,y+57);ctx.lineTo(x+60,y+44);ctx.lineTo(x+66,y+63);ctx.closePath();ctx.fill();}
@@ -2285,6 +2434,11 @@ function drawHeroes(){
                 (journey?scene.name+' · ':'Рівень '+game.level+' · ')+'раунд '+Math.min(game.round,game.rounds)+'/'+game.rounds+' · '+game.score+' ★');
             drawHero(journey||lesson?scene.guide:hero(),138,355,156);
             if(journey)drawJourney(scene);
+            else if(!lesson){
+                var world=gameWorld(k,game.level);
+                rr(47,124,222,71,18,'#152742','#6e849f',2);
+                wrappedText(world.name,158,160,195,21,16,world.accent,'center',800,2);
+            }
             if(game.over){
                 text(journey?'МАНДРІВКУ ЗАВЕРШЕНО!':lesson?'СЛОВА ВИВЧЕНО!':game.levelUp?'НОВИЙ РІВЕНЬ!':'ГРУ ЗАВЕРШЕНО',720,245,42,game.levelUp?'#8ee4a6':'#fff','center',900);text('Результат: '+game.score,720,325,31,'#ffd65e','center',900);text(game.levelUp?'OK / клік — наступний рівень · Назад — до ігор':'OK / клік — повторити · Назад — до ігор',720,430,20,'#b9c6dd','center',700);addHit(510,390,420,90,'replay',0);return;
             }
@@ -2297,14 +2451,15 @@ function drawHeroes(){
                 wrappedText(q.prompt,776,226,790,39,panelFont,'#fff','center',850,4);
                 drawChoiceRow(q.opts,745,437);
             }
-            else if(k==='math'){text(q.a+' '+q.op+' '+q.b+' = ?',720,220,58,'#fff','center',900);drawChoiceRow(q.opts,720,390);}
+            else if(k==='math'){text(q.a+' '+q.op+' '+q.b+' = ?',720,220,58,'#fff','center',900);drawMathGroups(q);drawChoiceRow(q.opts,720,390);}
             else if(k==='count'){
                 var n=q.n,cols=Math.min(6,n),sx=720-(cols-1)*47,sy=197,hs=allHeroes();
                 if(q.symbol)text(q.say,720,127,24,'#fff','center',800);
                 for(var i=0;i<n;i++){
                     var x=sx+i%cols*94,y=sy+Math.floor(i/cols)*66;
-                    if(q.symbol)vIcon(q.symbol,x,y,24,q.symbol==='snow'?'#d6efff':'#ffca83');
-                    else drawHero(hs[(heroIndex+i+1)%hs.length],x,y,49);
+                    if(q.symbol==='gift')drawProp('gift',x-25,y-25,51);
+                    else if(q.symbol)vIcon(q.symbol,x,y,24,q.symbol==='snow'?'#d6efff':'#ffca83');
+                    else drawHero(hs[(heroIndex+i+1)%hs.length],x,y,58);
                 }
                 drawChoiceRow(q.opts,720,547);
             }else if(k==='syllables'){
@@ -2320,7 +2475,9 @@ function drawHeroes(){
             }else if(k==='directions'){
                 text('Покажи: '+q.target.n,720,205,30,'#fff','center',800);var optsD=q.opts.map(function(d){return d.glyph;});drawChoiceRow(optsD,720,410);
             }else if(k==='sentence'||k==='missingword'||k==='goodbad'||k==='cando'||k==='logic'||k==='rhyme'||k==='dressup'||k==='workshop'||k==='opposites'||k==='categories'||k==='emotions'||k==='storyorder'||k==='eco'){
-                drawPromptArt(k,q);wrappedText(q.prompt,810,215,620,38,27,'#fff','center',850,3);drawChoiceRow(q.opts,760,430);
+                drawPromptArt(k,q);
+                rr(467,132,727,208,25,'rgba(14,28,48,.90)','#7286a0',2);
+                wrappedText(q.prompt,830,232,660,37,27,'#fff','center',850,4);drawChoiceRow(q.opts,760,430);
             }else if(k==='crossword'){
                 drawPromptArt(k,q);wrappedText((isEnglish()?'Clue: ':'Підказка: ')+q.clue,820,170,560,34,24,'#fff','center',800,2);
                 var mw=q.masked,cell=54,total=mw.length*cell,sxx=820-total/2;
@@ -2475,13 +2632,15 @@ function drawHeroes(){
         };
         var artPaths={};
 
+        function drawingContext(){return ctx;}
+
         function inkPath(d){
             if(!artPaths[d])artPaths[d]=new Path2D(d);
             return artPaths[d];
         }
 
-        function paintInk(d,fill,width){
-            var path=inkPath(d);
+        function paintInk(d,fill,width,context){
+            var ctx=context||drawingContext(),path=inkPath(d);
             if(fill){ctx.fillStyle=fill;ctx.fill(path);}
             ctx.strokeStyle=INK;ctx.lineWidth=width;ctx.stroke(path);
         }
@@ -2550,8 +2709,8 @@ function drawHeroes(){
             }
         }
 
-        function paintStudioSheet(x,y,width,filled,focused){
-            var scale=width/750;
+        function paintStudioSheet(x,y,width,filled,focused,sheet,context){
+            var scene=sheet||game.scene,ctx=context||drawingContext(),scale=width/750;
             ctx.save();ctx.translate(x,y);ctx.scale(scale,scale);ctx.lineJoin='round';ctx.lineCap='round';
             ctx.beginPath();ctx.rect(0,0,750,470);ctx.clip();
             ctx.fillStyle='#fff8eb';ctx.fillRect(0,0,750,470);
@@ -2559,18 +2718,18 @@ function drawHeroes(){
                 var px=17+(i*73)%721,py=15+(i*47)%288;
                 ctx.fillStyle=i%3?'#d6a686':'#9a97ae';ctx.fillRect(px,py,2+(i%3),2+(i%3));
             }
-            game.scene.layers.forEach(function(layer,i){
-                if(i===game.scene.backdrop){
+            scene.layers.forEach(function(layer,i){
+                if(i===scene.backdrop){
                     ctx.strokeStyle='#9d8790';ctx.lineWidth=2.1;ctx.setLineDash([6,4]);
-                    ctx.stroke(inkPath(game.scene.scenery));ctx.setLineDash([]);
+                    ctx.stroke(inkPath(scene.scenery));ctx.setLineDash([]);
                 }
                 var index=layer.region,fill=index<0?layer.color:filled==='all'?layer.color:filled[index]||'#faf1e1';
                 ctx.save();ctx.translate(layer.x,layer.y);ctx.scale(layer.scale,layer.scale);
-                paintInk(layer.d,index>=0&&index===focused&&!filled[index]?'#f7dfab':fill,3.4);
+                paintInk(layer.d,index>=0&&index===focused&&!filled[index]?'#f7dfab':fill,3.4,ctx);
                 if(index>=0&&index===focused){
                     ctx.strokeStyle='#ad632a';ctx.lineWidth=6;ctx.stroke(inkPath(layer.d));
                 }
-                if(layer.detail)paintInk(layer.detail,null,2.5);
+                if(layer.detail)paintInk(layer.detail,null,2.5,ctx);
                 ctx.restore();
             });
             ctx.restore();
@@ -2930,18 +3089,24 @@ function drawHeroes(){
         // ---------- Maze ----------
         function mazeStart(){
             var W=9,H=6,lv=levelOf('maze'),grid=[],x,y;for(y=0;y<H;y++){grid[y]=[];for(x=0;x<W;x++)grid[y][x]=0;}
-            var density=Math.min(.34,.15+lv*.012);for(y=0;y<H;y++)for(x=0;x<W;x++)if((x||y)&&(x!==W-1||y!==H-1)&&Math.random()<density)grid[y][x]=1;
+            var route=[],density=Math.min(.34,.15+lv*.012);for(y=0;y<H;y++)for(x=0;x<W;x++)if((x||y)&&(x!==W-1||y!==H-1)&&Math.random()<density)grid[y][x]=1;
             // Clear a guaranteed random route from start to goal.
-            x=0;y=0;grid[0][0]=0;while(x<W-1||y<H-1){if(x<W-1&&y<H-1){if(Math.random()<.55)x++;else y++;}else if(x<W-1)x++;else y++;grid[y][x]=0;}
-            grid[H-1][W-1]=0;game={kind:'maze',grid:grid,w:W,h:H,px:0,py:0,gx:8,gy:5,steps:0,score:0,over:false,level:lv};say('Допоможи '+hero().ua+' дістатися до зірки.');
+            x=0;y=0;grid[0][0]=0;while(x<W-1||y<H-1){if(x<W-1&&y<H-1){if(Math.random()<.55)x++;else y++;}else if(x<W-1)x++;else y++;grid[y][x]=0;route.push({x:x,y:y,taken:false});}
+            grid[H-1][W-1]=0;game={kind:'maze',grid:grid,w:W,h:H,px:0,py:0,gx:8,gy:5,steps:0,score:0,over:false,level:lv,mail:[route[2],route[6],route[10]],delivered:0};say('Збери три листи й дістанься до зірки.');
         }
         function mazeMove(dx,dy){
             if(game.over)return;var nx=game.px+dx,ny=game.py+dy;if(nx<0||ny<0||nx>=game.w||ny>=game.h)return;if(game.grid[ny][nx]){bad();say('Тут перешкода. Спробуй інший шлях.');return;}
-            game.px=nx;game.py=ny;game.steps++;tone(470,.035,.015);if(nx===game.gx&&ny===game.gy){game.over=true;game.score=Math.max(1,36-game.steps);state.stars+=game.score;game.levelUp=finishLevel('maze',game.score,26);good();celebrate(1800);say(game.levelUp?'Ура! Новий рівень лабіринту!':'Ура! Зірку знайдено!');}
+            game.px=nx;game.py=ny;game.steps++;tone(470,.035,.015);
+            game.mail.forEach(function(letter){if(!letter.taken&&letter.x===nx&&letter.y===ny){letter.taken=true;game.delivered++;good();}});
+            if(nx===game.gx&&ny===game.gy&&game.delivered<game.mail.length){say('Ще залишилися листи.');return;}
+            if(nx===game.gx&&ny===game.gy){game.over=true;game.score=Math.max(1,36-game.steps);state.stars+=game.score;game.levelUp=finishLevel('maze',game.score,26);good();celebrate(1800);say(game.levelUp?'Ура! Новий рівень лабіринту!':'Ура! Зірку знайдено!');}
         }
         function drawMaze(){
-            bg();drawTop('РОБО-ЛАБІРИНТ','Рівень '+game.level+' · кроки '+game.steps+' · знайди зірку');var cw=92,ch=82,sx=225,sy=120;
+            bg();drawTop('РОБО-ЛАБІРИНТ','Рівень '+game.level+' · кроки '+game.steps+' · листи '+game.delivered+' / '+game.mail.length);var cw=92,ch=82,sx=225,sy=120;
             for(var y=0;y<game.h;y++)for(var x=0;x<game.w;x++){var px=sx+x*cw,py=sy+y*ch;rr(px,py,cw-7,ch-7,10,game.grid[y][x]?'rgba(75,83,105,.72)':'rgba(255,255,255,.045)','rgba(255,255,255,.055)',1);if(x===game.gx&&y===game.gy)text('★',px+42,py+38,35,'#ffd85c','center',900);addHit(px,py,cw-7,ch-7,'maze',y*game.w+x);}
+            game.mail.forEach(function(letter){
+                if(!letter.taken)drawProp('letter',sx+letter.x*cw+15,sy+letter.y*ch+14,58);
+            });
             drawHero(hero(),sx+game.px*cw+42,sy+game.py*ch+38,64);if(game.over){text(game.levelUp?'Новий рівень! +'+game.score+' ★':'Молодець! +'+game.score+' ★',640,655,20,'#8ee4a6','center',850);addHit(500,620,280,60,'replay',0);}
         }
 
@@ -2953,7 +3118,7 @@ function drawHeroes(){
             var lv=levelOf('dash');game={kind:'dash',score:0,lives:state.age==='7+'?2:3,time:Math.max(32,48-lv),start:performance.now(),px:640,py:395,pickups:[],bad:[],over:false,inv:0,level:lv,theme:dashTheme()};
             for(var i=0;i<8;i++)dashSpawnPickup();for(var j=0;j<Math.min(8,(state.age==='3-5'?3:4)+Math.floor(lv/3));j++)dashSpawnBad();say('Збирай бонуси та уникай перешкод. Уперед!');startSound();
         }
-        function dashSpawnPickup(){var types=['star','letter','number','heart'];game.pickups.push({x:ri(90,1190),y:ri(150,650),r:14,type:pick(types),v:ri(0,9)});}
+        function dashSpawnPickup(){var types=['star','letter','number','heart','parcel'];game.pickups.push({x:ri(90,1190),y:ri(150,650),r:14,type:pick(types),v:ri(0,9)});}
         function dashSpawnBad(){
             var sp=(state.age==='3-5'?55:state.age==='5-7'?78:105)+Math.min(75,game.level*4),types=game.theme==='sea'?['jelly','bubble','urchin']:game.theme==='robot'?['gear','dust','bolt']:game.theme==='blocks'?['tnt','slime','block']:game.theme==='mushroom'?['shell','cloud','block']:['asteroid','comet','orb'];
             game.bad.push({x:ri(80,1200),y:ri(160,640),vx:(Math.random()<.5?-1:1)*ri(sp,sp+35),vy:ri(-45,45),r:ri(22,31),type:pick(types),phase:Math.random()*6});
@@ -2961,12 +3126,13 @@ function drawHeroes(){
         function dashMove(dx,dy){if(game.over)return;game.px=clamp(game.px+dx*54,55,1225);game.py=clamp(game.py+dy*54,120,665);dashHit(performance.now());}
         function d2(ax,ay,bx,by){var x=ax-bx,y=ay-by;return x*x+y*y;}
         function dashHit(now){
-            for(var i=game.pickups.length-1;i>=0;i--){var p=game.pickups[i];if(d2(game.px,game.py,p.x,p.y)<2500){game.pickups.splice(i,1);var gain=p.type==='heart'?3:2;game.score+=gain;state.stars+=gain;good();celebrate(320);dashSpawnPickup();}}
+            for(var i=game.pickups.length-1;i>=0;i--){var p=game.pickups[i];if(d2(game.px,game.py,p.x,p.y)<2500){game.pickups.splice(i,1);var gain=p.type==='heart'||p.type==='parcel'?3:2;game.score+=gain;state.stars+=gain;good();celebrate(320);dashSpawnPickup();}}
             if(now<game.inv)return;for(var j=0;j<game.bad.length;j++){var b=game.bad[j];if(d2(game.px,game.py,b.x,b.y)<2700){game.lives--;game.inv=now+1100;bad();say('Обережно!');if(game.lives<=0)dashEnd();break;}}
         }
         function dashEnd(){if(game.over)return;game.over=true;game.levelUp=finishLevel('dash',game.score,24);celebrate(1500);say(game.levelUp?'Раунд завершено. Відкрито новий рівень!':'Раунд завершено. Рахунок '+game.score+'.');}
         function dashUpdate(dt,now){if(game.over)return;game.time=Math.max(0,Math.max(32,48-game.level)-(now-game.start)/1000);if(game.time<=0){dashEnd();return;}for(var i=0;i<game.bad.length;i++){var b=game.bad[i];b.x+=b.vx*dt;b.y+=b.vy*dt+Math.sin(now/330+b.phase)*6*dt;if(b.x<35||b.x>1245)b.vx*=-1;if(b.y<130||b.y>680)b.vy*=-1;}dashHit(now);}
         function drawPickup(p){
+            if(p.type==='parcel'){drawProp('gift',p.x-22,p.y-27,48);return;}
             if(p.type==='star')text('★',p.x,p.y,32,'#ffd75f','center',900);else if(p.type==='letter'){rr(p.x-20,p.y-20,40,40,10,'#4f9be8');text(UA_LETTERS[p.v%UA_LETTERS.length],p.x,p.y,18,'#fff','center',900);}else if(p.type==='number'){ctx.fillStyle='#77d98d';ctx.beginPath();ctx.arc(p.x,p.y,20,0,7);ctx.fill();text(String((p.v%9)+1),p.x,p.y,17,'#163c22','center',900);}else{text('♥',p.x,p.y,28,'#ff7799','center',900);}
         }
         function drawHazard(b){
@@ -3191,12 +3357,11 @@ function drawHeroes(){
         function puzzleItems(){return galleryItems().filter(function(x){return x.type==='hero'||x.type==='fish'||x.type==='sticker';});}
         function puzzleStart(){
             var arr=puzzleItems(),lv=levelOf('puzzle'),n=state.age==='3-5'?2:(state.age==='7+'&&lv>=7?4:3);
-            var scene=WINTER_SCENES[(lv-1)%WINTER_SCENES.length];
-            var item=arr.length&&(!winterMode()||lv%2===0)?pick(arr):{name:scene.name};
+            var scene=STUDIO_SCENES[(lv-1)%STUDIO_SCENES.length];
+            var item=arr.length&&(!winterMode()||lv%2===0)?pick(arr):{name:scene[0]};
             var art=null,tiles=[];
             if(!item.data){
-                art=document.createElement('canvas');art.width=480;art.height=480;
-                drawWinterLandscape(art.getContext('2d'),scene,art.width,art.height);
+                art=scenePicture((lv-1)%STUDIO_SCENES.length);
             }
             for(var i=0;i<n*n;i++)tiles.push(i);
             do{tiles=shuffle(tiles);}while(tiles.every(function(v,j){return v===j;}));
@@ -3501,6 +3666,7 @@ function drawHeroes(){
         function startGame(id){
             ensureAudio();
             if(PLAY_MODES[id])activityStart(id);
+            else if(id==='delivery')deliveryStart();
             else if(id==='dash')dashStart();
             else if(id==='memory')memoryStart();
             else if(id==='maze')mazeStart();
@@ -3596,6 +3762,15 @@ function drawHeroes(){
                 }
                 if(name==='back')screen='hub';
             }else if(screen==='game'){
+                if(game.kind==='delivery'){
+                    if(name==='back'){screen='hub';game=null;updateCaption();return;}
+                    if(name==='ok')deliveryAccept();
+                    else if(!game.sent&&!game.over){
+                        if(name==='left'||name==='right')game.selected=game.selected^1;
+                        if(name==='up'||name==='down')game.selected=game.selected^2;
+                    }
+                    return;
+                }
                 if(game.mode){activityInput(name);return;}
                 if(game.awaitingNext&&name!=='back'){
                     if(name==='ok')nextQuestion();
@@ -3663,6 +3838,8 @@ function drawHeroes(){
             else if(z.type==='maze'){
                 var x=z.index%game.w,y=Math.floor(z.index/game.w),dx=x-game.px,dy=y-game.py;if(Math.abs(dx)+Math.abs(dy)===1)mazeMove(dx,dy);
             }else if(z.type==='trace'){game.px=p.x;game.py=p.y;traceSnap();}
+            else if(z.type==='delivery'&&!game.sent){game.selected=z.index;deliveryAccept();}
+            else if(z.type==='delivery_next'){deliveryAccept();}
             else if(z.type==='studio_paint'){var region=studioHit(p.x,p.y);if(region>=0){game.selected=region;coloringPaint();}}
             else if(z.type==='studio_prev'){studioChange(z.index);}
             else if(z.type==='studio_open'){studioChoose();}
@@ -3689,6 +3866,7 @@ function drawHeroes(){
             else if(screen==='settings')drawSettings();
             else if(screen==='game'){
                 if(game.mode)drawActivity();
+                else if(game.kind==='delivery')drawDelivery();
                 else if(game.kind==='dash')drawDash();
                 else if(game.kind==='memory')drawMemory();
                 else if(game.kind==='maze')drawMaze();
@@ -3759,14 +3937,14 @@ function drawHeroes(){
     function openArcade(){
         if(!ensureGameComponent())return;
         try{
-            Lampa.Activity.push({url:'y7://games/4.8.2',title:'Y7 Ігри',component:COMPONENT,page:1});
+            Lampa.Activity.push({url:'y7://games/4.8.3',title:'Y7 Ігри',component:COMPONENT,page:1});
             setTimeout(function(){try{if(!document.querySelector('.y7a-root')&&Lampa.Noty&&Lampa.Noty.show)Lampa.Noty.show('Y7 Ігри не відкрились. Перезапусти Lampa один раз.');}catch(e){}},900);
         }catch(e){try{if(Lampa.Noty&&Lampa.Noty.show)Lampa.Noty.show('Y7 Ігри: '+String(e&&e.message||e));}catch(_e){}}
     }
 
     function openAquarium(screensaver){
         if(!ensureGameComponent())return;
-        try{window.__Y7_START_AQUARIUM__=true;window.__Y7_AQUARIUM_SCREENSAVER__=!!screensaver;Lampa.Activity.push({url:'y7://aquarium/4.8.2',title:'Y7 Акваріум',component:COMPONENT,page:1});}catch(e){try{if(Lampa.Noty&&Lampa.Noty.show)Lampa.Noty.show('Y7 Акваріум: '+String(e&&e.message||e));}catch(_e){}}
+        try{window.__Y7_START_AQUARIUM__=true;window.__Y7_AQUARIUM_SCREENSAVER__=!!screensaver;Lampa.Activity.push({url:'y7://aquarium/4.8.3',title:'Y7 Акваріум',component:COMPONENT,page:1});}catch(e){try{if(Lampa.Noty&&Lampa.Noty.show)Lampa.Noty.show('Y7 Акваріум: '+String(e&&e.message||e));}catch(_e){}}
     }
 
     var Y7_IDLE_LAST=Date.now(),Y7_IDLE_TIMER=0,Y7_IDLE_MOVE=0;
@@ -3834,7 +4012,7 @@ function drawHeroes(){
                 Lampa.SettingsApi.addParam({
                     component:SETTINGS_COMPONENT,
                     param:{name:'y7_games_open',type:'trigger'},
-                    field:{name:'Запустити Y7 Ігри',description:'38 різних ігор: слова, речення, математика, логіка, емоції, безпека, лабіринти, гумор, галерея та призи.'},
+                    field:{name:'Запустити Y7 Ігри',description:'39 різних ігор: слова, речення, математика, логіка, емоції, безпека, лабіринти, гумор, галерея та призи.'},
                     onChange:function(){try{Lampa.Storage.set('y7_games_open',false);}catch(e){}openArcade();}
                 });
                 Lampa.SettingsApi.addParam({
