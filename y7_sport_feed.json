@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "version": "1.1.8",
-  "updated_at": "2026-12-27T23:15:51.554192Z",
+  "updated_at": "2026-12-28T02:57:58.141964Z",
   "timezone": "Europe/Kyiv",
   "fixtures": [
     {
@@ -22,7 +22,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "leipzig",
       "away_key": "shakhtar",
       "related_events": []
@@ -45,7 +45,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "shakhtar",
       "away_key": "realmadrid",
       "related_events": []
@@ -68,7 +68,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "bodoglimt",
       "away_key": "atleticomadrid",
       "related_events": []
@@ -91,7 +91,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "galatasaray",
       "away_key": "feyenoord",
       "related_events": []
@@ -114,7 +114,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "realmadrid",
       "away_key": "lask",
       "related_events": []
@@ -137,7 +137,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "inter",
       "away_key": "liverpool",
       "related_events": []
@@ -160,7 +160,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "astonvilla",
       "away_key": "bdortmund",
       "related_events": []
@@ -183,7 +183,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "porto",
       "away_key": "slaviapraha",
       "related_events": []
@@ -206,7 +206,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "lille",
       "away_key": "slovanbratislava",
       "related_events": []
@@ -229,7 +229,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "stuttgart",
       "away_key": "clubbrugge",
       "related_events": []
@@ -252,7 +252,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "aekathens",
       "away_key": "roma",
       "related_events": []
@@ -275,7 +275,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "fenerbahce",
       "away_key": "villarreal",
       "related_events": []
@@ -298,7 +298,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "sabah",
       "away_key": "napoli",
       "related_events": []
@@ -321,7 +321,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "sporting",
       "away_key": "barcelona",
       "related_events": []
@@ -344,7 +344,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "manchesterunited",
       "away_key": "bayern",
       "related_events": []
@@ -367,7 +367,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "realbetis",
       "away_key": "arsenal",
       "related_events": []
@@ -390,7 +390,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "como",
       "away_key": "psg",
       "related_events": []
@@ -413,7 +413,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "lens",
       "away_key": "mancity",
       "related_events": []
@@ -436,7 +436,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "viking",
       "away_key": "psv",
       "related_events": []
@@ -459,7 +459,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "olympiacos",
       "away_key": "hoffenheim",
       "related_events": []
@@ -482,7 +482,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "realsociedad",
       "away_key": "viktoriaplzen",
       "related_events": []
@@ -505,7 +505,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "ferencvaros",
       "away_key": "juventus",
       "related_events": []
@@ -528,7 +528,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "sturmgraz",
       "away_key": "oficrete",
       "related_events": []
@@ -551,7 +551,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "jagiellonia",
       "away_key": "lyon",
       "related_events": []
@@ -574,7 +574,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "besiktas",
       "away_key": "unionsg",
       "related_events": []
@@ -597,7 +597,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "nec",
       "away_key": "benfica",
       "related_events": []
@@ -620,7 +620,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "lillestrom",
       "away_key": "bournemouth",
       "related_events": []
@@ -643,7 +643,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "araratarmenia",
       "away_key": "celje",
       "related_events": []
@@ -666,7 +666,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "leverkusen",
       "away_key": "salzburg",
       "related_events": []
@@ -689,7 +689,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "azalkmaar",
       "away_key": "gnkdinamo",
       "related_events": []
@@ -712,7 +712,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "celtic",
       "away_key": "marseille",
       "related_events": []
@@ -735,7 +735,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "rennes",
       "away_key": "omonia",
       "related_events": []
@@ -758,7 +758,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "anderlecht",
       "away_key": "sunderland",
       "related_events": []
@@ -781,7 +781,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "lechpoznan",
       "away_key": "torreense",
       "related_events": []
@@ -804,7 +804,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "crystalpalace",
       "away_key": "spartapraha",
       "related_events": []
@@ -827,7 +827,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "hbeersheva",
       "away_key": "celta",
       "related_events": []
@@ -850,7 +850,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "levskisofia",
       "away_key": "milan",
       "related_events": []
@@ -873,7 +873,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "psg",
       "away_key": "galatasaray",
       "related_events": []
@@ -896,7 +896,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "bayern",
       "away_key": "realbetis",
       "related_events": []
@@ -919,7 +919,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "liverpool",
       "away_key": "lens",
       "related_events": []
@@ -942,7 +942,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "mancity",
       "away_key": "sporting",
       "related_events": []
@@ -965,7 +965,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "arsenal",
       "away_key": "sabah",
       "related_events": []
@@ -988,7 +988,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "barcelona",
       "away_key": "como",
       "related_events": []
@@ -1011,7 +1011,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "atleticomadrid",
       "away_key": "fenerbahce",
       "related_events": []
@@ -1034,7 +1034,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "bdortmund",
       "away_key": "aekathens",
       "related_events": []
@@ -1057,7 +1057,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "roma",
       "away_key": "lille",
       "related_events": []
@@ -1080,7 +1080,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "clubbrugge",
       "away_key": "bodoglimt",
       "related_events": []
@@ -1103,7 +1103,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "psv",
       "away_key": "stuttgart",
       "related_events": []
@@ -1126,7 +1126,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "feyenoord",
       "away_key": "leipzig",
       "related_events": []
@@ -1149,7 +1149,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "napoli",
       "away_key": "viking",
       "related_events": []
@@ -1172,7 +1172,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "villarreal",
       "away_key": "manchesterunited",
       "related_events": []
@@ -1195,7 +1195,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "slaviapraha",
       "away_key": "astonvilla",
       "related_events": []
@@ -1218,7 +1218,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "slovanbratislava",
       "away_key": "inter",
       "related_events": []
@@ -1241,7 +1241,7 @@
         "url": "https://www.uefa.com/uefachampionsleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "lask",
       "away_key": "porto",
       "related_events": []
@@ -1264,7 +1264,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "benfica",
       "away_key": "azalkmaar",
       "related_events": []
@@ -1287,7 +1287,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "juventus",
       "away_key": "realsociedad",
       "related_events": []
@@ -1310,7 +1310,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "milan",
       "away_key": "araratarmenia",
       "related_events": []
@@ -1333,7 +1333,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "lyon",
       "away_key": "leverkusen",
       "related_events": []
@@ -1356,7 +1356,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "marseille",
       "away_key": "anderlecht",
       "related_events": []
@@ -1379,7 +1379,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "viktoriaplzen",
       "away_key": "jagiellonia",
       "related_events": []
@@ -1402,7 +1402,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "unionsg",
       "away_key": "celtic",
       "related_events": []
@@ -1425,7 +1425,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "gnkdinamo",
       "away_key": "sturmgraz",
       "related_events": []
@@ -1448,7 +1448,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "salzburg",
       "away_key": "crystalpalace",
       "related_events": []
@@ -1471,7 +1471,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "spartapraha",
       "away_key": "rennes",
       "related_events": []
@@ -1494,7 +1494,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "bournemouth",
       "away_key": "hbeersheva",
       "related_events": []
@@ -1517,7 +1517,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "sunderland",
       "away_key": "levskisofia",
       "related_events": []
@@ -1540,7 +1540,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "celje",
       "away_key": "nec",
       "related_events": []
@@ -1563,7 +1563,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "omonia",
       "away_key": "besiktas",
       "related_events": []
@@ -1586,7 +1586,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "celta",
       "away_key": "lillestrom",
       "related_events": []
@@ -1609,7 +1609,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "hoffenheim",
       "away_key": "ferencvaros",
       "related_events": []
@@ -1632,7 +1632,7 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "torreense",
       "away_key": "olympiacos",
       "related_events": []
@@ -1655,13 +1655,550 @@
         "url": "https://www.uefa.com/uefaeuropaleague/",
         "note": "Календар не підтверджує телеправа чи безкоштовний ефір"
       },
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "home_key": "oficrete",
       "away_key": "lechpoznan",
       "related_events": []
     }
   ],
   "livetv": [
+    {
+      "id": "781368715",
+      "title": "Анахайм – Колорадо",
+      "url": "https://livetv.sx/ua/eventinfo/781368715_anahaym_daks_kolorado_evelansh/",
+      "sport": "football",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "",
+      "browser_options": 0,
+      "acestream_options": 0,
+      "player_info": "Опис варіантів на сторінці; робота не перевірена",
+      "players": [
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=272805&lang=ua&eid=781368715&lid=3112928&ci=2&si=2",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        },
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=272860&lang=ua&eid=781368715&lid=3113294&ci=2&si=2",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        }
+      ],
+      "p2p": [],
+      "kickoff": "2026-12-28T01:00:00Z",
+      "ends_at": "2026-12-28T03:10:00Z",
+      "checked_at": "2026-12-28T02:58:04.763628Z"
+    },
+    {
+      "id": "781368592",
+      "title": "Денвер – Індіана",
+      "url": "https://livetv.sx/ua/eventinfo/781368592_denver_naggets_indiana_peysers/",
+      "sport": "football",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "",
+      "browser_options": 0,
+      "acestream_options": 0,
+      "player_info": "Опис варіантів на сторінці; робота не перевірена",
+      "players": [],
+      "p2p": [
+        {
+          "kind": "acestream",
+          "provider": "livetv",
+          "id": "79f10c6c6168e42bfc606f3f7b9e5f3ca79dedab",
+          "event_id": "781368592",
+          "title": "LiveTV · AceStream",
+          "requires_bridge": true,
+          "verified": false
+        }
+      ],
+      "kickoff": "2026-12-28T01:00:00Z",
+      "ends_at": "2026-12-28T03:00:00Z",
+      "checked_at": "2026-12-28T02:58:04.827277Z"
+    },
+    {
+      "id": "781431892",
+      "title": "Голден Стейт – Міннесота",
+      "url": "https://livetv.sx/ua/eventinfo/781431892_golden_steyt_uorriorz_minnesota_timbervulvz/",
+      "sport": "football",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "",
+      "browser_options": 0,
+      "acestream_options": 0,
+      "player_info": "Опис варіантів на сторінці; робота не перевірена",
+      "players": [
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=272592&lang=ua&eid=781431892&lid=3113295&ci=3&si=3",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        },
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=272784&lang=ua&eid=781431892&lid=3112927&ci=3&si=3",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        },
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=272785&lang=ua&eid=781431892&lid=3113293&ci=3&si=3",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        }
+      ],
+      "p2p": [],
+      "kickoff": "2026-12-28T01:30:00Z",
+      "ends_at": "2026-12-28T03:30:00Z",
+      "checked_at": "2026-12-28T02:58:04.397540Z"
+    },
+    {
+      "id": "781432929",
+      "title": "Німеччина – Фінляндія",
+      "url": "https://livetv.sx/ua/eventinfo/781432929_germania_finlandia/",
+      "sport": "football",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "",
+      "browser_options": 0,
+      "acestream_options": 0,
+      "player_info": "Опис варіантів на сторінці; робота не перевірена",
+      "players": [
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=269782&lang=ua&eid=781432929&lid=3096786&ci=1491&si=2",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        },
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=272677&lang=ua&eid=781432929&lid=3111455&ci=1491&si=2",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        }
+      ],
+      "p2p": [],
+      "kickoff": "2026-12-28T01:30:00Z",
+      "ends_at": "2026-12-28T03:40:00Z",
+      "checked_at": "2026-12-28T02:58:04.460857Z"
+    },
+    {
+      "id": "781492444",
+      "title": "Лейкерс – Мемфіс",
+      "url": "https://livetv.sx/ua/eventinfo/781492444_los_andzheles_leykers_memfis_grizzlis/",
+      "sport": "football",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "",
+      "browser_options": 0,
+      "acestream_options": 0,
+      "player_info": "Опис варіантів на сторінці; робота не перевірена",
+      "players": [
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=272556&lang=ua&eid=781492444&lid=3112933&ci=3&si=3",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        },
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=272813&lang=ua&eid=781492444&lid=3112932&ci=3&si=3",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        }
+      ],
+      "p2p": [],
+      "kickoff": "2026-12-28T02:00:00Z",
+      "ends_at": "2026-12-28T04:00:00Z",
+      "checked_at": "2026-12-28T02:58:06.360450Z"
+    },
+    {
+      "id": "781492445",
+      "title": "Кліпперс – Філадельфія",
+      "url": "https://livetv.sx/ua/eventinfo/781492445_los_andzheles_klippers_filadelfia_seventi_siksers/",
+      "sport": "football",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "",
+      "browser_options": 0,
+      "acestream_options": 0,
+      "player_info": "Опис варіантів на сторінці; робота не перевірена",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-28T02:00:00Z",
+      "ends_at": "2026-12-28T04:00:00Z",
+      "checked_at": "2026-12-28T02:58:06.414657Z"
+    },
+    {
+      "id": "817836503",
+      "title": "Австралія – Нова Зеландія",
+      "url": "https://livetv.sx/ua/eventinfo/817836503_avstralia_novaa_zelandia/",
+      "sport": "football",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "",
+      "browser_options": 0,
+      "acestream_options": 0,
+      "player_info": "Опис варіантів на сторінці; робота не перевірена",
+      "players": [
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=272842&lang=ua&eid=817836503&lid=3112444&ci=266&si=41",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        },
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=269436&lang=ua&eid=817836503&lid=3111531&ci=266&si=41",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        },
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=269484&lang=ua&eid=817836503&lid=3093257&ci=266&si=41",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        },
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=272466&lang=ua&eid=817836503&lid=3108934&ci=266&si=41",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        },
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=272840&lang=ua&eid=817836503&lid=3112443&ci=266&si=41",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        }
+      ],
+      "p2p": [
+        {
+          "kind": "acestream",
+          "provider": "livetv",
+          "id": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
+          "event_id": "817836503",
+          "title": "LiveTV · AceStream",
+          "requires_bridge": true,
+          "verified": false
+        }
+      ],
+      "kickoff": "2026-12-27T23:30:00Z",
+      "ends_at": "2026-12-28T09:30:00Z",
+      "checked_at": "2026-12-28T02:58:06.470311Z"
+    },
+    {
+      "id": "781370427",
+      "title": "Сан-Дієго Галлз – Тусон Роадраннерс",
+      "url": "https://livetv.sx/ua/eventinfo/781370427_san_diego_gallz_tuson_roudranners/",
+      "sport": "football",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-28T01:00:00Z",
+      "ends_at": "2026-12-28T03:10:00Z",
+      "checked_at": "2026-12-28T02:58:06.181066Z"
+    },
+    {
+      "id": "818001039",
+      "title": "Сікліста Олімпіко – Кімса",
+      "url": "https://livetv.sx/ua/eventinfo/818001039_siklista_olimpiko_kimsa/",
+      "sport": "football",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "",
+      "browser_options": 0,
+      "acestream_options": 0,
+      "player_info": "Опис варіантів на сторінці; робота не перевірена",
+      "players": [
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=268944&lang=ua&eid=818001039&lid=3101329&ci=790&si=3",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        }
+      ],
+      "p2p": [],
+      "kickoff": "2026-12-28T01:05:00Z",
+      "ends_at": "2026-12-28T03:05:00Z",
+      "checked_at": "2026-12-28T02:58:06.242716Z"
+    },
+    {
+      "id": "781388434",
+      "title": "Бейкерсфілд Кондорс – Сан-Хосе Барракуда",
+      "url": "https://livetv.sx/ua/eventinfo/781388434_beykersfild_kondors_san_hose_barrakuda/",
+      "sport": "football",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-28T01:10:00Z",
+      "ends_at": "2026-12-28T03:20:00Z",
+      "checked_at": "2026-12-28T02:58:07.540908Z"
+    },
+    {
+      "id": "806982800",
+      "title": "Даллас Ковбойс – Джексонвілл Джагуарс",
+      "url": "https://livetv.sx/ua/eventinfo/806982800_dallas_kovboyz_dzheksonvill_dzhaguars/",
+      "sport": "football",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "",
+      "browser_options": 0,
+      "acestream_options": 3,
+      "player_info": "Опис варіантів на сторінці; робота не перевірена",
+      "players": [
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=269470&lang=ua&eid=806982800&lid=3111038&ci=142&si=27",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        },
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=272104&lang=ua&eid=806982800&lid=3103317&ci=142&si=27",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        },
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=268817&lang=ua&eid=806982800&lid=3099459&ci=142&si=27",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        },
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=268940&lang=ua&eid=806982800&lid=3095502&ci=142&si=27",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        },
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=269782&lang=ua&eid=806982800&lid=3096786&ci=142&si=27",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        },
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=270198&lang=ua&eid=806982800&lid=3106632&ci=142&si=27",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        }
+      ],
+      "p2p": [
+        {
+          "kind": "acestream",
+          "provider": "livetv",
+          "id": "36cad67fed5a739757a9db844a551aa845a8d51b",
+          "event_id": "806982800",
+          "title": "LiveTV · AceStream",
+          "requires_bridge": true,
+          "verified": false
+        },
+        {
+          "kind": "acestream",
+          "provider": "livetv",
+          "id": "bba1905fcd1c4975aec544047bf8e4cd23ce3fe0",
+          "event_id": "806982800",
+          "title": "LiveTV · AceStream",
+          "requires_bridge": true,
+          "verified": false
+        },
+        {
+          "kind": "acestream",
+          "provider": "livetv",
+          "id": "eab7aeef0218ce8b0752e596e4792b69eda4df5e",
+          "event_id": "806982800",
+          "title": "LiveTV · AceStream",
+          "requires_bridge": true,
+          "verified": false
+        }
+      ],
+      "kickoff": "2026-12-28T01:20:00Z",
+      "ends_at": "2026-12-28T03:20:00Z",
+      "checked_at": "2026-12-28T02:58:08.063520Z"
+    },
+    {
+      "id": "781973031",
+      "title": "Вестерн Сідней – Канберра Юнайтед",
+      "url": "https://livetv.sx/ua/eventinfo/781973031_vestern_sidney_uonderers_kanberra_ynayted/",
+      "sport": "football",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-28T06:00:00Z",
+      "ends_at": "2026-12-28T07:50:00Z",
+      "checked_at": "2026-12-28T02:58:07.851732Z"
+    },
+    {
+      "id": "782208691",
+      "title": "Сідней – Макартур",
+      "url": "https://livetv.sx/ua/eventinfo/782208691_sidney_makartur/",
+      "sport": "football",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-28T08:00:00Z",
+      "ends_at": "2026-12-28T09:50:00Z",
+      "checked_at": "2026-12-28T02:58:08.126662Z"
+    },
+    {
+      "id": "818855318",
+      "title": "ПАР – Англія",
+      "url": "https://livetv.sx/ua/eventinfo/818855318_yar_anglia/",
+      "sport": "football",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-28T08:00:00Z",
+      "ends_at": "2026-12-28T18:00:00Z",
+      "checked_at": "2026-12-28T02:58:07.778283Z"
+    },
+    {
+      "id": "808296648",
+      "title": "Найтс – Тітанз",
+      "url": "https://livetv.sx/ua/eventinfo/808296648_knights_titans/",
+      "sport": "football",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-28T08:00:00Z",
+      "ends_at": "2026-12-28T18:00:00Z",
+      "checked_at": "2026-12-28T02:58:08.852795Z"
+    },
+    {
+      "id": "808296649",
+      "title": "Північно-Захід – Долфінз",
+      "url": "https://livetv.sx/ua/eventinfo/808296649_north_west_dolphins/",
+      "sport": "football",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-28T08:00:00Z",
+      "ends_at": "2026-12-28T18:00:00Z",
+      "checked_at": "2026-12-28T02:58:09.102568Z"
+    },
+    {
+      "id": "808296650",
+      "title": "Рокс – Вестерн Провінс",
+      "url": "https://livetv.sx/ua/eventinfo/808296650_rocks_western_province/",
+      "sport": "football",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-28T08:00:00Z",
+      "ends_at": "2026-12-28T18:00:00Z",
+      "checked_at": "2026-12-28T02:58:09.265552Z"
+    },
+    {
+      "id": "815510005",
+      "title": "Брисбен Хіт – Аделаїда Страйкерс",
+      "url": "https://livetv.sx/ua/eventinfo/815510005_brisben_hit_adelaida_straykers/",
+      "sport": "football",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-28T08:15:00Z",
+      "ends_at": "2026-12-28T18:15:00Z",
+      "checked_at": "2026-12-28T02:58:09.496110Z"
+    },
+    {
+      "id": "808153767",
+      "title": "Сокіл Київ – Кременчук",
+      "url": "https://livetv.sx/ua/eventinfo/808153767_sokil_kyiv_kremenchuk/",
+      "sport": "football",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-28T15:30:00Z",
+      "ends_at": "2026-12-28T17:40:00Z",
+      "checked_at": "2026-12-28T02:58:09.448222Z"
+    },
+    {
+      "id": "807791979",
+      "title": "Сокіл – Кременчук",
+      "url": "https://livetv.sx/ua/eventinfo/807791979_/",
+      "sport": "football",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-28T15:30:00Z",
+      "ends_at": "2026-12-28T17:40:00Z",
+      "checked_at": "2026-12-28T02:58:10.849584Z"
+    },
+    {
+      "id": "780052491",
+      "title": "Al Mokawloon – Abu Qir Fertilizers",
+      "url": "https://livetv.sx/ua/eventinfo/780052491_erab_kontraktors_abu_kir_fertilayzers/",
+      "sport": "football",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-28T15:00:00Z",
+      "ends_at": "2026-12-28T16:50:00Z",
+      "checked_at": "2026-12-28T02:58:10.713378Z"
+    },
+    {
+      "id": "780052492",
+      "title": "El Gouna – Ghazl El Mehalla",
+      "url": "https://livetv.sx/ua/eventinfo/780052492_el_guna_gazl_el_mahalla/",
+      "sport": "football",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-28T15:00:00Z",
+      "ends_at": "2026-12-28T16:50:00Z",
+      "checked_at": "2026-12-28T02:58:10.965053Z"
+    },
     {
       "id": "783328257",
       "title": "Maritimo – Braga",
@@ -1674,7 +2211,7 @@
       "p2p": [],
       "kickoff": "2026-12-28T18:00:00Z",
       "ends_at": "2026-12-28T19:50:00Z",
-      "checked_at": "2026-12-27T23:16:00.154607Z"
+      "checked_at": "2026-12-28T02:58:11.189004Z"
     },
     {
       "id": "785885438",
@@ -1688,7 +2225,7 @@
       "p2p": [],
       "kickoff": "2026-12-28T18:00:00Z",
       "ends_at": "2026-12-28T19:50:00Z",
-      "checked_at": "2026-12-27T23:15:59.845521Z"
+      "checked_at": "2026-12-28T02:58:11.248455Z"
     },
     {
       "id": "786246142",
@@ -1702,7 +2239,7 @@
       "p2p": [],
       "kickoff": "2026-12-28T18:00:00Z",
       "ends_at": "2026-12-28T19:50:00Z",
-      "checked_at": "2026-12-27T23:16:00.080497Z"
+      "checked_at": "2026-12-28T02:58:12.372822Z"
     },
     {
       "id": "783419603",
@@ -1716,7 +2253,7 @@
       "p2p": [],
       "kickoff": "2026-12-28T18:45:00Z",
       "ends_at": "2026-12-28T20:35:00Z",
-      "checked_at": "2026-12-27T23:16:01.712340Z"
+      "checked_at": "2026-12-28T02:58:12.520368Z"
     },
     {
       "id": "783664556",
@@ -1730,7 +2267,35 @@
       "p2p": [],
       "kickoff": "2026-12-28T20:45:00Z",
       "ends_at": "2026-12-28T22:35:00Z",
-      "checked_at": "2026-12-27T23:16:01.630655Z"
+      "checked_at": "2026-12-28T02:58:12.991118Z"
+    },
+    {
+      "id": "808170048",
+      "title": "East Bengal (W) – Kickstart (W)",
+      "url": "https://livetv.sx/ua/eventinfo/808170048_east_bengal_w_kickstart_w/",
+      "sport": "football",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-28T13:30:00Z",
+      "ends_at": "2026-12-28T15:20:00Z",
+      "checked_at": "2026-12-28T02:58:12.643215Z"
+    },
+    {
+      "id": "783046973",
+      "title": "Newroz – Erbil",
+      "url": "https://livetv.sx/ua/eventinfo/783046973_nevroz_erbil/",
+      "sport": "football",
+      "provider": "LiveTV",
+      "playable": false,
+      "competition": "",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-28T15:00:00Z",
+      "ends_at": "2026-12-28T16:50:00Z",
+      "checked_at": "2026-12-28T02:58:12.687759Z"
     },
     {
       "id": "784704763",
@@ -1744,7 +2309,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T05:15:00Z",
       "ends_at": "2026-12-29T07:05:00Z",
-      "checked_at": "2026-12-27T23:16:01.458936Z"
+      "checked_at": "2026-12-28T02:58:13.701266Z"
     },
     {
       "id": "785041355",
@@ -1758,7 +2323,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T08:45:00Z",
       "ends_at": "2026-12-29T10:35:00Z",
-      "checked_at": "2026-12-27T23:16:01.534771Z"
+      "checked_at": "2026-12-28T02:58:14.025353Z"
     },
     {
       "id": "785522833",
@@ -1772,7 +2337,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T12:00:00Z",
       "ends_at": "2026-12-29T13:50:00Z",
-      "checked_at": "2026-12-27T23:16:01.234208Z"
+      "checked_at": "2026-12-28T02:58:13.972492Z"
     },
     {
       "id": "803261568",
@@ -1786,7 +2351,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T12:55:00Z",
       "ends_at": "2026-12-29T14:45:00Z",
-      "checked_at": "2026-12-27T23:16:03.050806Z"
+      "checked_at": "2026-12-28T02:58:14.416709Z"
     },
     {
       "id": "803261569",
@@ -1800,7 +2365,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T12:55:00Z",
       "ends_at": "2026-12-29T14:45:00Z",
-      "checked_at": "2026-12-27T23:16:02.976473Z"
+      "checked_at": "2026-12-28T02:58:14.493319Z"
     },
     {
       "id": "788438372",
@@ -1814,7 +2379,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T13:00:00Z",
       "ends_at": "2026-12-29T14:50:00Z",
-      "checked_at": "2026-12-27T23:16:03.185932Z"
+      "checked_at": "2026-12-28T02:58:15.297057Z"
     },
     {
       "id": "808170049",
@@ -1828,7 +2393,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T13:30:00Z",
       "ends_at": "2026-12-29T15:20:00Z",
-      "checked_at": "2026-12-27T23:16:03.118280Z"
+      "checked_at": "2026-12-28T02:58:15.365506Z"
     },
     {
       "id": "785612125",
@@ -1842,7 +2407,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T13:45:00Z",
       "ends_at": "2026-12-29T15:35:00Z",
-      "checked_at": "2026-12-27T23:16:03.250054Z"
+      "checked_at": "2026-12-28T02:58:15.430703Z"
     },
     {
       "id": "783143148",
@@ -1856,7 +2421,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T15:00:00Z",
       "ends_at": "2026-12-29T16:50:00Z",
-      "checked_at": "2026-12-27T23:16:04.221666Z"
+      "checked_at": "2026-12-28T02:58:15.779316Z"
     },
     {
       "id": "785885437",
@@ -1870,7 +2435,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T15:00:00Z",
       "ends_at": "2026-12-29T16:50:00Z",
-      "checked_at": "2026-12-27T23:16:04.613034Z"
+      "checked_at": "2026-12-28T02:58:16.181058Z"
     },
     {
       "id": "786246141",
@@ -1884,7 +2449,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T15:00:00Z",
       "ends_at": "2026-12-29T16:50:00Z",
-      "checked_at": "2026-12-27T23:16:04.761195Z"
+      "checked_at": "2026-12-28T02:58:17.023260Z"
     },
     {
       "id": "803261570",
@@ -1898,7 +2463,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T15:45:00Z",
       "ends_at": "2026-12-29T17:35:00Z",
-      "checked_at": "2026-12-27T23:16:04.540011Z"
+      "checked_at": "2026-12-28T02:58:16.839304Z"
     },
     {
       "id": "785885526",
@@ -1912,7 +2477,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T16:00:00Z",
       "ends_at": "2026-12-29T17:50:00Z",
-      "checked_at": "2026-12-27T23:16:04.684725Z"
+      "checked_at": "2026-12-28T02:58:16.895555Z"
     },
     {
       "id": "786184618",
@@ -1926,7 +2491,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T17:30:00Z",
       "ends_at": "2026-12-29T19:20:00Z",
-      "checked_at": "2026-12-27T23:16:05.881641Z"
+      "checked_at": "2026-12-28T02:58:17.408254Z"
     },
     {
       "id": "786184619",
@@ -1940,7 +2505,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T17:30:00Z",
       "ends_at": "2026-12-29T19:20:00Z",
-      "checked_at": "2026-12-27T23:16:05.992748Z"
+      "checked_at": "2026-12-28T02:58:17.808794Z"
     },
     {
       "id": "786214339",
@@ -1954,7 +2519,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T17:45:00Z",
       "ends_at": "2026-12-29T19:35:00Z",
-      "checked_at": "2026-12-27T23:16:06.233152Z"
+      "checked_at": "2026-12-28T02:58:18.330538Z"
     },
     {
       "id": "780452867",
@@ -1968,7 +2533,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T18:00:00Z",
       "ends_at": "2026-12-29T19:50:00Z",
-      "checked_at": "2026-12-27T23:16:06.372263Z"
+      "checked_at": "2026-12-28T02:58:18.610220Z"
     },
     {
       "id": "783046879",
@@ -1982,7 +2547,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T18:00:00Z",
       "ends_at": "2026-12-29T19:50:00Z",
-      "checked_at": "2026-12-27T23:16:06.464233Z"
+      "checked_at": "2026-12-28T02:58:18.724709Z"
     },
     {
       "id": "786245809",
@@ -1996,7 +2561,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T18:00:00Z",
       "ends_at": "2026-12-29T19:50:00Z",
-      "checked_at": "2026-12-27T23:16:07.388353Z"
+      "checked_at": "2026-12-28T02:58:19.128534Z"
     },
     {
       "id": "786246204",
@@ -2010,7 +2575,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T18:00:00Z",
       "ends_at": "2026-12-29T19:50:00Z",
-      "checked_at": "2026-12-27T23:16:07.622906Z"
+      "checked_at": "2026-12-28T02:58:19.469700Z"
     },
     {
       "id": "786247095",
@@ -2024,7 +2589,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T18:00:00Z",
       "ends_at": "2026-12-29T19:50:00Z",
-      "checked_at": "2026-12-27T23:16:07.871152Z"
+      "checked_at": "2026-12-28T02:58:19.791645Z"
     },
     {
       "id": "786335217",
@@ -2038,7 +2603,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T18:45:00Z",
       "ends_at": "2026-12-29T20:35:00Z",
-      "checked_at": "2026-12-27T23:16:07.944252Z"
+      "checked_at": "2026-12-28T02:58:20.051888Z"
     },
     {
       "id": "786426690",
@@ -2052,7 +2617,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:30:00Z",
       "ends_at": "2026-12-29T21:20:00Z",
-      "checked_at": "2026-12-27T23:16:08.096151Z"
+      "checked_at": "2026-12-28T02:58:20.437679Z"
     },
     {
       "id": "786426691",
@@ -2066,7 +2631,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:30:00Z",
       "ends_at": "2026-12-29T21:20:00Z",
-      "checked_at": "2026-12-27T23:16:08.913577Z"
+      "checked_at": "2026-12-28T02:58:20.800792Z"
     },
     {
       "id": "786454934",
@@ -2080,7 +2645,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:09.572571Z"
+      "checked_at": "2026-12-28T02:58:21.151555Z"
     },
     {
       "id": "786454935",
@@ -2094,7 +2659,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:09.490053Z"
+      "checked_at": "2026-12-28T02:58:21.491259Z"
     },
     {
       "id": "786454936",
@@ -2108,7 +2673,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:09.690220Z"
+      "checked_at": "2026-12-28T02:58:21.786475Z"
     },
     {
       "id": "786454937",
@@ -2122,7 +2687,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:09.784124Z"
+      "checked_at": "2026-12-28T02:58:22.139144Z"
     },
     {
       "id": "786454938",
@@ -2136,7 +2701,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:10.465721Z"
+      "checked_at": "2026-12-28T02:58:22.499761Z"
     },
     {
       "id": "786454939",
@@ -2150,7 +2715,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:11.017065Z"
+      "checked_at": "2026-12-28T02:58:22.779707Z"
     },
     {
       "id": "786454940",
@@ -2164,7 +2729,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:11.202651Z"
+      "checked_at": "2026-12-28T02:58:23.202064Z"
     },
     {
       "id": "786454941",
@@ -2178,7 +2743,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:11.351236Z"
+      "checked_at": "2026-12-28T02:58:23.469055Z"
     },
     {
       "id": "786454942",
@@ -2192,7 +2757,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:11.505169Z"
+      "checked_at": "2026-12-28T02:58:23.894847Z"
     },
     {
       "id": "786454943",
@@ -2206,7 +2771,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:12.008375Z"
+      "checked_at": "2026-12-28T02:58:24.214352Z"
     },
     {
       "id": "786454944",
@@ -2220,7 +2785,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:12.655247Z"
+      "checked_at": "2026-12-28T02:58:24.507757Z"
     },
     {
       "id": "786454970",
@@ -2234,7 +2799,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:13.075234Z"
+      "checked_at": "2026-12-28T02:58:24.927439Z"
     },
     {
       "id": "786454971",
@@ -2248,7 +2813,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:13.153962Z"
+      "checked_at": "2026-12-28T02:58:25.137557Z"
     },
     {
       "id": "786454972",
@@ -2262,7 +2827,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:13.303913Z"
+      "checked_at": "2026-12-28T02:58:25.614898Z"
     },
     {
       "id": "786454973",
@@ -2276,7 +2841,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:13.561929Z"
+      "checked_at": "2026-12-28T02:58:25.939853Z"
     },
     {
       "id": "786454974",
@@ -2290,7 +2855,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:14.274401Z"
+      "checked_at": "2026-12-28T02:58:26.192517Z"
     },
     {
       "id": "786454975",
@@ -2304,7 +2869,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:14.609533Z"
+      "checked_at": "2026-12-28T02:58:26.690216Z"
     },
     {
       "id": "786454976",
@@ -2318,7 +2883,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:14.832082Z"
+      "checked_at": "2026-12-28T02:58:26.854259Z"
     },
     {
       "id": "786454977",
@@ -2332,7 +2897,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:15.203464Z"
+      "checked_at": "2026-12-28T02:58:27.313446Z"
     },
     {
       "id": "786454978",
@@ -2346,7 +2911,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:15.119339Z"
+      "checked_at": "2026-12-28T02:58:27.678572Z"
     },
     {
       "id": "786454979",
@@ -2360,7 +2925,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:15.974211Z"
+      "checked_at": "2026-12-28T02:58:27.917566Z"
     },
     {
       "id": "786454980",
@@ -2374,7 +2939,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:16.316853Z"
+      "checked_at": "2026-12-28T02:58:28.407496Z"
     },
     {
       "id": "786454981",
@@ -2388,7 +2953,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:16.474073Z"
+      "checked_at": "2026-12-28T02:58:28.528755Z"
     },
     {
       "id": "786455065",
@@ -2402,7 +2967,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:16.795233Z"
+      "checked_at": "2026-12-28T02:58:29.061363Z"
     },
     {
       "id": "786455066",
@@ -2416,7 +2981,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:16.875683Z"
+      "checked_at": "2026-12-28T02:58:29.399798Z"
     },
     {
       "id": "786455067",
@@ -2430,7 +2995,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:17.644272Z"
+      "checked_at": "2026-12-28T02:58:29.608494Z"
     },
     {
       "id": "786455068",
@@ -2444,7 +3009,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:18.159468Z"
+      "checked_at": "2026-12-28T02:58:30.135947Z"
     },
     {
       "id": "786455069",
@@ -2458,7 +3023,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:18.050828Z"
+      "checked_at": "2026-12-28T02:58:30.197724Z"
     },
     {
       "id": "786455070",
@@ -2472,7 +3037,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:18.453593Z"
+      "checked_at": "2026-12-28T02:58:30.722082Z"
     },
     {
       "id": "786455071",
@@ -2486,7 +3051,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:18.610081Z"
+      "checked_at": "2026-12-28T02:58:31.068924Z"
     },
     {
       "id": "786455072",
@@ -2500,7 +3065,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:19.344284Z"
+      "checked_at": "2026-12-28T02:58:31.306616Z"
     },
     {
       "id": "786455073",
@@ -2514,7 +3079,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:19.753535Z"
+      "checked_at": "2026-12-28T02:58:31.840412Z"
     },
     {
       "id": "786490471",
@@ -2528,7 +3093,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T20:00:00Z",
       "ends_at": "2026-12-29T21:50:00Z",
-      "checked_at": "2026-12-27T23:16:19.837211Z"
+      "checked_at": "2026-12-28T02:58:31.901775Z"
     },
     {
       "id": "786490601",
@@ -2542,7 +3107,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T20:00:00Z",
       "ends_at": "2026-12-29T21:50:00Z",
-      "checked_at": "2026-12-27T23:16:20.357703Z"
+      "checked_at": "2026-12-28T02:58:32.399618Z"
     },
     {
       "id": "786519452",
@@ -2556,7 +3121,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T20:15:00Z",
       "ends_at": "2026-12-29T22:05:00Z",
-      "checked_at": "2026-12-27T23:16:20.120933Z"
+      "checked_at": "2026-12-28T02:58:32.524918Z"
     },
     {
       "id": "786519502",
@@ -2570,7 +3135,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T20:15:00Z",
       "ends_at": "2026-12-29T22:05:00Z",
-      "checked_at": "2026-12-27T23:16:21.014998Z"
+      "checked_at": "2026-12-28T02:58:33.006169Z"
     },
     {
       "id": "786585330",
@@ -2584,346 +3149,10 @@
       "p2p": [],
       "kickoff": "2026-12-29T20:45:00Z",
       "ends_at": "2026-12-29T22:35:00Z",
-      "checked_at": "2026-12-27T23:16:00.006526Z"
-    },
-    {
-      "id": "787687715",
-      "title": "Brisbane Roar – Perth Glory",
-      "url": "https://livetv.sx/ua/eventinfo/787687715_brisben_roar_pert_glori/",
-      "sport": "football",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T05:50:00Z",
-      "ends_at": "2026-12-30T07:40:00Z",
-      "checked_at": "2026-12-27T23:16:21.092632Z"
-    },
-    {
-      "id": "788020532",
-      "title": "Brisbane Roar – Perth Glory",
-      "url": "https://livetv.sx/ua/eventinfo/788020532_brisben_roar_pert_glori/",
-      "sport": "football",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T08:40:00Z",
-      "ends_at": "2026-12-30T10:30:00Z",
-      "checked_at": "2026-12-27T23:16:21.295377Z"
-    },
-    {
-      "id": "811075476",
-      "title": "Al Wahda – Hatta",
-      "url": "https://livetv.sx/ua/eventinfo/811075476_al_vahda_hatta/",
-      "sport": "football",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T12:55:00Z",
-      "ends_at": "2026-12-30T14:45:00Z",
-      "checked_at": "2026-12-27T23:16:21.569217Z"
-    },
-    {
-      "id": "811075477",
-      "title": "Shabab Al Ahli – Kalba",
-      "url": "https://livetv.sx/ua/eventinfo/811075477_shabab_al_ahli_al_ittihad_kalba/",
-      "sport": "football",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T12:55:00Z",
-      "ends_at": "2026-12-30T14:45:00Z",
-      "checked_at": "2026-12-27T23:16:21.819204Z"
-    },
-    {
-      "id": "788538234",
-      "title": "Al-Baqa`a – Shabab Al-Ordon",
-      "url": "https://livetv.sx/ua/eventinfo/788538234_al_bakaa_shabab_al_ordon/",
-      "sport": "football",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T13:00:00Z",
-      "ends_at": "2026-12-30T14:50:00Z",
-      "checked_at": "2026-12-27T23:16:22.606875Z"
-    },
-    {
-      "id": "783143151",
-      "title": "Al-Naft – Al-Zawraa",
-      "url": "https://livetv.sx/ua/eventinfo/783143151_al_naft_al_zavraa/",
-      "sport": "football",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T13:30:00Z",
-      "ends_at": "2026-12-30T15:20:00Z",
-      "checked_at": "2026-12-27T23:16:22.272325Z"
-    },
-    {
-      "id": "783143152",
-      "title": "Al-Minaa – Al-Shorta",
-      "url": "https://livetv.sx/ua/eventinfo/783143152_al_minaa_al_shorta/",
-      "sport": "football",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T13:30:00Z",
-      "ends_at": "2026-12-30T15:20:00Z",
-      "checked_at": "2026-12-27T23:16:22.690016Z"
-    },
-    {
-      "id": "811075478",
-      "title": "Al Jazira – Bani Yas",
-      "url": "https://livetv.sx/ua/eventinfo/811075478_al_dzhazira_abu_dabi_bani_as/",
-      "sport": "football",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T15:45:00Z",
-      "ends_at": "2026-12-30T17:35:00Z",
-      "checked_at": "2026-12-27T23:16:22.996207Z"
-    },
-    {
-      "id": "783143149",
-      "title": "Newroz – Erbil",
-      "url": "https://livetv.sx/ua/eventinfo/783143149_navruz_erbil/",
-      "sport": "football",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T16:00:00Z",
-      "ends_at": "2026-12-30T17:50:00Z",
-      "checked_at": "2026-12-27T23:16:23.155400Z"
-    },
-    {
-      "id": "783143150",
-      "title": "Al-Quwa – Al Jolan",
-      "url": "https://livetv.sx/ua/eventinfo/783143150_al_kuva_al_dzholan/",
-      "sport": "football",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T16:00:00Z",
-      "ends_at": "2026-12-30T17:50:00Z",
-      "checked_at": "2026-12-27T23:16:23.616913Z"
-    },
-    {
-      "id": "788921473",
-      "title": "Al-Faisaly Amman – Al-Salt",
-      "url": "https://livetv.sx/ua/eventinfo/788921473_al_faysali_amman_al_salt/",
-      "sport": "football",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T16:00:00Z",
-      "ends_at": "2026-12-30T17:50:00Z",
-      "checked_at": "2026-12-27T23:16:24.028430Z"
-    },
-    {
-      "id": "788922033",
-      "title": "Widad Temara – Raja CA",
-      "url": "https://livetv.sx/ua/eventinfo/788922033_vidad_temara_radzha_kasablanka/",
-      "sport": "football",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T16:00:00Z",
-      "ends_at": "2026-12-30T17:50:00Z",
-      "checked_at": "2026-12-27T23:16:24.144865Z"
-    },
-    {
-      "id": "789149276",
-      "title": "Hapoel Haifa – Maccabi Netanya",
-      "url": "https://livetv.sx/ua/eventinfo/789149276_hapoel_hayfa_makkabi_netania/",
-      "sport": "football",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T17:45:00Z",
-      "ends_at": "2026-12-30T19:35:00Z",
-      "checked_at": "2026-12-27T23:16:24.624841Z"
-    },
-    {
-      "id": "789181480",
-      "title": "Hapoel Ramat Gan – Hapoel Tel Aviv",
-      "url": "https://livetv.sx/ua/eventinfo/789181480_hapoel_ramat_gan_hapoel_tel_aviv/",
-      "sport": "football",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T18:00:00Z",
-      "ends_at": "2026-12-30T19:50:00Z",
-      "checked_at": "2026-12-27T23:16:24.553719Z"
-    },
-    {
-      "id": "789182079",
-      "title": "WAC – ASFAR",
-      "url": "https://livetv.sx/ua/eventinfo/789182079_vidad_kasablanka_asfar/",
-      "sport": "football",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T18:00:00Z",
-      "ends_at": "2026-12-30T19:50:00Z",
-      "checked_at": "2026-12-27T23:16:25.023773Z"
-    },
-    {
-      "id": "789182392",
-      "title": "Feirense – Tondela",
-      "url": "https://livetv.sx/ua/eventinfo/789182392_feyrense_tondela/",
-      "sport": "football",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T18:00:00Z",
-      "ends_at": "2026-12-30T19:50:00Z",
-      "checked_at": "2026-12-27T23:16:25.472016Z"
-    },
-    {
-      "id": "789182393",
-      "title": "Benfica B – Sporting B",
-      "url": "https://livetv.sx/ua/eventinfo/789182393_benfika_2_sporting_2/",
-      "sport": "football",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T18:00:00Z",
-      "ends_at": "2026-12-30T19:50:00Z",
-      "checked_at": "2026-12-27T23:15:59.927403Z"
-    },
-    {
-      "id": "789250981",
-      "title": "Maccabi Tel Aviv – Hapoel Beer Sheva",
-      "url": "https://livetv.sx/ua/eventinfo/789250981_makkabi_tel_aviv_hapoel_beer_sheva/",
-      "sport": "football",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T18:30:00Z",
-      "ends_at": "2026-12-30T20:20:00Z",
-      "checked_at": "2026-12-27T23:16:25.823251Z"
-    },
-    {
-      "id": "789385086",
-      "title": "Newcastle United – Nottingham Forest",
-      "url": "https://livetv.sx/ua/eventinfo/789385086_nykasl_ynayted_nottingem_forest/",
-      "sport": "football",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T19:30:00Z",
-      "ends_at": "2026-12-30T21:20:00Z",
-      "checked_at": "2026-12-27T23:16:26.169483Z"
-    },
-    {
-      "id": "789385087",
-      "title": "Manchester Utd – Sunderland",
-      "url": "https://livetv.sx/ua/eventinfo/789385087_manchester_ynayted_sanderlend/",
-      "sport": "football",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T19:30:00Z",
-      "ends_at": "2026-12-30T21:20:00Z",
-      "checked_at": "2026-12-27T23:16:26.093686Z"
-    },
-    {
-      "id": "789385088",
-      "title": "Fulham – Arsenal",
-      "url": "https://livetv.sx/ua/eventinfo/789385088_fulhem_arsenal/",
-      "sport": "football",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T19:30:00Z",
-      "ends_at": "2026-12-30T21:20:00Z",
-      "checked_at": "2026-12-27T23:16:26.580016Z"
-    },
-    {
-      "id": "789385089",
-      "title": "Crystal Palace – Bournemouth",
-      "url": "https://livetv.sx/ua/eventinfo/789385089_kristal_pelas_bornmut/",
-      "sport": "football",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T19:30:00Z",
-      "ends_at": "2026-12-30T21:20:00Z",
-      "checked_at": "2026-12-27T23:16:27.122050Z"
-    },
-    {
-      "id": "789385090",
-      "title": "Coventry City – Brentford",
-      "url": "https://livetv.sx/ua/eventinfo/789385090_koventri_siti_brentford/",
-      "sport": "football",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T19:30:00Z",
-      "ends_at": "2026-12-30T21:20:00Z",
-      "checked_at": "2026-12-27T23:16:27.328020Z"
-    },
-    {
-      "id": "789417429",
-      "title": "St Johnstone – Hearts",
-      "url": "https://livetv.sx/ua/eventinfo/789417429_sent_dzhonston_hart_of_midlotian/",
-      "sport": "football",
-      "provider": "LiveTV",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T19:45:00Z",
-      "ends_at": "2026-12-30T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:27.565695Z"
+      "checked_at": "2026-12-28T02:58:04.699923Z"
     }
   ],
-  "livetv_checked_at": "2026-12-27T23:15:51.554192Z",
+  "livetv_checked_at": "2026-12-28T02:57:58.141964Z",
   "services": [
     {
       "id": "suspilne",
@@ -3055,13 +3284,966 @@
       "url": "https://gw-suspilne-sport.cosmonova-broadcast.tv/player",
       "source_page": "https://suspilne.media/sport/schedule/tv/",
       "provider": "Суспільне",
-      "probe_status": "unavailable",
-      "note": "Офіційний iframe мовника; доступність ефіру зараз не підтверджена. Геоправа та реклама мовника діють. Це не HLS."
+      "probe_status": "published_on_broadcaster_page",
+      "note": "Офіційний iframe телеканалу; геоправа та реклама мовника діють. Це не прямий HLS."
     }
   ],
   "official_live": [],
   "channels": [],
   "events": [
+    {
+      "id": "livetv:781368715",
+      "title": "Анахайм – Колорадо",
+      "url": "https://livetv.sx/ua/eventinfo/781368715_anahaym_daks_kolorado_evelansh/",
+      "sport": "football",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "",
+      "browser_options": 0,
+      "acestream_options": 0,
+      "player_info": "Опис варіантів на сторінці; робота не перевірена",
+      "players": [
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=272805&lang=ua&eid=781368715&lid=3112928&ci=2&si=2",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        },
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=272860&lang=ua&eid=781368715&lid=3113294&ci=2&si=2",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        }
+      ],
+      "p2p": [],
+      "kickoff": "2026-12-28T01:00:00Z",
+      "ends_at": "2026-12-28T03:10:00Z",
+      "checked_at": "2026-12-28T02:58:04.763628Z",
+      "status": "live",
+      "sources": [
+        {
+          "kind": "provider",
+          "provider": "livetv",
+          "id": "3112928",
+          "event_id": "781368715",
+          "channel": "272805",
+          "type": "tvope",
+          "title": "LiveTV · tvope · iframe",
+          "requires_bridge": true,
+          "verified": false
+        },
+        {
+          "kind": "provider",
+          "provider": "livetv",
+          "id": "3113294",
+          "event_id": "781368715",
+          "channel": "272860",
+          "type": "tvope",
+          "title": "LiveTV · tvope · iframe",
+          "requires_bridge": true,
+          "verified": false
+        }
+      ],
+      "home": "Анахайм",
+      "away": "Колорадо",
+      "home_key": "анахаим",
+      "away_key": "колорадо"
+    },
+    {
+      "id": "livetv:781368592",
+      "title": "Денвер – Індіана",
+      "url": "https://livetv.sx/ua/eventinfo/781368592_denver_naggets_indiana_peysers/",
+      "sport": "football",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "",
+      "browser_options": 0,
+      "acestream_options": 0,
+      "player_info": "Опис варіантів на сторінці; робота не перевірена",
+      "players": [],
+      "p2p": [
+        {
+          "kind": "acestream",
+          "provider": "livetv",
+          "id": "79f10c6c6168e42bfc606f3f7b9e5f3ca79dedab",
+          "event_id": "781368592",
+          "title": "LiveTV · AceStream",
+          "requires_bridge": true,
+          "verified": false
+        }
+      ],
+      "kickoff": "2026-12-28T01:00:00Z",
+      "ends_at": "2026-12-28T03:00:00Z",
+      "checked_at": "2026-12-28T02:58:04.827277Z",
+      "status": "live",
+      "sources": [
+        {
+          "kind": "acestream",
+          "provider": "livetv",
+          "id": "79f10c6c6168e42bfc606f3f7b9e5f3ca79dedab",
+          "event_id": "781368592",
+          "title": "LiveTV · AceStream",
+          "requires_bridge": true,
+          "verified": false
+        }
+      ],
+      "home": "Денвер",
+      "away": "Індіана",
+      "home_key": "денвер",
+      "away_key": "індіана"
+    },
+    {
+      "id": "livetv:781431892",
+      "title": "Голден Стейт – Міннесота",
+      "url": "https://livetv.sx/ua/eventinfo/781431892_golden_steyt_uorriorz_minnesota_timbervulvz/",
+      "sport": "football",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "",
+      "browser_options": 0,
+      "acestream_options": 0,
+      "player_info": "Опис варіантів на сторінці; робота не перевірена",
+      "players": [
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=272592&lang=ua&eid=781431892&lid=3113295&ci=3&si=3",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        },
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=272784&lang=ua&eid=781431892&lid=3112927&ci=3&si=3",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        },
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=272785&lang=ua&eid=781431892&lid=3113293&ci=3&si=3",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        }
+      ],
+      "p2p": [],
+      "kickoff": "2026-12-28T01:30:00Z",
+      "ends_at": "2026-12-28T03:30:00Z",
+      "checked_at": "2026-12-28T02:58:04.397540Z",
+      "status": "live",
+      "sources": [
+        {
+          "kind": "provider",
+          "provider": "livetv",
+          "id": "3113295",
+          "event_id": "781431892",
+          "channel": "272592",
+          "type": "tvope",
+          "title": "LiveTV · tvope · iframe",
+          "requires_bridge": true,
+          "verified": false
+        },
+        {
+          "kind": "provider",
+          "provider": "livetv",
+          "id": "3112927",
+          "event_id": "781431892",
+          "channel": "272784",
+          "type": "tvope",
+          "title": "LiveTV · tvope · iframe",
+          "requires_bridge": true,
+          "verified": false
+        },
+        {
+          "kind": "provider",
+          "provider": "livetv",
+          "id": "3113293",
+          "event_id": "781431892",
+          "channel": "272785",
+          "type": "tvope",
+          "title": "LiveTV · tvope · iframe",
+          "requires_bridge": true,
+          "verified": false
+        }
+      ],
+      "home": "Голден Стейт",
+      "away": "Міннесота",
+      "home_key": "голденстеит",
+      "away_key": "міннесота"
+    },
+    {
+      "id": "livetv:781432929",
+      "title": "Німеччина – Фінляндія",
+      "url": "https://livetv.sx/ua/eventinfo/781432929_germania_finlandia/",
+      "sport": "football",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "",
+      "browser_options": 0,
+      "acestream_options": 0,
+      "player_info": "Опис варіантів на сторінці; робота не перевірена",
+      "players": [
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=269782&lang=ua&eid=781432929&lid=3096786&ci=1491&si=2",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        },
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=272677&lang=ua&eid=781432929&lid=3111455&ci=1491&si=2",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        }
+      ],
+      "p2p": [],
+      "kickoff": "2026-12-28T01:30:00Z",
+      "ends_at": "2026-12-28T03:40:00Z",
+      "checked_at": "2026-12-28T02:58:04.460857Z",
+      "status": "live",
+      "sources": [
+        {
+          "kind": "provider",
+          "provider": "livetv",
+          "id": "3096786",
+          "event_id": "781432929",
+          "channel": "269782",
+          "type": "tvope",
+          "title": "LiveTV · tvope · iframe",
+          "requires_bridge": true,
+          "verified": false
+        },
+        {
+          "kind": "provider",
+          "provider": "livetv",
+          "id": "3111455",
+          "event_id": "781432929",
+          "channel": "272677",
+          "type": "tvope",
+          "title": "LiveTV · tvope · iframe",
+          "requires_bridge": true,
+          "verified": false
+        }
+      ],
+      "home": "Німеччина",
+      "away": "Фінляндія",
+      "home_key": "німеччина",
+      "away_key": "фінляндія"
+    },
+    {
+      "id": "livetv:781492444",
+      "title": "Лейкерс – Мемфіс",
+      "url": "https://livetv.sx/ua/eventinfo/781492444_los_andzheles_leykers_memfis_grizzlis/",
+      "sport": "football",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "",
+      "browser_options": 0,
+      "acestream_options": 0,
+      "player_info": "Опис варіантів на сторінці; робота не перевірена",
+      "players": [
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=272556&lang=ua&eid=781492444&lid=3112933&ci=3&si=3",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        },
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=272813&lang=ua&eid=781492444&lid=3112932&ci=3&si=3",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        }
+      ],
+      "p2p": [],
+      "kickoff": "2026-12-28T02:00:00Z",
+      "ends_at": "2026-12-28T04:00:00Z",
+      "checked_at": "2026-12-28T02:58:06.360450Z",
+      "status": "live",
+      "sources": [
+        {
+          "kind": "provider",
+          "provider": "livetv",
+          "id": "3112933",
+          "event_id": "781492444",
+          "channel": "272556",
+          "type": "tvope",
+          "title": "LiveTV · tvope · iframe",
+          "requires_bridge": true,
+          "verified": false
+        },
+        {
+          "kind": "provider",
+          "provider": "livetv",
+          "id": "3112932",
+          "event_id": "781492444",
+          "channel": "272813",
+          "type": "tvope",
+          "title": "LiveTV · tvope · iframe",
+          "requires_bridge": true,
+          "verified": false
+        }
+      ],
+      "home": "Лейкерс",
+      "away": "Мемфіс",
+      "home_key": "леикерс",
+      "away_key": "мемфіс"
+    },
+    {
+      "id": "livetv:781492445",
+      "title": "Кліпперс – Філадельфія",
+      "url": "https://livetv.sx/ua/eventinfo/781492445_los_andzheles_klippers_filadelfia_seventi_siksers/",
+      "sport": "football",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "",
+      "browser_options": 0,
+      "acestream_options": 0,
+      "player_info": "Опис варіантів на сторінці; робота не перевірена",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-28T02:00:00Z",
+      "ends_at": "2026-12-28T04:00:00Z",
+      "checked_at": "2026-12-28T02:58:06.414657Z",
+      "status": "live",
+      "sources": [],
+      "home": "Кліпперс",
+      "away": "Філадельфія",
+      "home_key": "кліпперс",
+      "away_key": "філадельфія"
+    },
+    {
+      "id": "livetv:817836503",
+      "title": "Австралія – Нова Зеландія",
+      "url": "https://livetv.sx/ua/eventinfo/817836503_avstralia_novaa_zelandia/",
+      "sport": "football",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "",
+      "browser_options": 0,
+      "acestream_options": 0,
+      "player_info": "Опис варіантів на сторінці; робота не перевірена",
+      "players": [
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=272842&lang=ua&eid=817836503&lid=3112444&ci=266&si=41",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        },
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=269436&lang=ua&eid=817836503&lid=3111531&ci=266&si=41",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        },
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=269484&lang=ua&eid=817836503&lid=3093257&ci=266&si=41",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        },
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=272466&lang=ua&eid=817836503&lid=3108934&ci=266&si=41",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        },
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=272840&lang=ua&eid=817836503&lid=3112443&ci=266&si=41",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        }
+      ],
+      "p2p": [
+        {
+          "kind": "acestream",
+          "provider": "livetv",
+          "id": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
+          "event_id": "817836503",
+          "title": "LiveTV · AceStream",
+          "requires_bridge": true,
+          "verified": false
+        }
+      ],
+      "kickoff": "2026-12-27T23:30:00Z",
+      "ends_at": "2026-12-28T09:30:00Z",
+      "checked_at": "2026-12-28T02:58:06.470311Z",
+      "status": "live",
+      "sources": [
+        {
+          "kind": "provider",
+          "provider": "livetv",
+          "id": "3112444",
+          "event_id": "817836503",
+          "channel": "272842",
+          "type": "tvope",
+          "title": "LiveTV · tvope · iframe",
+          "requires_bridge": true,
+          "verified": false
+        },
+        {
+          "kind": "provider",
+          "provider": "livetv",
+          "id": "3111531",
+          "event_id": "817836503",
+          "channel": "269436",
+          "type": "tvope",
+          "title": "LiveTV · tvope · iframe",
+          "requires_bridge": true,
+          "verified": false
+        },
+        {
+          "kind": "provider",
+          "provider": "livetv",
+          "id": "3093257",
+          "event_id": "817836503",
+          "channel": "269484",
+          "type": "tvope",
+          "title": "LiveTV · tvope · iframe",
+          "requires_bridge": true,
+          "verified": false
+        },
+        {
+          "kind": "provider",
+          "provider": "livetv",
+          "id": "3108934",
+          "event_id": "817836503",
+          "channel": "272466",
+          "type": "tvope",
+          "title": "LiveTV · tvope · iframe",
+          "requires_bridge": true,
+          "verified": false
+        },
+        {
+          "kind": "provider",
+          "provider": "livetv",
+          "id": "3112443",
+          "event_id": "817836503",
+          "channel": "272840",
+          "type": "tvope",
+          "title": "LiveTV · tvope · iframe",
+          "requires_bridge": true,
+          "verified": false
+        },
+        {
+          "kind": "acestream",
+          "provider": "livetv",
+          "id": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
+          "event_id": "817836503",
+          "title": "LiveTV · AceStream",
+          "requires_bridge": true,
+          "verified": false
+        }
+      ],
+      "home": "Австралія",
+      "away": "Нова Зеландія",
+      "home_key": "австралія",
+      "away_key": "новазеландія"
+    },
+    {
+      "id": "livetv:781370427",
+      "title": "Сан-Дієго Галлз – Тусон Роадраннерс",
+      "url": "https://livetv.sx/ua/eventinfo/781370427_san_diego_gallz_tuson_roudranners/",
+      "sport": "football",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-28T01:00:00Z",
+      "ends_at": "2026-12-28T03:10:00Z",
+      "checked_at": "2026-12-28T02:58:06.181066Z",
+      "status": "live",
+      "sources": [],
+      "home": "Сан-Дієго Галлз",
+      "away": "Тусон Роадраннерс",
+      "home_key": "сандієгогаллз",
+      "away_key": "тусонроадраннерс"
+    },
+    {
+      "id": "livetv:818001039",
+      "title": "Сікліста Олімпіко – Кімса",
+      "url": "https://livetv.sx/ua/eventinfo/818001039_siklista_olimpiko_kimsa/",
+      "sport": "football",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "",
+      "browser_options": 0,
+      "acestream_options": 0,
+      "player_info": "Опис варіантів на сторінці; робота не перевірена",
+      "players": [
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=268944&lang=ua&eid=818001039&lid=3101329&ci=790&si=3",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        }
+      ],
+      "p2p": [],
+      "kickoff": "2026-12-28T01:05:00Z",
+      "ends_at": "2026-12-28T03:05:00Z",
+      "checked_at": "2026-12-28T02:58:06.242716Z",
+      "status": "live",
+      "sources": [
+        {
+          "kind": "provider",
+          "provider": "livetv",
+          "id": "3101329",
+          "event_id": "818001039",
+          "channel": "268944",
+          "type": "tvope",
+          "title": "LiveTV · tvope · iframe",
+          "requires_bridge": true,
+          "verified": false
+        }
+      ],
+      "home": "Сікліста Олімпіко",
+      "away": "Кімса",
+      "home_key": "сіклістаолімпіко",
+      "away_key": "кімса"
+    },
+    {
+      "id": "livetv:781388434",
+      "title": "Бейкерсфілд Кондорс – Сан-Хосе Барракуда",
+      "url": "https://livetv.sx/ua/eventinfo/781388434_beykersfild_kondors_san_hose_barrakuda/",
+      "sport": "football",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-28T01:10:00Z",
+      "ends_at": "2026-12-28T03:20:00Z",
+      "checked_at": "2026-12-28T02:58:07.540908Z",
+      "status": "live",
+      "sources": [],
+      "home": "Бейкерсфілд Кондорс",
+      "away": "Сан-Хосе Барракуда",
+      "home_key": "беикерсфілдкондорс",
+      "away_key": "санхосебарракуда"
+    },
+    {
+      "id": "livetv:806982800",
+      "title": "Даллас Ковбойс – Джексонвілл Джагуарс",
+      "url": "https://livetv.sx/ua/eventinfo/806982800_dallas_kovboyz_dzheksonvill_dzhaguars/",
+      "sport": "football",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "",
+      "browser_options": 0,
+      "acestream_options": 3,
+      "player_info": "Опис варіантів на сторінці; робота не перевірена",
+      "players": [
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=269470&lang=ua&eid=806982800&lid=3111038&ci=142&si=27",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        },
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=272104&lang=ua&eid=806982800&lid=3103317&ci=142&si=27",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        },
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=268817&lang=ua&eid=806982800&lid=3099459&ci=142&si=27",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        },
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=268940&lang=ua&eid=806982800&lid=3095502&ci=142&si=27",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        },
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=269782&lang=ua&eid=806982800&lid=3096786&ci=142&si=27",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        },
+        {
+          "kind": "embed",
+          "url": "https://livetv.sx/webplayer2.php?t=tvope&c=270198&lang=ua&eid=806982800&lid=3106632&ci=142&si=27",
+          "title": "LiveTV · tvope · iframe",
+          "verified": false,
+          "note": "Джерело знайдене в HTML; доступність та права не підтверджені"
+        }
+      ],
+      "p2p": [
+        {
+          "kind": "acestream",
+          "provider": "livetv",
+          "id": "36cad67fed5a739757a9db844a551aa845a8d51b",
+          "event_id": "806982800",
+          "title": "LiveTV · AceStream",
+          "requires_bridge": true,
+          "verified": false
+        },
+        {
+          "kind": "acestream",
+          "provider": "livetv",
+          "id": "bba1905fcd1c4975aec544047bf8e4cd23ce3fe0",
+          "event_id": "806982800",
+          "title": "LiveTV · AceStream",
+          "requires_bridge": true,
+          "verified": false
+        },
+        {
+          "kind": "acestream",
+          "provider": "livetv",
+          "id": "eab7aeef0218ce8b0752e596e4792b69eda4df5e",
+          "event_id": "806982800",
+          "title": "LiveTV · AceStream",
+          "requires_bridge": true,
+          "verified": false
+        }
+      ],
+      "kickoff": "2026-12-28T01:20:00Z",
+      "ends_at": "2026-12-28T03:20:00Z",
+      "checked_at": "2026-12-28T02:58:08.063520Z",
+      "status": "live",
+      "sources": [
+        {
+          "kind": "provider",
+          "provider": "livetv",
+          "id": "3111038",
+          "event_id": "806982800",
+          "channel": "269470",
+          "type": "tvope",
+          "title": "LiveTV · tvope · iframe",
+          "requires_bridge": true,
+          "verified": false
+        },
+        {
+          "kind": "provider",
+          "provider": "livetv",
+          "id": "3103317",
+          "event_id": "806982800",
+          "channel": "272104",
+          "type": "tvope",
+          "title": "LiveTV · tvope · iframe",
+          "requires_bridge": true,
+          "verified": false
+        },
+        {
+          "kind": "provider",
+          "provider": "livetv",
+          "id": "3099459",
+          "event_id": "806982800",
+          "channel": "268817",
+          "type": "tvope",
+          "title": "LiveTV · tvope · iframe",
+          "requires_bridge": true,
+          "verified": false
+        },
+        {
+          "kind": "provider",
+          "provider": "livetv",
+          "id": "3095502",
+          "event_id": "806982800",
+          "channel": "268940",
+          "type": "tvope",
+          "title": "LiveTV · tvope · iframe",
+          "requires_bridge": true,
+          "verified": false
+        },
+        {
+          "kind": "provider",
+          "provider": "livetv",
+          "id": "3096786",
+          "event_id": "806982800",
+          "channel": "269782",
+          "type": "tvope",
+          "title": "LiveTV · tvope · iframe",
+          "requires_bridge": true,
+          "verified": false
+        },
+        {
+          "kind": "provider",
+          "provider": "livetv",
+          "id": "3106632",
+          "event_id": "806982800",
+          "channel": "270198",
+          "type": "tvope",
+          "title": "LiveTV · tvope · iframe",
+          "requires_bridge": true,
+          "verified": false
+        },
+        {
+          "kind": "acestream",
+          "provider": "livetv",
+          "id": "36cad67fed5a739757a9db844a551aa845a8d51b",
+          "event_id": "806982800",
+          "title": "LiveTV · AceStream",
+          "requires_bridge": true,
+          "verified": false
+        },
+        {
+          "kind": "acestream",
+          "provider": "livetv",
+          "id": "bba1905fcd1c4975aec544047bf8e4cd23ce3fe0",
+          "event_id": "806982800",
+          "title": "LiveTV · AceStream",
+          "requires_bridge": true,
+          "verified": false
+        },
+        {
+          "kind": "acestream",
+          "provider": "livetv",
+          "id": "eab7aeef0218ce8b0752e596e4792b69eda4df5e",
+          "event_id": "806982800",
+          "title": "LiveTV · AceStream",
+          "requires_bridge": true,
+          "verified": false
+        }
+      ],
+      "home": "Даллас Ковбойс",
+      "away": "Джексонвілл Джагуарс",
+      "home_key": "далласковбоис",
+      "away_key": "джексонвіллджагуарс"
+    },
+    {
+      "id": "livetv:781973031",
+      "title": "Вестерн Сідней – Канберра Юнайтед",
+      "url": "https://livetv.sx/ua/eventinfo/781973031_vestern_sidney_uonderers_kanberra_ynayted/",
+      "sport": "football",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-28T06:00:00Z",
+      "ends_at": "2026-12-28T07:50:00Z",
+      "checked_at": "2026-12-28T02:58:07.851732Z",
+      "status": "scheduled",
+      "sources": [],
+      "home": "Вестерн Сідней",
+      "away": "Канберра Юнайтед",
+      "home_key": "вестернсіднеи",
+      "away_key": "канберраюнаитед"
+    },
+    {
+      "id": "livetv:782208691",
+      "title": "Сідней – Макартур",
+      "url": "https://livetv.sx/ua/eventinfo/782208691_sidney_makartur/",
+      "sport": "football",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-28T08:00:00Z",
+      "ends_at": "2026-12-28T09:50:00Z",
+      "checked_at": "2026-12-28T02:58:08.126662Z",
+      "status": "scheduled",
+      "sources": [],
+      "home": "Сідней",
+      "away": "Макартур",
+      "home_key": "сіднеи",
+      "away_key": "макартур"
+    },
+    {
+      "id": "livetv:818855318",
+      "title": "ПАР – Англія",
+      "url": "https://livetv.sx/ua/eventinfo/818855318_yar_anglia/",
+      "sport": "football",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-28T08:00:00Z",
+      "ends_at": "2026-12-28T18:00:00Z",
+      "checked_at": "2026-12-28T02:58:07.778283Z",
+      "status": "scheduled",
+      "sources": [],
+      "home": "ПАР",
+      "away": "Англія",
+      "home_key": "пар",
+      "away_key": "англія"
+    },
+    {
+      "id": "livetv:808296648",
+      "title": "Найтс – Тітанз",
+      "url": "https://livetv.sx/ua/eventinfo/808296648_knights_titans/",
+      "sport": "football",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-28T08:00:00Z",
+      "ends_at": "2026-12-28T18:00:00Z",
+      "checked_at": "2026-12-28T02:58:08.852795Z",
+      "status": "scheduled",
+      "sources": [],
+      "home": "Найтс",
+      "away": "Тітанз",
+      "home_key": "наитс",
+      "away_key": "тітанз"
+    },
+    {
+      "id": "livetv:808296649",
+      "title": "Північно-Захід – Долфінз",
+      "url": "https://livetv.sx/ua/eventinfo/808296649_north_west_dolphins/",
+      "sport": "football",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-28T08:00:00Z",
+      "ends_at": "2026-12-28T18:00:00Z",
+      "checked_at": "2026-12-28T02:58:09.102568Z",
+      "status": "scheduled",
+      "sources": [],
+      "home": "Північно-Захід",
+      "away": "Долфінз",
+      "home_key": "північнозахід",
+      "away_key": "долфінз"
+    },
+    {
+      "id": "livetv:808296650",
+      "title": "Рокс – Вестерн Провінс",
+      "url": "https://livetv.sx/ua/eventinfo/808296650_rocks_western_province/",
+      "sport": "football",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-28T08:00:00Z",
+      "ends_at": "2026-12-28T18:00:00Z",
+      "checked_at": "2026-12-28T02:58:09.265552Z",
+      "status": "scheduled",
+      "sources": [],
+      "home": "Рокс",
+      "away": "Вестерн Провінс",
+      "home_key": "рокс",
+      "away_key": "вестернпровінс"
+    },
+    {
+      "id": "livetv:815510005",
+      "title": "Брисбен Хіт – Аделаїда Страйкерс",
+      "url": "https://livetv.sx/ua/eventinfo/815510005_brisben_hit_adelaida_straykers/",
+      "sport": "football",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-28T08:15:00Z",
+      "ends_at": "2026-12-28T18:15:00Z",
+      "checked_at": "2026-12-28T02:58:09.496110Z",
+      "status": "scheduled",
+      "sources": [],
+      "home": "Брисбен Хіт",
+      "away": "Аделаїда Страйкерс",
+      "home_key": "брисбенхіт",
+      "away_key": "аделаідастраикерс"
+    },
+    {
+      "id": "livetv:808153767",
+      "title": "Сокіл Київ – Кременчук",
+      "url": "https://livetv.sx/ua/eventinfo/808153767_sokil_kyiv_kremenchuk/",
+      "sport": "football",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-28T15:30:00Z",
+      "ends_at": "2026-12-28T17:40:00Z",
+      "checked_at": "2026-12-28T02:58:09.448222Z",
+      "status": "scheduled",
+      "sources": [],
+      "home": "Сокіл Київ",
+      "away": "Кременчук",
+      "home_key": "сокілкиів",
+      "away_key": "кременчук"
+    },
+    {
+      "id": "livetv:807791979",
+      "title": "Сокіл – Кременчук",
+      "url": "https://livetv.sx/ua/eventinfo/807791979_/",
+      "sport": "football",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-28T15:30:00Z",
+      "ends_at": "2026-12-28T17:40:00Z",
+      "checked_at": "2026-12-28T02:58:10.849584Z",
+      "status": "scheduled",
+      "sources": [],
+      "home": "Сокіл",
+      "away": "Кременчук",
+      "home_key": "сокіл",
+      "away_key": "кременчук"
+    },
+    {
+      "id": "livetv:780052491",
+      "title": "Al Mokawloon – Abu Qir Fertilizers",
+      "url": "https://livetv.sx/ua/eventinfo/780052491_erab_kontraktors_abu_kir_fertilayzers/",
+      "sport": "football",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-28T15:00:00Z",
+      "ends_at": "2026-12-28T16:50:00Z",
+      "checked_at": "2026-12-28T02:58:10.713378Z",
+      "status": "scheduled",
+      "sources": [],
+      "home": "Al Mokawloon",
+      "away": "Abu Qir Fertilizers",
+      "home_key": "almokawloon",
+      "away_key": "abuqirfertilizers"
+    },
+    {
+      "id": "livetv:780052492",
+      "title": "El Gouna – Ghazl El Mehalla",
+      "url": "https://livetv.sx/ua/eventinfo/780052492_el_guna_gazl_el_mahalla/",
+      "sport": "football",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-28T15:00:00Z",
+      "ends_at": "2026-12-28T16:50:00Z",
+      "checked_at": "2026-12-28T02:58:10.965053Z",
+      "status": "scheduled",
+      "sources": [],
+      "home": "El Gouna",
+      "away": "Ghazl El Mehalla",
+      "home_key": "elgouna",
+      "away_key": "ghazlelmehalla"
+    },
     {
       "id": "livetv:783328257",
       "title": "Maritimo – Braga",
@@ -3074,7 +4256,7 @@
       "p2p": [],
       "kickoff": "2026-12-28T18:00:00Z",
       "ends_at": "2026-12-28T19:50:00Z",
-      "checked_at": "2026-12-27T23:16:00.154607Z",
+      "checked_at": "2026-12-28T02:58:11.189004Z",
       "status": "scheduled",
       "sources": [],
       "home": "Maritimo",
@@ -3094,7 +4276,7 @@
       "p2p": [],
       "kickoff": "2026-12-28T18:00:00Z",
       "ends_at": "2026-12-28T19:50:00Z",
-      "checked_at": "2026-12-27T23:15:59.845521Z",
+      "checked_at": "2026-12-28T02:58:11.248455Z",
       "status": "scheduled",
       "sources": [],
       "home": "El Qanah",
@@ -3114,7 +4296,7 @@
       "p2p": [],
       "kickoff": "2026-12-28T18:00:00Z",
       "ends_at": "2026-12-28T19:50:00Z",
-      "checked_at": "2026-12-27T23:16:00.080497Z",
+      "checked_at": "2026-12-28T02:58:12.372822Z",
       "status": "scheduled",
       "sources": [],
       "home": "Al-Ahly Cairo",
@@ -3134,7 +4316,7 @@
       "p2p": [],
       "kickoff": "2026-12-28T18:45:00Z",
       "ends_at": "2026-12-28T20:35:00Z",
-      "checked_at": "2026-12-27T23:16:01.712340Z",
+      "checked_at": "2026-12-28T02:58:12.520368Z",
       "status": "scheduled",
       "sources": [],
       "home": "Gil Vicente",
@@ -3154,13 +4336,53 @@
       "p2p": [],
       "kickoff": "2026-12-28T20:45:00Z",
       "ends_at": "2026-12-28T22:35:00Z",
-      "checked_at": "2026-12-27T23:16:01.630655Z",
+      "checked_at": "2026-12-28T02:58:12.991118Z",
       "status": "scheduled",
       "sources": [],
       "home": "Porto",
       "away": "Nacional",
       "home_key": "porto",
       "away_key": "nacional"
+    },
+    {
+      "id": "livetv:808170048",
+      "title": "East Bengal (W) – Kickstart (W)",
+      "url": "https://livetv.sx/ua/eventinfo/808170048_east_bengal_w_kickstart_w/",
+      "sport": "football",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-28T13:30:00Z",
+      "ends_at": "2026-12-28T15:20:00Z",
+      "checked_at": "2026-12-28T02:58:12.643215Z",
+      "status": "scheduled",
+      "sources": [],
+      "home": "East Bengal (W)",
+      "away": "Kickstart (W)",
+      "home_key": "eastbengalw",
+      "away_key": "kickstartw"
+    },
+    {
+      "id": "livetv:783046973",
+      "title": "Newroz – Erbil",
+      "url": "https://livetv.sx/ua/eventinfo/783046973_nevroz_erbil/",
+      "sport": "football",
+      "provider": "livetv",
+      "playable": false,
+      "competition": "",
+      "players": [],
+      "p2p": [],
+      "kickoff": "2026-12-28T15:00:00Z",
+      "ends_at": "2026-12-28T16:50:00Z",
+      "checked_at": "2026-12-28T02:58:12.687759Z",
+      "status": "scheduled",
+      "sources": [],
+      "home": "Newroz",
+      "away": "Erbil",
+      "home_key": "newroz",
+      "away_key": "erbil"
     },
     {
       "id": "livetv:784704763",
@@ -3174,7 +4396,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T05:15:00Z",
       "ends_at": "2026-12-29T07:05:00Z",
-      "checked_at": "2026-12-27T23:16:01.458936Z",
+      "checked_at": "2026-12-28T02:58:13.701266Z",
       "status": "scheduled",
       "sources": [],
       "home": "Melbourne Victory",
@@ -3194,7 +4416,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T08:45:00Z",
       "ends_at": "2026-12-29T10:35:00Z",
-      "checked_at": "2026-12-27T23:16:01.534771Z",
+      "checked_at": "2026-12-28T02:58:14.025353Z",
       "status": "scheduled",
       "sources": [],
       "home": "Melbourne Victory",
@@ -3214,7 +4436,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T12:00:00Z",
       "ends_at": "2026-12-29T13:50:00Z",
-      "checked_at": "2026-12-27T23:16:01.234208Z",
+      "checked_at": "2026-12-28T02:58:13.972492Z",
       "status": "scheduled",
       "sources": [],
       "home": "Kheybar Khorramabad",
@@ -3234,7 +4456,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T12:55:00Z",
       "ends_at": "2026-12-29T14:45:00Z",
-      "checked_at": "2026-12-27T23:16:03.050806Z",
+      "checked_at": "2026-12-28T02:58:14.416709Z",
       "status": "scheduled",
       "sources": [],
       "home": "Sharjah",
@@ -3254,7 +4476,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T12:55:00Z",
       "ends_at": "2026-12-29T14:45:00Z",
-      "checked_at": "2026-12-27T23:16:02.976473Z",
+      "checked_at": "2026-12-28T02:58:14.493319Z",
       "status": "scheduled",
       "sources": [],
       "home": "United",
@@ -3274,7 +4496,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T13:00:00Z",
       "ends_at": "2026-12-29T14:50:00Z",
-      "checked_at": "2026-12-27T23:16:03.185932Z",
+      "checked_at": "2026-12-28T02:58:15.297057Z",
       "status": "scheduled",
       "sources": [],
       "home": "Al-Arabi Irbid",
@@ -3294,7 +4516,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T13:30:00Z",
       "ends_at": "2026-12-29T15:20:00Z",
-      "checked_at": "2026-12-27T23:16:03.118280Z",
+      "checked_at": "2026-12-28T02:58:15.365506Z",
       "status": "scheduled",
       "sources": [],
       "home": "Garhwal United (W)",
@@ -3314,7 +4536,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T13:45:00Z",
       "ends_at": "2026-12-29T15:35:00Z",
-      "checked_at": "2026-12-27T23:16:03.250054Z",
+      "checked_at": "2026-12-28T02:58:15.430703Z",
       "status": "scheduled",
       "sources": [],
       "home": "Mes Shahr Babak",
@@ -3334,7 +4556,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T15:00:00Z",
       "ends_at": "2026-12-29T16:50:00Z",
-      "checked_at": "2026-12-27T23:16:04.221666Z",
+      "checked_at": "2026-12-28T02:58:15.779316Z",
       "status": "scheduled",
       "sources": [],
       "home": "Al-Talaba",
@@ -3354,7 +4576,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T15:00:00Z",
       "ends_at": "2026-12-29T16:50:00Z",
-      "checked_at": "2026-12-27T23:16:04.613034Z",
+      "checked_at": "2026-12-28T02:58:16.181058Z",
       "status": "scheduled",
       "sources": [],
       "home": "Wadi Degla",
@@ -3374,7 +4596,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T15:00:00Z",
       "ends_at": "2026-12-29T16:50:00Z",
-      "checked_at": "2026-12-27T23:16:04.761195Z",
+      "checked_at": "2026-12-28T02:58:17.023260Z",
       "status": "scheduled",
       "sources": [],
       "home": "El Geish",
@@ -3394,7 +4616,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T15:45:00Z",
       "ends_at": "2026-12-29T17:35:00Z",
-      "checked_at": "2026-12-27T23:16:04.540011Z",
+      "checked_at": "2026-12-28T02:58:16.839304Z",
       "status": "scheduled",
       "sources": [],
       "home": "Al Ain",
@@ -3414,7 +4636,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T16:00:00Z",
       "ends_at": "2026-12-29T17:50:00Z",
-      "checked_at": "2026-12-27T23:16:04.684725Z",
+      "checked_at": "2026-12-28T02:58:16.895555Z",
       "status": "scheduled",
       "sources": [],
       "home": "Al-Wehdat",
@@ -3434,7 +4656,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T17:30:00Z",
       "ends_at": "2026-12-29T19:20:00Z",
-      "checked_at": "2026-12-27T23:16:05.881641Z",
+      "checked_at": "2026-12-28T02:58:17.408254Z",
       "status": "scheduled",
       "sources": [],
       "home": "Kiryat Shmona",
@@ -3454,7 +4676,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T17:30:00Z",
       "ends_at": "2026-12-29T19:20:00Z",
-      "checked_at": "2026-12-27T23:16:05.992748Z",
+      "checked_at": "2026-12-28T02:58:17.808794Z",
       "status": "scheduled",
       "sources": [],
       "home": "Ironi Tiberias",
@@ -3474,7 +4696,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T17:45:00Z",
       "ends_at": "2026-12-29T19:35:00Z",
-      "checked_at": "2026-12-27T23:16:06.233152Z",
+      "checked_at": "2026-12-28T02:58:18.330538Z",
       "status": "scheduled",
       "sources": [],
       "home": "Hapoel Petah Tikva",
@@ -3494,7 +4716,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T18:00:00Z",
       "ends_at": "2026-12-29T19:50:00Z",
-      "checked_at": "2026-12-27T23:16:06.372263Z",
+      "checked_at": "2026-12-28T02:58:18.610220Z",
       "status": "scheduled",
       "sources": [],
       "home": "Modern Sport",
@@ -3514,7 +4736,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T18:00:00Z",
       "ends_at": "2026-12-29T19:50:00Z",
-      "checked_at": "2026-12-27T23:16:06.464233Z",
+      "checked_at": "2026-12-28T02:58:18.724709Z",
       "status": "scheduled",
       "sources": [],
       "home": "ZED",
@@ -3534,7 +4756,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T18:00:00Z",
       "ends_at": "2026-12-29T19:50:00Z",
-      "checked_at": "2026-12-27T23:16:07.388353Z",
+      "checked_at": "2026-12-28T02:58:19.128534Z",
       "status": "scheduled",
       "sources": [],
       "home": "Wrexham",
@@ -3554,7 +4776,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T18:00:00Z",
       "ends_at": "2026-12-29T19:50:00Z",
-      "checked_at": "2026-12-27T23:16:07.622906Z",
+      "checked_at": "2026-12-28T02:58:19.469700Z",
       "status": "scheduled",
       "sources": [],
       "home": "Beitar Jerusalem",
@@ -3574,7 +4796,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T18:00:00Z",
       "ends_at": "2026-12-29T19:50:00Z",
-      "checked_at": "2026-12-27T23:16:07.871152Z",
+      "checked_at": "2026-12-28T02:58:19.791645Z",
       "status": "scheduled",
       "sources": [],
       "home": "Penafiel",
@@ -3594,7 +4816,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T18:45:00Z",
       "ends_at": "2026-12-29T20:35:00Z",
-      "checked_at": "2026-12-27T23:16:07.944252Z",
+      "checked_at": "2026-12-28T02:58:20.051888Z",
       "status": "scheduled",
       "sources": [],
       "home": "Casa Pia",
@@ -3614,7 +4836,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:30:00Z",
       "ends_at": "2026-12-29T21:20:00Z",
-      "checked_at": "2026-12-27T23:16:08.096151Z",
+      "checked_at": "2026-12-28T02:58:20.437679Z",
       "status": "scheduled",
       "sources": [],
       "home": "Tottenham",
@@ -3634,7 +4856,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:30:00Z",
       "ends_at": "2026-12-29T21:20:00Z",
-      "checked_at": "2026-12-27T23:16:08.913577Z",
+      "checked_at": "2026-12-28T02:58:20.800792Z",
       "status": "scheduled",
       "sources": [],
       "home": "Hull City",
@@ -3654,7 +4876,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:09.572571Z",
+      "checked_at": "2026-12-28T02:58:21.151555Z",
       "status": "scheduled",
       "sources": [],
       "home": "Sheffield Wednesday",
@@ -3674,7 +4896,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:09.490053Z",
+      "checked_at": "2026-12-28T02:58:21.491259Z",
       "status": "scheduled",
       "sources": [],
       "home": "Plymouth Argyle",
@@ -3694,7 +4916,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:09.690220Z",
+      "checked_at": "2026-12-28T02:58:21.786475Z",
       "status": "scheduled",
       "sources": [],
       "home": "Leyton Orient",
@@ -3714,7 +4936,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:09.784124Z",
+      "checked_at": "2026-12-28T02:58:22.139144Z",
       "status": "scheduled",
       "sources": [],
       "home": "Cambridge Utd",
@@ -3734,7 +4956,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:10.465721Z",
+      "checked_at": "2026-12-28T02:58:22.499761Z",
       "status": "scheduled",
       "sources": [],
       "home": "Bromley",
@@ -3754,7 +4976,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:11.017065Z",
+      "checked_at": "2026-12-28T02:58:22.779707Z",
       "status": "scheduled",
       "sources": [],
       "home": "Blackpool",
@@ -3774,7 +4996,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:11.202651Z",
+      "checked_at": "2026-12-28T02:58:23.202064Z",
       "status": "scheduled",
       "sources": [],
       "home": "Barnsley",
@@ -3794,7 +5016,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:11.351236Z",
+      "checked_at": "2026-12-28T02:58:23.469055Z",
       "status": "scheduled",
       "sources": [],
       "home": "AFC Wimbledon",
@@ -3814,7 +5036,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:11.505169Z",
+      "checked_at": "2026-12-28T02:58:23.894847Z",
       "status": "scheduled",
       "sources": [],
       "home": "Wycombe",
@@ -3834,7 +5056,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:12.008375Z",
+      "checked_at": "2026-12-28T02:58:24.214352Z",
       "status": "scheduled",
       "sources": [],
       "home": "Wigan Athletic",
@@ -3854,7 +5076,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:12.655247Z",
+      "checked_at": "2026-12-28T02:58:24.507757Z",
       "status": "scheduled",
       "sources": [],
       "home": "Stockport",
@@ -3874,7 +5096,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:13.075234Z",
+      "checked_at": "2026-12-28T02:58:24.927439Z",
       "status": "scheduled",
       "sources": [],
       "home": "Grimsby Town",
@@ -3894,7 +5116,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:13.153962Z",
+      "checked_at": "2026-12-28T02:58:25.137557Z",
       "status": "scheduled",
       "sources": [],
       "home": "Gillingham",
@@ -3914,7 +5136,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:13.303913Z",
+      "checked_at": "2026-12-28T02:58:25.614898Z",
       "status": "scheduled",
       "sources": [],
       "home": "Crewe Alexandra",
@@ -3934,7 +5156,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:13.561929Z",
+      "checked_at": "2026-12-28T02:58:25.939853Z",
       "status": "scheduled",
       "sources": [],
       "home": "Colchester Utd",
@@ -3954,7 +5176,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:14.274401Z",
+      "checked_at": "2026-12-28T02:58:26.192517Z",
       "status": "scheduled",
       "sources": [],
       "home": "Accrington Stanley",
@@ -3974,7 +5196,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:14.609533Z",
+      "checked_at": "2026-12-28T02:58:26.690216Z",
       "status": "scheduled",
       "sources": [],
       "home": "York City",
@@ -3994,7 +5216,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:14.832082Z",
+      "checked_at": "2026-12-28T02:58:26.854259Z",
       "status": "scheduled",
       "sources": [],
       "home": "Walsall",
@@ -4014,7 +5236,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:15.203464Z",
+      "checked_at": "2026-12-28T02:58:27.313446Z",
       "status": "scheduled",
       "sources": [],
       "home": "Swindon",
@@ -4034,7 +5256,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:15.119339Z",
+      "checked_at": "2026-12-28T02:58:27.678572Z",
       "status": "scheduled",
       "sources": [],
       "home": "Rochdale",
@@ -4054,7 +5276,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:15.974211Z",
+      "checked_at": "2026-12-28T02:58:27.917566Z",
       "status": "scheduled",
       "sources": [],
       "home": "Port Vale",
@@ -4074,7 +5296,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:16.316853Z",
+      "checked_at": "2026-12-28T02:58:28.407496Z",
       "status": "scheduled",
       "sources": [],
       "home": "Northampton Town",
@@ -4094,7 +5316,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:16.474073Z",
+      "checked_at": "2026-12-28T02:58:28.528755Z",
       "status": "scheduled",
       "sources": [],
       "home": "Newport County",
@@ -4114,7 +5336,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:16.795233Z",
+      "checked_at": "2026-12-28T02:58:29.061363Z",
       "status": "scheduled",
       "sources": [],
       "home": "West Bromwich Albion",
@@ -4134,7 +5356,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:16.875683Z",
+      "checked_at": "2026-12-28T02:58:29.399798Z",
       "status": "scheduled",
       "sources": [],
       "home": "Watford",
@@ -4154,7 +5376,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:17.644272Z",
+      "checked_at": "2026-12-28T02:58:29.608494Z",
       "status": "scheduled",
       "sources": [],
       "home": "Swansea City",
@@ -4174,7 +5396,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:18.159468Z",
+      "checked_at": "2026-12-28T02:58:30.135947Z",
       "status": "scheduled",
       "sources": [],
       "home": "Norwich City",
@@ -4194,7 +5416,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:18.050828Z",
+      "checked_at": "2026-12-28T02:58:30.197724Z",
       "status": "scheduled",
       "sources": [],
       "home": "Millwall",
@@ -4214,7 +5436,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:18.453593Z",
+      "checked_at": "2026-12-28T02:58:30.722082Z",
       "status": "scheduled",
       "sources": [],
       "home": "Middlesbrough",
@@ -4234,7 +5456,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:18.610081Z",
+      "checked_at": "2026-12-28T02:58:31.068924Z",
       "status": "scheduled",
       "sources": [],
       "home": "Derby County",
@@ -4254,7 +5476,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:19.344284Z",
+      "checked_at": "2026-12-28T02:58:31.306616Z",
       "status": "scheduled",
       "sources": [],
       "home": "Burnley",
@@ -4274,7 +5496,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T19:45:00Z",
       "ends_at": "2026-12-29T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:19.753535Z",
+      "checked_at": "2026-12-28T02:58:31.840412Z",
       "status": "scheduled",
       "sources": [],
       "home": "Bristol City",
@@ -4294,7 +5516,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T20:00:00Z",
       "ends_at": "2026-12-29T21:50:00Z",
-      "checked_at": "2026-12-27T23:16:19.837211Z",
+      "checked_at": "2026-12-28T02:58:31.901775Z",
       "status": "scheduled",
       "sources": [],
       "home": "Reading",
@@ -4314,7 +5536,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T20:00:00Z",
       "ends_at": "2026-12-29T21:50:00Z",
-      "checked_at": "2026-12-27T23:16:20.357703Z",
+      "checked_at": "2026-12-28T02:58:32.399618Z",
       "status": "scheduled",
       "sources": [],
       "home": "Birmingham City",
@@ -4334,7 +5556,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T20:15:00Z",
       "ends_at": "2026-12-29T22:05:00Z",
-      "checked_at": "2026-12-27T23:16:20.120933Z",
+      "checked_at": "2026-12-28T02:58:32.524918Z",
       "status": "scheduled",
       "sources": [],
       "home": "Everton",
@@ -4354,7 +5576,7 @@
       "p2p": [],
       "kickoff": "2026-12-29T20:15:00Z",
       "ends_at": "2026-12-29T22:05:00Z",
-      "checked_at": "2026-12-27T23:16:21.014998Z",
+      "checked_at": "2026-12-28T02:58:33.006169Z",
       "status": "scheduled",
       "sources": [],
       "home": "Southampton",
@@ -4374,556 +5596,13 @@
       "p2p": [],
       "kickoff": "2026-12-29T20:45:00Z",
       "ends_at": "2026-12-29T22:35:00Z",
-      "checked_at": "2026-12-27T23:16:00.006526Z",
+      "checked_at": "2026-12-28T02:58:04.699923Z",
       "status": "scheduled",
       "sources": [],
       "home": "Benfica",
       "away": "Sporting",
       "home_key": "benfica",
       "away_key": "sporting"
-    },
-    {
-      "id": "livetv:787687715",
-      "title": "Brisbane Roar – Perth Glory",
-      "url": "https://livetv.sx/ua/eventinfo/787687715_brisben_roar_pert_glori/",
-      "sport": "football",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T05:50:00Z",
-      "ends_at": "2026-12-30T07:40:00Z",
-      "checked_at": "2026-12-27T23:16:21.092632Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Brisbane Roar",
-      "away": "Perth Glory",
-      "home_key": "brisbaneroar",
-      "away_key": "perthglory"
-    },
-    {
-      "id": "livetv:788020532",
-      "title": "Brisbane Roar – Perth Glory",
-      "url": "https://livetv.sx/ua/eventinfo/788020532_brisben_roar_pert_glori/",
-      "sport": "football",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T08:40:00Z",
-      "ends_at": "2026-12-30T10:30:00Z",
-      "checked_at": "2026-12-27T23:16:21.295377Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Brisbane Roar",
-      "away": "Perth Glory",
-      "home_key": "brisbaneroar",
-      "away_key": "perthglory"
-    },
-    {
-      "id": "livetv:811075476",
-      "title": "Al Wahda – Hatta",
-      "url": "https://livetv.sx/ua/eventinfo/811075476_al_vahda_hatta/",
-      "sport": "football",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T12:55:00Z",
-      "ends_at": "2026-12-30T14:45:00Z",
-      "checked_at": "2026-12-27T23:16:21.569217Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Al Wahda",
-      "away": "Hatta",
-      "home_key": "alwahda",
-      "away_key": "hatta"
-    },
-    {
-      "id": "livetv:811075477",
-      "title": "Shabab Al Ahli – Kalba",
-      "url": "https://livetv.sx/ua/eventinfo/811075477_shabab_al_ahli_al_ittihad_kalba/",
-      "sport": "football",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T12:55:00Z",
-      "ends_at": "2026-12-30T14:45:00Z",
-      "checked_at": "2026-12-27T23:16:21.819204Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Shabab Al Ahli",
-      "away": "Kalba",
-      "home_key": "shababalahli",
-      "away_key": "kalba"
-    },
-    {
-      "id": "livetv:788538234",
-      "title": "Al-Baqa`a – Shabab Al-Ordon",
-      "url": "https://livetv.sx/ua/eventinfo/788538234_al_bakaa_shabab_al_ordon/",
-      "sport": "football",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T13:00:00Z",
-      "ends_at": "2026-12-30T14:50:00Z",
-      "checked_at": "2026-12-27T23:16:22.606875Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Al-Baqa`a",
-      "away": "Shabab Al-Ordon",
-      "home_key": "albaqaa",
-      "away_key": "shababalordon"
-    },
-    {
-      "id": "livetv:783143151",
-      "title": "Al-Naft – Al-Zawraa",
-      "url": "https://livetv.sx/ua/eventinfo/783143151_al_naft_al_zavraa/",
-      "sport": "football",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T13:30:00Z",
-      "ends_at": "2026-12-30T15:20:00Z",
-      "checked_at": "2026-12-27T23:16:22.272325Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Al-Naft",
-      "away": "Al-Zawraa",
-      "home_key": "alnaft",
-      "away_key": "alzawraa"
-    },
-    {
-      "id": "livetv:783143152",
-      "title": "Al-Minaa – Al-Shorta",
-      "url": "https://livetv.sx/ua/eventinfo/783143152_al_minaa_al_shorta/",
-      "sport": "football",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T13:30:00Z",
-      "ends_at": "2026-12-30T15:20:00Z",
-      "checked_at": "2026-12-27T23:16:22.690016Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Al-Minaa",
-      "away": "Al-Shorta",
-      "home_key": "alminaa",
-      "away_key": "alshorta"
-    },
-    {
-      "id": "livetv:811075478",
-      "title": "Al Jazira – Bani Yas",
-      "url": "https://livetv.sx/ua/eventinfo/811075478_al_dzhazira_abu_dabi_bani_as/",
-      "sport": "football",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T15:45:00Z",
-      "ends_at": "2026-12-30T17:35:00Z",
-      "checked_at": "2026-12-27T23:16:22.996207Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Al Jazira",
-      "away": "Bani Yas",
-      "home_key": "aljazira",
-      "away_key": "baniyas"
-    },
-    {
-      "id": "livetv:783143149",
-      "title": "Newroz – Erbil",
-      "url": "https://livetv.sx/ua/eventinfo/783143149_navruz_erbil/",
-      "sport": "football",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T16:00:00Z",
-      "ends_at": "2026-12-30T17:50:00Z",
-      "checked_at": "2026-12-27T23:16:23.155400Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Newroz",
-      "away": "Erbil",
-      "home_key": "newroz",
-      "away_key": "erbil"
-    },
-    {
-      "id": "livetv:783143150",
-      "title": "Al-Quwa – Al Jolan",
-      "url": "https://livetv.sx/ua/eventinfo/783143150_al_kuva_al_dzholan/",
-      "sport": "football",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T16:00:00Z",
-      "ends_at": "2026-12-30T17:50:00Z",
-      "checked_at": "2026-12-27T23:16:23.616913Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Al-Quwa",
-      "away": "Al Jolan",
-      "home_key": "alquwa",
-      "away_key": "aljolan"
-    },
-    {
-      "id": "livetv:788921473",
-      "title": "Al-Faisaly Amman – Al-Salt",
-      "url": "https://livetv.sx/ua/eventinfo/788921473_al_faysali_amman_al_salt/",
-      "sport": "football",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T16:00:00Z",
-      "ends_at": "2026-12-30T17:50:00Z",
-      "checked_at": "2026-12-27T23:16:24.028430Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Al-Faisaly Amman",
-      "away": "Al-Salt",
-      "home_key": "alfaisalyamman",
-      "away_key": "alsalt"
-    },
-    {
-      "id": "livetv:788922033",
-      "title": "Widad Temara – Raja CA",
-      "url": "https://livetv.sx/ua/eventinfo/788922033_vidad_temara_radzha_kasablanka/",
-      "sport": "football",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T16:00:00Z",
-      "ends_at": "2026-12-30T17:50:00Z",
-      "checked_at": "2026-12-27T23:16:24.144865Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Widad Temara",
-      "away": "Raja CA",
-      "home_key": "widadtemara",
-      "away_key": "rajaca"
-    },
-    {
-      "id": "livetv:789149276",
-      "title": "Hapoel Haifa – Maccabi Netanya",
-      "url": "https://livetv.sx/ua/eventinfo/789149276_hapoel_hayfa_makkabi_netania/",
-      "sport": "football",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T17:45:00Z",
-      "ends_at": "2026-12-30T19:35:00Z",
-      "checked_at": "2026-12-27T23:16:24.624841Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Hapoel Haifa",
-      "away": "Maccabi Netanya",
-      "home_key": "hapoelhaifa",
-      "away_key": "maccabinetanya"
-    },
-    {
-      "id": "livetv:789181480",
-      "title": "Hapoel Ramat Gan – Hapoel Tel Aviv",
-      "url": "https://livetv.sx/ua/eventinfo/789181480_hapoel_ramat_gan_hapoel_tel_aviv/",
-      "sport": "football",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T18:00:00Z",
-      "ends_at": "2026-12-30T19:50:00Z",
-      "checked_at": "2026-12-27T23:16:24.553719Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Hapoel Ramat Gan",
-      "away": "Hapoel Tel Aviv",
-      "home_key": "hapoelramatgan",
-      "away_key": "hapoeltelaviv"
-    },
-    {
-      "id": "livetv:789182079",
-      "title": "WAC – ASFAR",
-      "url": "https://livetv.sx/ua/eventinfo/789182079_vidad_kasablanka_asfar/",
-      "sport": "football",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T18:00:00Z",
-      "ends_at": "2026-12-30T19:50:00Z",
-      "checked_at": "2026-12-27T23:16:25.023773Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "WAC",
-      "away": "ASFAR",
-      "home_key": "wac",
-      "away_key": "asfar"
-    },
-    {
-      "id": "livetv:789182392",
-      "title": "Feirense – Tondela",
-      "url": "https://livetv.sx/ua/eventinfo/789182392_feyrense_tondela/",
-      "sport": "football",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T18:00:00Z",
-      "ends_at": "2026-12-30T19:50:00Z",
-      "checked_at": "2026-12-27T23:16:25.472016Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Feirense",
-      "away": "Tondela",
-      "home_key": "feirense",
-      "away_key": "tondela"
-    },
-    {
-      "id": "livetv:789182393",
-      "title": "Benfica B – Sporting B",
-      "url": "https://livetv.sx/ua/eventinfo/789182393_benfika_2_sporting_2/",
-      "sport": "football",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T18:00:00Z",
-      "ends_at": "2026-12-30T19:50:00Z",
-      "checked_at": "2026-12-27T23:15:59.927403Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Benfica B",
-      "away": "Sporting B",
-      "home_key": "benficab",
-      "away_key": "sportingb"
-    },
-    {
-      "id": "livetv:789250981",
-      "title": "Maccabi Tel Aviv – Hapoel Beer Sheva",
-      "url": "https://livetv.sx/ua/eventinfo/789250981_makkabi_tel_aviv_hapoel_beer_sheva/",
-      "sport": "football",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T18:30:00Z",
-      "ends_at": "2026-12-30T20:20:00Z",
-      "checked_at": "2026-12-27T23:16:25.823251Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Maccabi Tel Aviv",
-      "away": "Hapoel Beer Sheva",
-      "home_key": "maccabitelaviv",
-      "away_key": "hapoelbeersheva"
-    },
-    {
-      "id": "livetv:789385086",
-      "title": "Newcastle United – Nottingham Forest",
-      "url": "https://livetv.sx/ua/eventinfo/789385086_nykasl_ynayted_nottingem_forest/",
-      "sport": "football",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T19:30:00Z",
-      "ends_at": "2026-12-30T21:20:00Z",
-      "checked_at": "2026-12-27T23:16:26.169483Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Newcastle United",
-      "away": "Nottingham Forest",
-      "home_key": "newcastleunited",
-      "away_key": "nottinghamforest"
-    },
-    {
-      "id": "livetv:789385087",
-      "title": "Manchester Utd – Sunderland",
-      "url": "https://livetv.sx/ua/eventinfo/789385087_manchester_ynayted_sanderlend/",
-      "sport": "football",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T19:30:00Z",
-      "ends_at": "2026-12-30T21:20:00Z",
-      "checked_at": "2026-12-27T23:16:26.093686Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Manchester Utd",
-      "away": "Sunderland",
-      "home_key": "manchesterutd",
-      "away_key": "sunderland"
-    },
-    {
-      "id": "livetv:789385088",
-      "title": "Fulham – Arsenal",
-      "url": "https://livetv.sx/ua/eventinfo/789385088_fulhem_arsenal/",
-      "sport": "football",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T19:30:00Z",
-      "ends_at": "2026-12-30T21:20:00Z",
-      "checked_at": "2026-12-27T23:16:26.580016Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Fulham",
-      "away": "Arsenal",
-      "home_key": "fulham",
-      "away_key": "arsenal"
-    },
-    {
-      "id": "livetv:789385089",
-      "title": "Crystal Palace – Bournemouth",
-      "url": "https://livetv.sx/ua/eventinfo/789385089_kristal_pelas_bornmut/",
-      "sport": "football",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T19:30:00Z",
-      "ends_at": "2026-12-30T21:20:00Z",
-      "checked_at": "2026-12-27T23:16:27.122050Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Crystal Palace",
-      "away": "Bournemouth",
-      "home_key": "crystalpalace",
-      "away_key": "bournemouth"
-    },
-    {
-      "id": "livetv:789385090",
-      "title": "Coventry City – Brentford",
-      "url": "https://livetv.sx/ua/eventinfo/789385090_koventri_siti_brentford/",
-      "sport": "football",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T19:30:00Z",
-      "ends_at": "2026-12-30T21:20:00Z",
-      "checked_at": "2026-12-27T23:16:27.328020Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "Coventry City",
-      "away": "Brentford",
-      "home_key": "coventrycity",
-      "away_key": "brentford"
-    },
-    {
-      "id": "livetv:789417429",
-      "title": "St Johnstone – Hearts",
-      "url": "https://livetv.sx/ua/eventinfo/789417429_sent_dzhonston_hart_of_midlotian/",
-      "sport": "football",
-      "provider": "livetv",
-      "playable": false,
-      "competition": "",
-      "players": [],
-      "p2p": [],
-      "kickoff": "2026-12-30T19:45:00Z",
-      "ends_at": "2026-12-30T21:35:00Z",
-      "checked_at": "2026-12-27T23:16:27.565695Z",
-      "status": "scheduled",
-      "sources": [],
-      "home": "St Johnstone",
-      "away": "Hearts",
-      "home_key": "stjohnstone",
-      "away_key": "hearts"
-    },
-    {
-      "id": "ppv:34268",
-      "provider": "ppv",
-      "title": "NFL RedZone",
-      "sport": "american_football",
-      "competition": "NFL",
-      "kickoff": "2026-12-27T18:00:00Z",
-      "ends_at": "2026-12-28T01:00:00Z",
-      "sources": [
-        {
-          "provider": "ppv",
-          "kind": "provider",
-          "id": "34268",
-          "title": "PPV · HD | NFL RedZone",
-          "requires_bridge": true,
-          "verified": false
-        }
-      ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
-      "status": "live"
-    },
-    {
-      "id": "ppv:34081",
-      "provider": "ppv",
-      "title": "Tennessee Titans at Las Vegas Raiders",
-      "sport": "american_football",
-      "competition": "NFL",
-      "kickoff": "2026-12-27T21:05:00Z",
-      "ends_at": "2026-12-28T01:05:00Z",
-      "sources": [
-        {
-          "provider": "ppv",
-          "kind": "provider",
-          "id": "34081",
-          "title": "PPV · HD | Fox",
-          "requires_bridge": true,
-          "verified": false
-        }
-      ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
-      "status": "live"
-    },
-    {
-      "id": "ppv:34082",
-      "provider": "ppv",
-      "title": "San Francisco 49ers at Kansas City Chiefs",
-      "sport": "american_football",
-      "competition": "NFL",
-      "kickoff": "2026-12-27T21:25:00Z",
-      "ends_at": "2026-12-28T01:25:00Z",
-      "sources": [
-        {
-          "provider": "ppv",
-          "kind": "provider",
-          "id": "34082",
-          "title": "PPV · HD | CBS",
-          "requires_bridge": true,
-          "verified": false
-        }
-      ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
-      "status": "live"
     },
     {
       "id": "ppv:34083",
@@ -4943,8 +5622,8 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
-      "status": "scheduled"
+      "checked_at": "2026-12-28T02:57:58.141964Z",
+      "status": "live"
     },
     {
       "id": "ppv:33766",
@@ -4964,7 +5643,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "status": "scheduled"
     },
     {
@@ -4985,7 +5664,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "status": "scheduled"
     },
     {
@@ -5006,7 +5685,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "status": "scheduled"
     },
     {
@@ -5027,7 +5706,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "status": "scheduled"
     },
     {
@@ -5048,158 +5727,8 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "status": "scheduled"
-    },
-    {
-      "id": "ppv:34212",
-      "provider": "ppv",
-      "title": "Oklahoma City Thunder vs. Houston Rockets",
-      "sport": "basketball",
-      "competition": "NBA",
-      "kickoff": "2026-12-27T20:30:00Z",
-      "ends_at": "2026-12-27T23:30:00Z",
-      "sources": [
-        {
-          "provider": "ppv",
-          "kind": "provider",
-          "id": "34212",
-          "title": "PPV · HD | Home",
-          "requires_bridge": true,
-          "verified": false
-        }
-      ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
-      "status": "live",
-      "home": "Oklahoma City Thunder",
-      "away": "Houston Rockets",
-      "home_key": "oklahomacitythunder",
-      "away_key": "houstonrockets"
-    },
-    {
-      "id": "ppv:34214",
-      "provider": "ppv",
-      "title": "Washington Wizards vs. Cleveland Cavaliers",
-      "sport": "basketball",
-      "competition": "NBA",
-      "kickoff": "2026-12-27T23:00:00Z",
-      "ends_at": "2026-12-28T02:00:00Z",
-      "sources": [
-        {
-          "provider": "ppv",
-          "kind": "provider",
-          "id": "34214",
-          "title": "PPV · HD | Home",
-          "requires_bridge": true,
-          "verified": false
-        }
-      ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
-      "status": "live",
-      "home": "Washington Wizards",
-      "away": "Cleveland Cavaliers",
-      "home_key": "washingtonwizards",
-      "away_key": "clevelandcavaliers"
-    },
-    {
-      "id": "ppv:34216",
-      "provider": "ppv",
-      "title": "Charlotte Hornets vs. Miami Heat",
-      "sport": "basketball",
-      "competition": "NBA",
-      "kickoff": "2026-12-27T23:00:00Z",
-      "ends_at": "2026-12-28T02:00:00Z",
-      "sources": [
-        {
-          "provider": "ppv",
-          "kind": "provider",
-          "id": "34216",
-          "title": "PPV · HD | Home",
-          "requires_bridge": true,
-          "verified": false
-        }
-      ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
-      "status": "live",
-      "home": "Charlotte Hornets",
-      "away": "Miami Heat",
-      "home_key": "charlottehornets",
-      "away_key": "miamiheat"
-    },
-    {
-      "id": "ppv:34218",
-      "provider": "ppv",
-      "title": "Brooklyn Nets vs. New York Knicks",
-      "sport": "basketball",
-      "competition": "NBA",
-      "kickoff": "2026-12-27T23:00:00Z",
-      "ends_at": "2026-12-28T02:00:00Z",
-      "sources": [
-        {
-          "provider": "ppv",
-          "kind": "provider",
-          "id": "34218",
-          "title": "PPV · HD | Home",
-          "requires_bridge": true,
-          "verified": false
-        }
-      ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
-      "status": "live",
-      "home": "Brooklyn Nets",
-      "away": "New York Knicks",
-      "home_key": "brooklynnets",
-      "away_key": "newyorkknicks"
-    },
-    {
-      "id": "ppv:34220",
-      "provider": "ppv",
-      "title": "Milwaukee Bucks vs. Orlando Magic",
-      "sport": "basketball",
-      "competition": "NBA",
-      "kickoff": "2026-12-27T23:00:00Z",
-      "ends_at": "2026-12-28T02:00:00Z",
-      "sources": [
-        {
-          "provider": "ppv",
-          "kind": "provider",
-          "id": "34220",
-          "title": "PPV · HD | Home",
-          "requires_bridge": true,
-          "verified": false
-        }
-      ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
-      "status": "live",
-      "home": "Milwaukee Bucks",
-      "away": "Orlando Magic",
-      "home_key": "milwaukeebucks",
-      "away_key": "orlandomagic"
-    },
-    {
-      "id": "ppv:34222",
-      "provider": "ppv",
-      "title": "Utah Jazz vs. Sacramento Kings",
-      "sport": "basketball",
-      "competition": "NBA",
-      "kickoff": "2026-12-27T23:00:00Z",
-      "ends_at": "2026-12-28T02:00:00Z",
-      "sources": [
-        {
-          "provider": "ppv",
-          "kind": "provider",
-          "id": "34222",
-          "title": "PPV · HD | Home",
-          "requires_bridge": true,
-          "verified": false
-        }
-      ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
-      "status": "live",
-      "home": "Utah Jazz",
-      "away": "Sacramento Kings",
-      "home_key": "utahjazz",
-      "away_key": "sacramentokings"
     },
     {
       "id": "ppv:34224",
@@ -5219,8 +5748,8 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
-      "status": "scheduled",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
+      "status": "live",
       "home": "Portland Trail Blazers",
       "away": "Detroit Pistons",
       "home_key": "portlandtrailblazers",
@@ -5244,8 +5773,8 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
-      "status": "scheduled",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
+      "status": "live",
       "home": "Atlanta Hawks",
       "away": "San Antonio Spurs",
       "home_key": "atlantahawks",
@@ -5269,8 +5798,8 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
-      "status": "scheduled",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
+      "status": "live",
       "home": "Indiana Pacers",
       "away": "Denver Nuggets",
       "home_key": "indianapacers",
@@ -5294,8 +5823,8 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
-      "status": "scheduled",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
+      "status": "live",
       "home": "Minnesota Timberwolves",
       "away": "Golden State Warriors",
       "home_key": "minnesotatimberwolves",
@@ -5319,8 +5848,8 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
-      "status": "scheduled",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
+      "status": "live",
       "home": "Philadelphia 76ers",
       "away": "LA Clippers",
       "home_key": "philadelphia76ers",
@@ -5344,8 +5873,8 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
-      "status": "scheduled",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
+      "status": "live",
       "home": "Memphis Grizzlies",
       "away": "Los Angeles Lakers",
       "home_key": "memphisgrizzlies",
@@ -5369,7 +5898,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "status": "scheduled"
     },
     {
@@ -5390,7 +5919,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "status": "scheduled"
     },
     {
@@ -5411,7 +5940,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "status": "scheduled",
       "home": "New Orleans Pelicans",
       "away": "Toronto Raptors",
@@ -5436,7 +5965,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "status": "scheduled"
     },
     {
@@ -5457,7 +5986,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "status": "scheduled",
       "home": "Cleveland Cavaliers",
       "away": "Boston Celtics",
@@ -5482,7 +6011,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "status": "scheduled"
     },
     {
@@ -5503,7 +6032,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "status": "scheduled",
       "home": "Golden State Warriors",
       "away": "Phoenix Suns",
@@ -5528,7 +6057,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "status": "scheduled"
     },
     {
@@ -5549,37 +6078,12 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "status": "scheduled",
       "home": "Minnesota Timberwolves",
       "away": "Denver Nuggets",
       "home_key": "minnesotatimberwolves",
       "away_key": "denvernuggets"
-    },
-    {
-      "id": "ppv:34169",
-      "provider": "ppv",
-      "title": "2026/27 World Championships | Day 14 - Evening Session",
-      "sport": "other",
-      "competition": "Darts",
-      "kickoff": "2026-12-27T19:00:00Z",
-      "ends_at": "2026-12-28T00:00:00Z",
-      "sources": [
-        {
-          "provider": "ppv",
-          "kind": "provider",
-          "id": "34169",
-          "title": "PPV · HD | PDC TV",
-          "requires_bridge": true,
-          "verified": false
-        }
-      ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
-      "status": "live",
-      "home": "2026/27 World Championships | Day 14",
-      "away": "Evening Session",
-      "home_key": "202627worldchampionshipsday14",
-      "away_key": "eveningsession"
     },
     {
       "id": "ppv:34170",
@@ -5599,7 +6103,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "status": "scheduled",
       "home": "2026/27 World Championships | Day 15",
       "away": "Morning Session",
@@ -5624,7 +6128,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "status": "scheduled",
       "home": "2026/27 World Championships | Day 15",
       "away": "Evening Session",
@@ -5649,7 +6153,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "status": "scheduled",
       "home": "2026/27 World Championships | Day 16",
       "away": "Morning Session",
@@ -5674,62 +6178,12 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "status": "scheduled",
       "home": "2026/27 World Championships | Day 16",
       "away": "Evening Session",
       "home_key": "202627worldchampionshipsday16",
       "away_key": "eveningsession"
-    },
-    {
-      "id": "ppv:34243",
-      "provider": "ppv",
-      "title": "New York Rangers vs. St. Louis Blues",
-      "sport": "hockey",
-      "competition": "NHL",
-      "kickoff": "2026-12-27T22:00:00Z",
-      "ends_at": "2026-12-28T01:00:00Z",
-      "sources": [
-        {
-          "provider": "ppv",
-          "kind": "provider",
-          "id": "34243",
-          "title": "PPV · HD | Blues App",
-          "requires_bridge": true,
-          "verified": false
-        }
-      ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
-      "status": "live",
-      "home": "New York Rangers",
-      "away": "St. Louis Blues",
-      "home_key": "newyorkrangers",
-      "away_key": "stlouisblues"
-    },
-    {
-      "id": "ppv:34244",
-      "provider": "ppv",
-      "title": "Edmonton Oilers vs. Columbus Blue Jackets",
-      "sport": "hockey",
-      "competition": "NHL",
-      "kickoff": "2026-12-27T23:00:00Z",
-      "ends_at": "2026-12-28T02:00:00Z",
-      "sources": [
-        {
-          "provider": "ppv",
-          "kind": "provider",
-          "id": "34244",
-          "title": "PPV · HD | CBJNHL",
-          "requires_bridge": true,
-          "verified": false
-        }
-      ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
-      "status": "live",
-      "home": "Edmonton Oilers",
-      "away": "Columbus Blue Jackets",
-      "home_key": "edmontonoilers",
-      "away_key": "columbusbluejackets"
     },
     {
       "id": "ppv:34245",
@@ -5749,8 +6203,8 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
-      "status": "scheduled",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
+      "status": "live",
       "home": "Dallas Stars",
       "away": "Montreal Canadiens",
       "home_key": "dallasstars",
@@ -5774,8 +6228,8 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
-      "status": "scheduled",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
+      "status": "live",
       "home": "Boston Bruins",
       "away": "New Jersey Devils",
       "home_key": "bostonbruins",
@@ -5799,8 +6253,8 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
-      "status": "scheduled",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
+      "status": "live",
       "home": "Ottawa Senators",
       "away": "New York Islanders",
       "home_key": "ottawasenators",
@@ -5824,8 +6278,8 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
-      "status": "scheduled",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
+      "status": "live",
       "home": "Colorado Avalanche",
       "away": "Anaheim Ducks",
       "home_key": "coloradoavalanche",
@@ -5849,328 +6303,8 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "status": "scheduled"
-    },
-    {
-      "id": "pit:104383",
-      "provider": "pit",
-      "title": "Tennessee Titans at Las Vegas Raiders",
-      "sport": "other",
-      "competition": "NFL",
-      "kickoff": "2026-12-27T21:05:00Z",
-      "status": "live",
-      "checked_at": "2026-12-27T23:15:51.554192Z",
-      "sources": [
-        {
-          "provider": "pit",
-          "kind": "provider",
-          "id": "104383",
-          "title": "PitSport",
-          "requires_bridge": true,
-          "verified": false
-        }
-      ]
-    },
-    {
-      "id": "pit:104384",
-      "provider": "pit",
-      "title": "San Francisco 49ers at Kansas City Chiefs",
-      "sport": "other",
-      "competition": "NFL",
-      "kickoff": "2026-12-27T21:25:00Z",
-      "status": "live",
-      "checked_at": "2026-12-27T23:15:51.554192Z",
-      "sources": [
-        {
-          "provider": "pit",
-          "kind": "provider",
-          "id": "104384",
-          "title": "PitSport",
-          "requires_bridge": true,
-          "verified": false
-        }
-      ]
-    },
-    {
-      "id": "pit:104321",
-      "provider": "pit",
-      "title": "Washington Wizards at Cleveland Cavaliers",
-      "sport": "basketball",
-      "competition": "NBA",
-      "kickoff": "2026-12-27T23:00:00Z",
-      "status": "live",
-      "checked_at": "2026-12-27T23:15:51.554192Z",
-      "sources": [
-        {
-          "provider": "pit",
-          "kind": "provider",
-          "id": "104321",
-          "title": "PitSport",
-          "requires_bridge": true,
-          "verified": false
-        }
-      ]
-    },
-    {
-      "id": "pit:104407",
-      "provider": "pit",
-      "title": "Washington Wizards at Cleveland Cavaliers",
-      "sport": "basketball",
-      "competition": "NBA",
-      "kickoff": "2026-12-27T23:00:00Z",
-      "status": "live",
-      "checked_at": "2026-12-27T23:15:51.554192Z",
-      "sources": [
-        {
-          "provider": "pit",
-          "kind": "provider",
-          "id": "104407",
-          "title": "PitSport",
-          "requires_bridge": true,
-          "verified": false
-        }
-      ]
-    },
-    {
-      "id": "pit:104322",
-      "provider": "pit",
-      "title": "Charlotte Hornets at Miami Heat",
-      "sport": "basketball",
-      "competition": "NBA",
-      "kickoff": "2026-12-27T23:00:00Z",
-      "status": "live",
-      "checked_at": "2026-12-27T23:15:51.554192Z",
-      "sources": [
-        {
-          "provider": "pit",
-          "kind": "provider",
-          "id": "104322",
-          "title": "PitSport",
-          "requires_bridge": true,
-          "verified": false
-        }
-      ]
-    },
-    {
-      "id": "pit:104408",
-      "provider": "pit",
-      "title": "Charlotte Hornets at Miami Heat",
-      "sport": "basketball",
-      "competition": "NBA",
-      "kickoff": "2026-12-27T23:00:00Z",
-      "status": "live",
-      "checked_at": "2026-12-27T23:15:51.554192Z",
-      "sources": [
-        {
-          "provider": "pit",
-          "kind": "provider",
-          "id": "104408",
-          "title": "PitSport",
-          "requires_bridge": true,
-          "verified": false
-        }
-      ]
-    },
-    {
-      "id": "pit:104323",
-      "provider": "pit",
-      "title": "Brooklyn Nets at New York Knicks",
-      "sport": "basketball",
-      "competition": "NBA",
-      "kickoff": "2026-12-27T23:00:00Z",
-      "status": "live",
-      "checked_at": "2026-12-27T23:15:51.554192Z",
-      "sources": [
-        {
-          "provider": "pit",
-          "kind": "provider",
-          "id": "104323",
-          "title": "PitSport",
-          "requires_bridge": true,
-          "verified": false
-        }
-      ]
-    },
-    {
-      "id": "pit:104409",
-      "provider": "pit",
-      "title": "Brooklyn Nets at New York Knicks",
-      "sport": "basketball",
-      "competition": "NBA",
-      "kickoff": "2026-12-27T23:00:00Z",
-      "status": "live",
-      "checked_at": "2026-12-27T23:15:51.554192Z",
-      "sources": [
-        {
-          "provider": "pit",
-          "kind": "provider",
-          "id": "104409",
-          "title": "PitSport",
-          "requires_bridge": true,
-          "verified": false
-        }
-      ]
-    },
-    {
-      "id": "pit:104324",
-      "provider": "pit",
-      "title": "Milwaukee Bucks at Orlando Magic",
-      "sport": "basketball",
-      "competition": "NBA",
-      "kickoff": "2026-12-27T23:00:00Z",
-      "status": "live",
-      "checked_at": "2026-12-27T23:15:51.554192Z",
-      "sources": [
-        {
-          "provider": "pit",
-          "kind": "provider",
-          "id": "104324",
-          "title": "PitSport",
-          "requires_bridge": true,
-          "verified": false
-        }
-      ]
-    },
-    {
-      "id": "pit:104410",
-      "provider": "pit",
-      "title": "Milwaukee Bucks at Orlando Magic",
-      "sport": "basketball",
-      "competition": "NBA",
-      "kickoff": "2026-12-27T23:00:00Z",
-      "status": "live",
-      "checked_at": "2026-12-27T23:15:51.554192Z",
-      "sources": [
-        {
-          "provider": "pit",
-          "kind": "provider",
-          "id": "104410",
-          "title": "PitSport",
-          "requires_bridge": true,
-          "verified": false
-        }
-      ]
-    },
-    {
-      "id": "pit:104325",
-      "provider": "pit",
-      "title": "Utah Jazz at Sacramento Kings",
-      "sport": "basketball",
-      "competition": "NBA",
-      "kickoff": "2026-12-27T23:00:00Z",
-      "status": "live",
-      "checked_at": "2026-12-27T23:15:51.554192Z",
-      "sources": [
-        {
-          "provider": "pit",
-          "kind": "provider",
-          "id": "104325",
-          "title": "PitSport",
-          "requires_bridge": true,
-          "verified": false
-        }
-      ]
-    },
-    {
-      "id": "pit:104411",
-      "provider": "pit",
-      "title": "Utah Jazz at Sacramento Kings",
-      "sport": "basketball",
-      "competition": "NBA",
-      "kickoff": "2026-12-27T23:00:00Z",
-      "status": "live",
-      "checked_at": "2026-12-27T23:15:51.554192Z",
-      "sources": [
-        {
-          "provider": "pit",
-          "kind": "provider",
-          "id": "104411",
-          "title": "PitSport",
-          "requires_bridge": true,
-          "verified": false
-        }
-      ]
-    },
-    {
-      "id": "pit:104326",
-      "provider": "pit",
-      "title": "Portland Trail Blazers at Detroit Pistons",
-      "sport": "basketball",
-      "competition": "NBA",
-      "kickoff": "2026-12-28T00:00:00Z",
-      "status": "scheduled",
-      "checked_at": "2026-12-27T23:15:51.554192Z",
-      "sources": [
-        {
-          "provider": "pit",
-          "kind": "provider",
-          "id": "104326",
-          "title": "PitSport",
-          "requires_bridge": true,
-          "verified": false
-        }
-      ]
-    },
-    {
-      "id": "pit:104412",
-      "provider": "pit",
-      "title": "Portland Trail Blazers at Detroit Pistons",
-      "sport": "basketball",
-      "competition": "NBA",
-      "kickoff": "2026-12-28T00:00:00Z",
-      "status": "scheduled",
-      "checked_at": "2026-12-27T23:15:51.554192Z",
-      "sources": [
-        {
-          "provider": "pit",
-          "kind": "provider",
-          "id": "104412",
-          "title": "PitSport",
-          "requires_bridge": true,
-          "verified": false
-        }
-      ]
-    },
-    {
-      "id": "pit:104327",
-      "provider": "pit",
-      "title": "Atlanta Hawks at San Antonio Spurs",
-      "sport": "basketball",
-      "competition": "NBA",
-      "kickoff": "2026-12-28T00:00:00Z",
-      "status": "scheduled",
-      "checked_at": "2026-12-27T23:15:51.554192Z",
-      "sources": [
-        {
-          "provider": "pit",
-          "kind": "provider",
-          "id": "104327",
-          "title": "PitSport",
-          "requires_bridge": true,
-          "verified": false
-        }
-      ]
-    },
-    {
-      "id": "pit:104413",
-      "provider": "pit",
-      "title": "Atlanta Hawks at San Antonio Spurs",
-      "sport": "basketball",
-      "competition": "NBA",
-      "kickoff": "2026-12-28T00:00:00Z",
-      "status": "scheduled",
-      "checked_at": "2026-12-27T23:15:51.554192Z",
-      "sources": [
-        {
-          "provider": "pit",
-          "kind": "provider",
-          "id": "104413",
-          "title": "PitSport",
-          "requires_bridge": true,
-          "verified": false
-        }
-      ]
     },
     {
       "id": "pit:104328",
@@ -6179,8 +6313,8 @@
       "sport": "basketball",
       "competition": "NBA",
       "kickoff": "2026-12-28T01:00:00Z",
-      "status": "scheduled",
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "status": "live",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "sources": [
         {
           "provider": "pit",
@@ -6199,8 +6333,8 @@
       "sport": "basketball",
       "competition": "NBA",
       "kickoff": "2026-12-28T01:00:00Z",
-      "status": "scheduled",
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "status": "live",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "sources": [
         {
           "provider": "pit",
@@ -6219,8 +6353,8 @@
       "sport": "other",
       "competition": "NFL",
       "kickoff": "2026-12-28T01:20:00Z",
-      "status": "scheduled",
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "status": "live",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "sources": [
         {
           "provider": "pit",
@@ -6239,8 +6373,8 @@
       "sport": "basketball",
       "competition": "NBA",
       "kickoff": "2026-12-28T01:30:00Z",
-      "status": "scheduled",
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "status": "live",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "sources": [
         {
           "provider": "pit",
@@ -6259,8 +6393,8 @@
       "sport": "basketball",
       "competition": "NBA",
       "kickoff": "2026-12-28T01:30:00Z",
-      "status": "scheduled",
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "status": "live",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "sources": [
         {
           "provider": "pit",
@@ -6279,8 +6413,8 @@
       "sport": "basketball",
       "competition": "NBA",
       "kickoff": "2026-12-28T02:00:00Z",
-      "status": "scheduled",
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "status": "live",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "sources": [
         {
           "provider": "pit",
@@ -6299,8 +6433,8 @@
       "sport": "basketball",
       "competition": "NBA",
       "kickoff": "2026-12-28T02:00:00Z",
-      "status": "scheduled",
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "status": "live",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "sources": [
         {
           "provider": "pit",
@@ -6319,8 +6453,8 @@
       "sport": "basketball",
       "competition": "NBA",
       "kickoff": "2026-12-28T02:00:00Z",
-      "status": "scheduled",
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "status": "live",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "sources": [
         {
           "provider": "pit",
@@ -6339,8 +6473,8 @@
       "sport": "basketball",
       "competition": "NBA",
       "kickoff": "2026-12-28T02:00:00Z",
-      "status": "scheduled",
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "status": "live",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "sources": [
         {
           "provider": "pit",
@@ -6360,7 +6494,7 @@
       "competition": "Darts",
       "kickoff": "2026-12-28T12:30:00Z",
       "status": "scheduled",
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "sources": [],
       "home": "World Darts Championship",
       "away": "Dec 28, 2026 (Afternoon)",
@@ -6375,12 +6509,56 @@
       "competition": "Darts",
       "kickoff": "2026-12-28T19:00:00Z",
       "status": "scheduled",
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "sources": [],
       "home": "World Darts Championship",
       "away": "Dec 28, 2026 (Evening)",
       "home_key": "worlddartschampionship",
       "away_key": "dec282026evening"
+    },
+    {
+      "id": "pit:104332",
+      "provider": "pit",
+      "title": "New Orleans Pelicans at Toronto Raptors",
+      "sport": "basketball",
+      "competition": "NBA",
+      "kickoff": "2026-12-29T00:30:00Z",
+      "status": "scheduled",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
+      "sources": []
+    },
+    {
+      "id": "pit:104333",
+      "provider": "pit",
+      "title": "Cleveland Cavaliers at Boston Celtics",
+      "sport": "basketball",
+      "competition": "NBA",
+      "kickoff": "2026-12-29T01:00:00Z",
+      "status": "scheduled",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
+      "sources": []
+    },
+    {
+      "id": "pit:104386",
+      "provider": "pit",
+      "title": "New York Giants at Detroit Lions",
+      "sport": "other",
+      "competition": "NFL",
+      "kickoff": "2026-12-29T01:15:00Z",
+      "status": "scheduled",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
+      "sources": []
+    },
+    {
+      "id": "pit:104334",
+      "provider": "pit",
+      "title": "Golden State Warriors at Phoenix Suns",
+      "sport": "basketball",
+      "competition": "NBA",
+      "kickoff": "2026-12-29T02:00:00Z",
+      "status": "scheduled",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
+      "sources": []
     }
   ],
   "aggregator_channels": [
@@ -6402,7 +6580,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "status": "scheduled",
       "is_channel": true
     },
@@ -6424,7 +6602,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "status": "scheduled",
       "is_channel": true
     },
@@ -6446,7 +6624,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "status": "scheduled",
       "is_channel": true
     },
@@ -6468,7 +6646,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "status": "scheduled",
       "is_channel": true
     },
@@ -6490,7 +6668,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "status": "scheduled",
       "is_channel": true
     },
@@ -6512,7 +6690,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "status": "scheduled",
       "is_channel": true
     },
@@ -6534,7 +6712,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "status": "scheduled",
       "is_channel": true
     },
@@ -6556,7 +6734,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "status": "scheduled",
       "is_channel": true
     },
@@ -6578,7 +6756,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "status": "scheduled",
       "is_channel": true
     },
@@ -6600,7 +6778,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "status": "scheduled",
       "is_channel": true
     },
@@ -6622,7 +6800,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "status": "scheduled",
       "is_channel": true
     },
@@ -6644,7 +6822,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "status": "scheduled",
       "is_channel": true
     },
@@ -6666,7 +6844,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "status": "scheduled",
       "is_channel": true
     },
@@ -6688,7 +6866,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "status": "scheduled",
       "is_channel": true
     },
@@ -6710,7 +6888,7 @@
           "verified": false
         }
       ],
-      "checked_at": "2026-12-27T23:15:51.554192Z",
+      "checked_at": "2026-12-28T02:57:58.141964Z",
       "status": "scheduled",
       "is_channel": true
     }
@@ -6727,7 +6905,7 @@
       "status": "ok",
       "events": 90,
       "channels": 0,
-      "checked_at": "2026-12-27T23:15:51.554192Z"
+      "checked_at": "2026-12-28T02:57:58.141964Z"
     },
     {
       "id": "daddy",
@@ -6749,9 +6927,9 @@
         "resolver"
       ],
       "status": "ok",
-      "events": 42,
+      "events": 30,
       "channels": 15,
-      "checked_at": "2026-12-27T23:15:51.554192Z"
+      "checked_at": "2026-12-28T02:57:58.141964Z"
     },
     {
       "id": "tim",
@@ -6763,7 +6941,7 @@
       "status": "empty",
       "events": 0,
       "channels": 0,
-      "checked_at": "2026-12-27T23:15:51.554192Z"
+      "checked_at": "2026-12-28T02:57:58.141964Z"
     },
     {
       "id": "pit",
@@ -6773,9 +6951,9 @@
         "resolver"
       ],
       "status": "ok",
-      "events": 27,
+      "events": 15,
       "channels": 0,
-      "checked_at": "2026-12-27T23:15:51.554192Z"
+      "checked_at": "2026-12-28T02:57:58.141964Z"
     }
   ],
   "health": {
@@ -6786,11 +6964,17 @@
     "calendar_through": "2027-06-30",
     "calendar_scope": "Announced UEFA club fixtures through season end; unknown draws are not invented",
     "calendar_sources": {
+      "uefa.europa.conf": "UEFA",
       "uefa.champions": "UEFA",
-      "uefa.europa": "UEFA",
-      "uefa.europa.conf": "UEFA"
+      "uefa.europa": "UEFA"
     },
     "calendar_details": {
+      "uefa.europa.conf": {
+        "provider": "UEFA",
+        "complete_response": true,
+        "skipped_unannounced": 0,
+        "matches": 0
+      },
       "uefa.champions": {
         "provider": "UEFA",
         "complete_response": true,
@@ -6802,12 +6986,6 @@
         "complete_response": true,
         "skipped_unannounced": 0,
         "matches": 36
-      },
-      "uefa.europa.conf": {
-        "provider": "UEFA",
-        "complete_response": true,
-        "skipped_unannounced": 0,
-        "matches": 0
       }
     },
     "channel_checks": {
@@ -6825,15 +7003,15 @@
       "errors": 0,
       "with_embeds": 0,
       "with_media": 0,
-      "without_event_id": 90,
+      "without_event_id": 83,
       "with_webplayer_text": 90,
       "with_raw_webplayer_markup": 90,
-      "event_scoped_candidates": 0,
+      "event_scoped_candidates": 21,
       "error_types": {}
     },
-    "livetv_players_found": 0,
-    "livetv_events_with_players": 0,
-    "p2p_sources": 0,
+    "livetv_players_found": 21,
+    "livetv_events_with_players": 7,
+    "p2p_sources": 5,
     "provider_health": {
       "daddy": {
         "status": "error",
@@ -6843,27 +7021,27 @@
       },
       "ppv": {
         "status": "ok",
-        "events": 42,
+        "events": 30,
         "channels": 15,
-        "checked_at": "2026-12-27T23:15:51.554192Z"
+        "checked_at": "2026-12-28T02:57:58.141964Z"
       },
       "tim": {
         "status": "empty",
         "events": 0,
         "channels": 0,
-        "checked_at": "2026-12-27T23:15:51.554192Z"
+        "checked_at": "2026-12-28T02:57:58.141964Z"
       },
       "pit": {
         "status": "ok",
-        "events": 27,
+        "events": 15,
         "channels": 0,
-        "checked_at": "2026-12-27T23:15:51.554192Z"
+        "checked_at": "2026-12-28T02:57:58.141964Z"
       },
       "livetv": {
         "status": "ok",
         "events": 90,
         "channels": 0,
-        "checked_at": "2026-12-27T23:15:51.554192Z"
+        "checked_at": "2026-12-28T02:57:58.141964Z"
       }
     },
     "errors": []
